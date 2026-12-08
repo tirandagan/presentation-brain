@@ -5,7 +5,7 @@ description: >
   Use when the user says "presentation-brain", "Presentation Brain", "create a Storytelling-first presentation craft: narrative structure, talk-track writing, speaker delivery, and slides used as props, learned from the world's best TED, keynote, academic, and technical speakers (weighted toward those who use slides masterfully), adaptable from minimalist one-image slides to content-rich decks carried by a strong talk track, tuned to audience, forum, and time allotted, and grounded in rhetoric, narrative research, information design (Tufte), usability research (Nielsen Norman Group), impeccable's design principles, and delivery science brain",
   "import sources", "synthesize plan", "render report", or wants a persistent
   vault-backed operating system for Storytelling-first presentation craft: narrative structure, talk-track writing, speaker delivery, and slides used as props, learned from the world's best TED, keynote, academic, and technical speakers (weighted toward those who use slides masterfully), adaptable from minimalist one-image slides to content-rich decks carried by a strong talk track, tuned to audience, forum, and time allotted, and grounded in rhetoric, narrative research, information design (Tufte), usability research (Nielsen Norman Group), impeccable's design principles, and delivery science.
-argument-hint: "new | ingest | synthesize | report | visuals | lint | next"
+argument-hint: "critique | time | myths | new | ingest | synthesize | report | visuals | lint | next"
 allowed-tools: Read Grep Glob Bash(python3 scripts/lint_vault.py *) Bash(python3 scripts/audit_brain.py *) Bash(python3 scripts/guide_next_action.py *)
 license: Apache-2.0
 ---
@@ -65,6 +65,34 @@ presentation-brain report --vault <path> --html-only
 - `visuals` -> `python3 scripts/generate_vault_visuals.py`
 - `lint` -> `python3 scripts/lint_vault.py`
 - `next` -> `python3 scripts/guide_next_action.py`
+
+## Critique, Time, and Myth Tools
+
+Script paths are relative to this skill's directory. Write the brief, the JSON
+files, and the report into the user's working directory, never into the skill
+directory. Decks and talk tracks must be local files: `.pptx` or Markdown
+(Marp or `---`-separated) decks, and `.md` or `.txt` talk tracks. Without a
+talk track the importer uses the speaker notes. Tag talk-track headings
+`[core]`, `[support]`, or `[optional]` so the cut plan knows what to protect.
+
+- `critique` -> `python3 scripts/import_deck.py --deck <deck> [--talk-track <talk.md>] --out presentation.json`,
+  then `python3 scripts/score_critique.py --presentation presentation.json --brief brief.json --out critique.json`,
+  then `python3 scripts/render_critique_report.py --critique critique.json --out critique.md`
+- `time` -> `python3 scripts/plan_time_budget.py --minutes <slot> [--presentation presentation.json] [--qa-buffer <minutes>] [--format 3mt|pechakucha|ignite|lightning|ted|elevator]`
+- `myths` -> `python3 scripts/scan_myths.py --presentation presentation.json` or `--text-file <talk.md>`
+
+The brief is JSON that follows `references/schemas/presentation-brief.schema.json`:
+`title`, `audience`, `forum` (`keynote`, `technical`, `decision`, `pre-read`,
+`ceremonial`, or `constrained-format`), `time_minutes`, `goal` (`inform`,
+`persuade`, `inspire`, or `decide`), and optionally `qa_buffer_minutes`,
+`format`, and `speaker_style`. Ask the user for the audience, forum, and time
+allotted when they are missing; never guess the time slot.
+
+The scripts compute only the mechanical checks (time fit, cut plan, density,
+chunking, myths, alt text, closing slide). Score the story dimensions and the
+slide heuristics yourself with the vault's Presentation Critique Flow and
+Usability Heuristics for Slides notes. Keep story findings ahead of slide
+findings, and cite a ledger source for every finding.
 
 ## Quality Gates
 

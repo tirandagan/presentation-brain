@@ -20,3 +20,6 @@ dist/
 # Temporary audit and authoring workspaces
 .audit/
 .authoring/
+
+# Launch-video output
+brag-output*/

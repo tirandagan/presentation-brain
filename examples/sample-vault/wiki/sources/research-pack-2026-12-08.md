@@ -28,13 +28,13 @@ Confidence tag: practitioner. This note records how the source ledger was built 
 On 2026-12-08 this brain captured 185 dated sources into `references/source-ledger.json`. 173 are canon sources covering 116/116 canon targets, and 12 are market sources. All 185 distinct URLs were confirmed: 181 by fetching them and 4 through Crossref metadata.
 
 - A fresh-context verifier re-checked a random sample of 39 entries: 36 PASS, 2 FIX, and 1 FAIL. All corrections were applied.
-- A full sweep fetched every URL. All 21 flagged items were resolved by hand.
+- A full sweep fetched all 181 URLs captured by the track agents; the four sources added after the merge (src-042e to src-042h) were checked against Crossref instead. All 21 flagged items were resolved by hand.
 - `brainstein research-audit` reached maturity `researched` with freshness `fresh` and no critical failures.
 
 ## Method
 
 1. Six track agents (Antigravity CLI on Gemini 4 Neon, run as Herdr agents) each owned one slice of the canon. For every target they fetched a primary URL (publisher page, DOI, ted.com, official channel, nngroup.com, or w3.org) and recorded the title, edition, claims, and confidence. A seventh agent captured market evidence.
-2. Every entry was retrieved on 2026-12-08. Books, papers, and recorded talks are `evergreen`. Living documents (45 of them: NN/g articles, W3C and WCAG, Microsoft docs, TED guidelines, format rules, impeccable, and market data) carry `refresh_due` dates and are listed in `references/current-requirements.md`.
+2. Every entry was retrieved on 2026-12-08. Books, papers, and recorded talks are `evergreen`. Living documents (45 of them: NN/g articles, W3C and WCAG, Microsoft docs, TED guidelines, format rules, impeccable, Tufte's notebook page, Echo Rivera's site, Toastmasters Pathways, and market data) carry `refresh_due` dates. The 33 canon living documents are listed in `references/current-requirements.md`; the 12 market sources are tracked in the ledger.
 3. A fresh-context verifier agent, which had not seen the drafting, re-fetched a seeded random sample of about 20% per track (at least 3 entries each).
 4. The orchestrator fetched every URL, checking HTTP status and whether the page text matched the cited title, then resolved each flag with a stronger check.
 5. Merged entries were validated against the audit's ledger rules: a valid URL, an allowed `source_type`, an ISO `retrieved` date, a refresh date or `evergreen`, non-empty claims, and a confidence value.
@@ -59,7 +59,7 @@ Batch 1 sampled 25 entries from the speakers, keynotes, storybooks, infodesign, 
 
 | Batch | ID | Verdict | Issue | Resolution applied |
 |---|---|---|---|---|
-| 1 | src-048a | FIX | Linked Seven Stories Press page (/books/4743-a-man-without-a-country) is specifically the 20th Anniversary Edition (published November 4, 2… | title: A Man Without a Country ('Shapes of Stories'), Kurt Vonnegut, 20th Anniversary ed. (2025;… |
+| 1 | src-048a | FIX | Linked Seven Stories Press page (/books/4743-a-man-without-a-country) is specifically the 20th Anniversary Edition (published November 4, 2… | title: A Man Without a Country ('Shapes of Stories'), Kurt Vonnegut, 20th Anniversary ed. (Seven Stories Press, 2025;… |
 | 1 | src-061a | FAIL | Wrong work: Pearson program ID P200000003058 resolves to Discovering the Humanities (4th ed., 2020) by Henry M. Sayre (ISBN 9780137528196)… | url: https://www.peachpit.com/store/functional-art-an-introduction-to-information-graphics-978… |
 | 2 | src-073b | FIX | Linked Internet Archive item (speakingupwithou0000abra) is the 2014 (2nd) edition (ISBN 9781465237385), not the stated 3rd ed. (2016, ISBN… | url: https://archive.org/details/speakingupwithou0000abra_g0b1_3ed; title: Speaking Up Without Freaking Out: 50 Techniques for Confident and Competent Presenting, M… |
 

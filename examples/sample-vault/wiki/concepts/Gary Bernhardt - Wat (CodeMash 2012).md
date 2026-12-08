@@ -45,7 +45,7 @@ Confidence tag: practitioner. Delivered by software engineer Gary Bernhardt at C
 ## Delivery
 
 - **Deadpan restraint and deliberate silence:** Rather than overselling jokes with big gestures or laughing at his own slides, Bernhardt delivers each line flatly and holds quiet beats long enough for the audience to parse the code and erupt on its own (src-113).
-- **Speaking-rate control under time pressure:** Empirical American English conversation already averages ~164 words per minute per speaker turn and ~196 wpm across elapsed conversation, faster than the 150 wpm rule of thumb, and 120–150 wpm stage targets deliberately leave room for pauses and comprehension (src-036e); Bernhardt keeps sentences spare so the pauses—not rapid-fire talking—carry the pace (src-113).
+- **Speaking-rate control under time pressure:** Empirical American English conversation already averages ~164 words per minute per speaker turn and ~196 wpm across elapsed conversation (src-036e); this brain's 120–150 wpm stage target is a practitioner planning convention set below those rates to leave room for pauses and comprehension. Bernhardt keeps sentences spare so the pauses—not rapid-fire talking—carry the pace (src-113).
 - **Exiting on the peak:** Stopping immediately after the final payoff prevents trailing disclaimers or polite "thank you" rambling from diluting a tightly wound lightning talk (src-036d, src-113).
 
 ## What to borrow

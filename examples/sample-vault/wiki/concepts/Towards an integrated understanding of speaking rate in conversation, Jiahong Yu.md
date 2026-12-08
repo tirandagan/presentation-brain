@@ -22,8 +22,8 @@ source_urls:
 
 ## What It Says
 
-- Empirical American English conversation averages ~164 words per minute per speaker turn and ~196 WPM across elapsed conversation (~236 WPM pause-free), faster than the 150 WPM textbook rule of thumb.
-- Because natural speech runs briskly, stage-planning targets of 120-150 WPM represent deliberate pacing with room for pauses and comprehension rather than natural baseline speed.
+- Empirical American English conversation (Switchboard telephone corpus) averages ~164 words per minute per speaker turn and ~196 WPM across elapsed conversation (~236 WPM pause-free).
+- The paper reports conversational rates only; it does not recommend a stage-delivery rate. This brain's 120-150 WPM planning range is a practitioner convention set below these measured rates to leave room for pauses and comprehension.
 
 ## Source
 

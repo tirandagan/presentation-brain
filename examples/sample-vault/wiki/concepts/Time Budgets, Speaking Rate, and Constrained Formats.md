@@ -39,7 +39,7 @@ Confidence tag: evidence-based for the speaking-rate data (src-036e); practition
 ## Speaking rate
 
 - Natural American English conversation averages about 164 words per minute per speaker turn, and about 196 wpm across elapsed conversation (src-036e). The "150 wpm is natural speed" rule of thumb understates how fast people talk.
-- Plan stage delivery at 120-150 words per minute, with 130 wpm as the default. This leaves room for pauses, emphasis, and comprehension (src-036e).
+- Plan stage delivery at 120-150 words per minute, with 130 wpm as the default. This is a practitioner planning convention, not a finding of the study; it sits below the measured conversational rates (src-036e), which leaves room for pauses, emphasis, and comprehension.
 
 ## Word budget formula
 
@@ -76,7 +76,7 @@ Plan the talk to finish inside the slot, with an explicit Q&A buffer agreed with
 | TED / TEDx | Up to 18 minutes, one clear idea | src-034, src-081a |
 | Elevator test | 30 seconds: the big idea plus the audience benefit | src-033a |
 
-TED's 18 minutes is an editorial constraint ("long enough to be serious, short enough to hold attention"), not a neuroscience threshold (src-034). See [[Presentation Myths and Folklore]].
+TED's 18 minutes is an editorial and viewer-attention constraint, long enough to be serious and short enough to hold attention, not a neuroscience threshold (src-034). See [[Presentation Myths and Folklore]].
 
 ## Rehearsal
 
@@ -84,7 +84,7 @@ Rehearse aloud repeatedly, roughly 10-20 or more times across staged runs, inclu
 
 ## Attention
 
-There is no hardwired 10-minute attention cliff. Variation in attention is driven mainly by delivery craft and engagement (src-042d). Pace changes in tone, visuals, and interaction come from the talk's design, not from a biological timer.
+Bradbury's review of lecture research finds no support for a hardwired 10-minute attention cliff. Variation in attention is driven mainly by delivery craft and engagement (src-042d). Pace changes in tone, visuals, and interaction come from the talk's design, not from a biological timer.
 
 ## Related
 

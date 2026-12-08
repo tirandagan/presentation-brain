@@ -81,7 +81,7 @@ Confidence tag: evidence-based for the classification boundaries backed by contr
 - **Mehrabian 7-38-55 ("93% is nonverbal"):** Narrow single-word lab studies of feelings/attitudes that Mehrabian explicitly warned do not generalize to speeches (src-042a, src-042c).
 - **10-minute / 8-second biological attention cliff:** Unsupported by primary lecture research; attention tracks speaker craft (src-042d).
 - **Power-posing hormone boosts & oxytocin storytelling:** A failed large replication and a p-curve review (src-042f, src-042g) and non-robust oxytocin-trust literature (src-042h).
-- **Universal "10/20/30" rule, "150 wpm is natural speed", "feared more than death", and "30 million decks/day":** 10/20/30 is a pitch-specific rule of thumb (src-057); natural conversation averages ~164–196 wpm while 120–150 wpm is a deliberate stage target (src-036e); death outranks public speaking as respondents' single top fear (mkt-02); and "30 million decks/day" is an unsourced 2001 estimate (mkt-12).
+- **Universal "10/20/30" rule, "150 wpm is natural speed", "feared more than death", and "30 million decks/day":** 10/20/30 is a pitch-specific rule of thumb (src-057); natural conversation averages ~164–196 wpm (src-036e), so 150 wpm is not natural speed, and 120–150 wpm is a deliberate stage-planning convention rather than a research finding; death outranks public speaking as respondents' single top fear (mkt-02); and "30 million decks/day" is an unsourced 2001 estimate (mkt-12).
 
 ## Decision rule
 

@@ -44,7 +44,7 @@ source_urls:
 ---
 # Presentation Myths and Folklore
 
-Confidence tag: evidence-based. Each row below cites the primary research that tests the claim. The myths themselves carry the tag in the table.
+Confidence tag: evidence-based. Most rows cite primary research that tests the claim; rows 5 and 6 rest on practitioner sources (src-034, src-037). The myths themselves carry the tag in the table.
 
 This brain never states these claims as fact (see the refusal rules in SKILL.md). When one appears in a talk track, the [[Presentation Critique Flow (intake to story scoring to slide heuristics to prior|critique]] flags it as a finding and offers a sourced replacement.
 
@@ -57,11 +57,11 @@ This brain never states these claims as fact (see the refusal rules in SKILL.md)
 | 3 | "Power posing raises testosterone and lowers cortisol" | The original small study made the claim (src-042e). A larger replication found no hormonal or risk-taking effect, only higher self-reported power (src-042f), and a p-curve analysis found no evidential value (src-042g) | contested | src-042e, src-042f, src-042g |
 | 4 | "Stories release oxytocin, which builds trust" | A critical review finds the oxytocin-trust literature is not robust (src-042h). The supported mechanism is narrative transportation (src-004a, src-004b) | folklore | src-042h, src-004a, src-004b |
 | 5 | "18 minutes is a neuroscience limit" | TED's cap is an editorial and viewer-attention choice, not brain science | folklore | src-034 |
-| 6 | "Speak faster when your time is cut" | Cut whole modules instead; rushing hurts comprehension | folklore | src-037 |
+| 6 | "Speak faster when your time is cut" | Cut whole modules instead: design talks in modular layers and drop outer layers rather than talking faster | folklore | src-037 |
 | 7 | "150 wpm is natural speaking speed" | Natural conversation runs faster, about 164-196 wpm; 120-150 wpm is a deliberate stage-planning target | folklore | src-036e |
 | 8 | "More eye contact always persuades" | With listeners who already disagree, sustained eye contact increased resistance to persuasion | contested | src-031e |
 | 9 | "Never put text on slides" (as a universal rule) | Text-dense slides suppress speech (src-015b), but brief printed key phrases help some audiences (src-015c), and assertion-evidence headlines are full sentences (src-014b) | contested | src-015b, src-015c, src-014b |
-| 10 | "Chartjunk always hurts" (as a universal rule) | Embellishment did not hurt comprehension and improved long-term recall in controlled studies | contested | src-018a, src-018b |
+| 10 | "Chartjunk always hurts" (as a universal rule) | In a small lab study, embellishment did not hurt comprehension and improved recall two to three weeks later (src-018a); pictorial, visually dense charts were more memorable (src-018b) | contested | src-018a, src-018b |
 
 ## Detection cues for critiques
 

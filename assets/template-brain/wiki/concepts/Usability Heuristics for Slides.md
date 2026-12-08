@@ -71,7 +71,7 @@ The total is out of 40. Bands: 36-40 excellent, 28-35 good, 20-27 acceptable, 12
 | 7 | Flexibility and efficiency of use | Layered depth: a core slide plus an appendix for experts. Mind expertise reversal (src-016) | One depth for a mixed audience |
 | 8 | Aesthetic and minimalist design | Every extra unit of information competes with the signal (src-024); seductive details hurt learning (src-015d) | Decorative stock photos and bullet walls |
 | 9 | Help users recognize, diagnose, and recover from errors | Anticipate misreadings and name the obvious objection before Q&A ([[Q&A Under Fire]]) | An unaddressed objection derails Q&A |
-| 10 | Help and documentation | A leave-behind or handout for detail; projection for evidence (src-022b) | A dense forum with no leave-behind |
+| 10 | Help and documentation | A leave-behind or handout for detail and evidence; projection reserved for high-resolution images (src-022b, contested) | A dense forum with no leave-behind |
 
 ## Cognitive-load checklist
 

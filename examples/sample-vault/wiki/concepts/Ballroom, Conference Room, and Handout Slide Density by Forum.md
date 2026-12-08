@@ -51,9 +51,9 @@ Confidence tag: evidence-based for the research findings below; practitioner for
 | Forum | Recommended density | Why | Sources |
 |---|---|---|---|
 | Keynote, ballroom, or TED-style talk | Minimalist visual anchors: one idea per slide, with images that encode the concept rather than decorate it | Attention stays on the speaker; slides anchor the story | src-011, src-012, src-015d |
-| Technical talk, teaching, or scientific talk | Assertion-evidence: a sentence headline plus visual evidence, with no topic-phrase bullets | Higher comprehension and recall in controlled studies | src-014a, src-014b, src-014c |
-| Executive decision meeting (conference room) | Structured, information-rich, scannable slides with action titles and the answer first, backed by an appendix | Executives decide in the room and need the logic visible | src-012, src-033a |
-| Pre-read, board pack, or analytical review | Handout-first or slidedoc, with a silent reading period, then discussion ("pictures on screens, words on paper") | Dense evidence is read in parallel, not narrated | src-022b, src-107 |
+| Technical talk, teaching, or scientific talk | Assertion-evidence: a sentence headline plus visual evidence, with no topic-phrase bullets | Higher audience comprehension and delayed recall in a controlled technical-lecture study (src-014b); building them also deepens the presenter's own understanding (src-014c) | src-014a, src-014b, src-014c |
+| Executive decision meeting (conference room) | Structured, information-rich, scannable slides with action titles and the answer first, backed by an appendix | Executives decide in the room and need the logic visible | src-012, src-009, src-052, src-033a |
+| Pre-read, board pack, or analytical review | Handout-first or slidedoc, with a silent reading period, then discussion (in short: pictures on screens, words on paper) | Dense evidence is read in parallel, not narrated | src-022b, src-107 |
 | Ceremonial, personal story, or moral argument | No slides, or almost none | The speaker and the story carry it | [[Bryan Stevenson - We Need to Talk About an Injustice (TED)]], [[Steve Jobs - Stanford Commencement Address (2005)]] |
 | Constrained formats (PechaKucha, Ignite) | Image-driven auto-advancing slides | The cadence forces visual storytelling | src-036b, src-036c |
 
@@ -62,8 +62,8 @@ Confidence tag: evidence-based for the research findings below; practitioner for
 - Text-dense slides act as speech suppressors: audiences read the slide and miss what is said. Concise keyword slides avoid the effect (src-015b).
 - Decorative or irrelevant visuals lower recall, even when audiences rate them as more entertaining (src-015a). Seductive details have a negative effect on learning across studies (src-015d). See [[What Slide Research Shows Bullets and Seductive Details]].
 - Assertion-evidence slides produced higher comprehension, fewer misconceptions, and stronger delayed recall than topic-bullet slides in a controlled technical-lecture study (src-014b). Building them also deepens the presenter's own understanding (src-014c). See [[Assertion-Evidence Slides]].
-- Redundancy is not uniformly harmful. Brief printed key phrases alongside speech can help low-prior-knowledge or non-native audiences (src-015c).
-- Memorability pulls the other way from strict minimalism: embellished charts were recalled better weeks later without hurting comprehension (src-018a, src-018b). See [[The Chartjunk Debate Embellishment and Memorability]].
+- Redundancy is not uniformly harmful. Brief printed key phrases alongside speech can help low-prior-knowledge learners (src-015c), and brief on-screen keywords can help non-native audiences (src-013).
+- Memorability pulls the other way from strict minimalism: in a small lab study, embellished charts were recalled better two to three weeks later without hurting comprehension (src-018a), and pictorial, visually dense charts were more memorable (src-018b). See [[The Chartjunk Debate Embellishment and Memorability]].
 - Tufte argues that default bullet templates fragment reasoning in technical reviews (src-022a). This is a contested critique, not settled science. See [[Pictures on Screens, Words on Paper Handouts and Silent Reading]].
 
 ## Decision questions (practitioner)
@@ -76,11 +76,11 @@ Confidence tag: evidence-based for the research findings below; practitioner for
 
 ## Mapping to impeccable's modes
 
-impeccable's four modes (src-028) map cleanly onto these forums. Persuade (keynote or pitch) earns one bold, distinct move per slide. Operate (a live conference-room decision deck) and Read (a handout or pre-read deck) show ambition as precision and restraint. Experience (art, demo, or a showcase talk) lets the artifact lead. See [[Presentation Modes Persuade, Read, Experience]].
+impeccable's four modes (src-028) map cleanly onto these forums. Persuade (keynote or pitch) gets full commitment: bold, distinct work with a point of view. Operate (a live conference-room decision deck) and Read (a handout or pre-read deck) show ambition as precision and restraint. Experience (art, demo, or a showcase talk) lets the artifact lead. See [[Presentation Modes Persuade, Read, Experience]].
 
 ## Content-rich done right
 
-Mary Meeker's Internet Trends decks work as reference artifacts because the live talk curates a rapid synthesis rather than reading every chart (src-107). See [[Mary Meeker - Internet Trends 2019]]. Density is fine when the talk track, not the slide, carries the story.
+Mary Meeker's Internet Trends decks are a contested example (src-107): they can work as reference artifacts when the live talk curates a rapid synthesis rather than reading every chart, but dense live slides conflict with cognitive-load guidance when audiences try to read and listen at once. See [[Mary Meeker - Internet Trends 2019]]. Density is fine when the talk track, not the slide, carries the story.
 
 ## Boundary conditions
 

@@ -34,7 +34,7 @@ Confidence tag: practitioner. These rules come from experienced speakers and coa
 
 ## Rules
 
-1. Never speak faster. Cut content instead. Natural speech already runs fast (src-036e). Rushing hurts comprehension and tone, so drop outer layers rather than talking faster (src-037).
+1. Never speak faster. Cut content instead. Natural speech already runs fast (src-036e). Drop outer layers rather than talking faster (src-037).
 2. Build in concentric modules: a 5-minute core, a 15-minute expanded version, and a 30-minute full version. Then a cut is a choice of layer, not an emergency edit (src-037).
 3. Drop whole modules, not scattered sentences. Partial cuts leave orphaned references and broken transitions.
 4. Protect the close. Keep the opening empowerment promise and the closing contribution intact (src-035), along with the one big idea (src-034).
@@ -52,6 +52,15 @@ Tag every module core, support, or optional while drafting, then prepare three v
 | 25% (elevator) | Big idea, the single strongest proof, and the ask or close (the 30-second elevator test, src-033a) | Everything else |
 
 Rank support modules by impact per minute. Cut the lowest first, and never cut the close.
+
+## Worked example: the sample deck
+
+`scripts/plan_time_budget.py` applies these rules to the bundled fixture (`tests/fixtures/sample-talk-track.md`, a keynote for a fictional company):
+
+- Slot: 5 minutes minus a 1-minute Q&A buffer leaves 4:00, a budget of 520 words at 130 wpm.
+- Talk track: 634 words in seven tagged modules, about 4:53. That is 22% over the slot, so the critique raises a P0 finding.
+- 100% plan: move the support module "A customer story" (126 words) to the appendix or Q&A. The remaining 508 words run about 3:54 and fit.
+- 50% plan: keep only the four core modules (336 words). That still exceeds the 260-word budget, so the plan says to tighten wording inside the core modules or cut a core module deliberately. It never says to speak faster.
 
 ## How a critique reprioritizes when time is halved
 
