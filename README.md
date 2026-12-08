@@ -14,6 +14,10 @@ to lecture halls and boardrooms. It works with every slide style, from one
 image per slide to dense decks carried by a strong talk track, and it tunes
 its advice to your audience, forum, and time slot.
 
+### See it in 25 seconds
+
+https://github.com/user-attachments/assets/e6c0bb70-daeb-4b2d-85bd-39f74fb25003
+
 > **Status:** maturity `market-ready`. The Brainstein audit scores it 100
 > (SSS+), and its 185 dated sources were verified fresh on 2026-12-08. It is
 > advisory and read-only: it critiques and drafts, but it never changes your
