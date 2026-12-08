@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -8,6 +9,14 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 PY = sys.executable
+
+
+def banner() -> None:
+    """Show the welcome banner on an interactive terminal; PRESENTATION_BRAIN_QUIET=1 hides it."""
+    path = REPO / "references" / "banner.txt"
+    if os.environ.get("PRESENTATION_BRAIN_QUIET") == "1" or not sys.stderr.isatty() or not path.is_file():
+        return
+    print(path.read_text(encoding="utf-8"), file=sys.stderr)
 
 
 def run_script(script: str, args: list[str]) -> int:
@@ -42,6 +51,7 @@ def main(argv: list[str] | None = None) -> int:
     p_eval.add_argument("--json", action="store_true")
     sub.add_parser("demo")
     args = parser.parse_args(argv)
+    banner()
     if args.command == "new":
         call = ["--client", args.client, "--client-name", args.client_name or args.client, "--owner", args.owner, "--out-dir", args.out_dir]
         return run_script("scaffold_vault.py", call)

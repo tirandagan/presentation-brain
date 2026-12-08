@@ -92,3 +92,9 @@ if [ "${target}" = "all" ]; then
 else
   install_one "$(target_dir "${target}")"
 fi
+
+# Welcome banner on first install; set PRESENTATION_BRAIN_QUIET=1 to skip it.
+if [ "${PRESENTATION_BRAIN_QUIET:-0}" != 1 ] && [ -f "${source_dir}/references/banner.txt" ]; then
+  printf '\n'
+  cat "${source_dir}/references/banner.txt"
+fi

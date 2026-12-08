@@ -328,6 +328,8 @@ and unsafe ZIP entries before it writes `dist/RELEASE_MANIFEST.json` and
 
 ## Contributing and support
 
+Presentation Brain was created by Tiran Dagan (tdagan@stevens.edu).
+
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SUPPORT.md](SUPPORT.md), or open a
 GitHub issue. Licensed under Apache-2.0; see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for cited works.

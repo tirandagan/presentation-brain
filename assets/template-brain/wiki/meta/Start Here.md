@@ -24,6 +24,23 @@ source_urls: []
 
 # Start Here
 
+```
+      .-------------------------------------------.
+      |  Story first.                       _     |
+      |  Slides as props.              _   | |    |
+      |  On time.                 _   | |  | |    |
+      |                      _   | |  | |  | |    |
+      |                     |_|  |_|  |_|  |_|    |
+      '-----------------------+-------------------'
+            ,                 |
+    (^_^)  /                  |
+     /|\__/                ___|___
+     / \
+
+     Presentation Brain
+     by Tiran Dagan (tdagan@stevens.edu)
+```
+
 ![[brain-relationship-map.svg]]
 
 1. Read [[Hot]].
