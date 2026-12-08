@@ -1,0 +1,18 @@
+{
+  "scaffold_history": [
+    {
+      "client": "sample-vault",
+      "client_name": "Sample Client",
+      "owner": "Tiran Dagan",
+      "created": "2026-05-16"
+    }
+  ],
+  "sources": [
+    {
+      "path": ".raw/sources/sample-source.md",
+      "sha256": "a4393156656553e91e8eddb23a013f655f5910da0e7e1c11d0bb7374881e158b",
+      "retrieved": "2026-05-16",
+      "source_type": "fixture"
+    }
+  ]
+}

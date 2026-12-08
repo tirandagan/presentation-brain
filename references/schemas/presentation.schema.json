@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "presentation-brain.presentation.v1",
+  "title": "Normalized presentation (deck plus talk track)",
+  "description": "Output of scripts/import_deck.py for .pptx and Markdown decks, with a talk track from a separate file or from speaker notes.",
+  "type": "object",
+  "required": ["schema", "deck", "talk_track"],
+  "properties": {
+    "schema": {"type": "string", "enum": ["presentation-brain.presentation.v1"]},
+    "deck": {
+      "type": "object",
+      "required": ["format", "source", "slide_count", "slides"],
+      "properties": {
+        "format": {"type": "string", "enum": ["pptx", "markdown"]},
+        "source": {"type": "object", "required": ["name", "sha256"], "properties": {"name": {"type": "string"}, "sha256": {"type": "string"}}},
+        "slide_count": {"type": "integer", "minimum": 1},
+        "slides": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["n", "title", "body", "bullets", "max_bullet_group", "words_on_screen", "notes", "notes_words", "images", "charts", "tables"],
+            "properties": {
+              "n": {"type": "integer", "minimum": 1},
+              "title": {"type": "string"},
+              "body": {"type": "array", "items": {"type": "string"}},
+              "bullets": {"type": "integer", "minimum": 0},
+              "max_bullet_group": {"type": "integer", "minimum": 0},
+              "words_on_screen": {"type": "integer", "minimum": 0},
+              "notes": {"type": "string"},
+              "notes_words": {"type": "integer", "minimum": 0},
+              "images": {"type": "array", "items": {"type": "object", "required": ["alt"], "properties": {"alt": {"type": "string"}}}},
+              "charts": {"type": "integer", "minimum": 0},
+              "tables": {"type": "integer", "minimum": 0}
+            }
+          }
+        }
+      }
+    },
+    "talk_track": {
+      "type": "object",
+      "required": ["source", "sections", "total_words"],
+      "properties": {
+        "source": {"type": "object", "required": ["name", "sha256", "kind"], "properties": {"kind": {"type": "string", "enum": ["talk-track", "speaker-notes"]}}},
+        "total_words": {"type": "integer", "minimum": 0},
+        "sections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["n", "title", "tag", "tag_source", "text", "words"],
+            "properties": {
+              "n": {"type": "integer", "minimum": 1},
+              "title": {"type": "string"},
+              "tag": {"type": "string", "enum": ["core", "support", "optional"]},
+              "tag_source": {"type": "string", "enum": ["explicit", "default"]},
+              "text": {"type": "string"},
+              "words": {"type": "integer", "minimum": 0}
+            }
+          }
+        }
+      }
+    }
+  }
+}

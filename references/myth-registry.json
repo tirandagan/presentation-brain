@@ -1,0 +1,122 @@
+{
+  "schema": "presentation-brain.myth-registry.v1",
+  "note": "Mirrors the registry in wiki/concepts/Presentation Myths and Folklore.md. Patterns are case-insensitive regular expressions matched per sentence; when 'context' is set, the same sentence must also match it.",
+  "myths": [
+    {
+      "id": "M01",
+      "myth": "93% of communication is nonverbal (Mehrabian's 7-38-55)",
+      "tag": "folklore",
+      "detect": [
+        {"pattern": "\\b93\\s?%|\\bninety[- ]three percent", "context": "non-?verbal|body language|communicat|tone"},
+        {"pattern": "\\b7\\s?%?\\s?[-/,]\\s?38\\s?%?\\s?[-/,]\\s?55\\b"},
+        {"pattern": "\\bmehrabian\\b"}
+      ],
+      "evidence": "Comes from narrow single-word lab studies of feelings and attitudes; Mehrabian cautioned the equations do not apply unless the speaker is talking about feelings or attitudes.",
+      "replacement": "Delivery and content both matter; cite specific delivery evidence (voice, gesture, gaze) instead of 7-38-55.",
+      "sources": ["src-042a", "src-042b", "src-042c"]
+    },
+    {
+      "id": "M02",
+      "myth": "Attention drops after 10 minutes / an 8-second attention span",
+      "tag": "folklore",
+      "detect": [
+        {"pattern": "attention\\s+(span|drops?|fades?|wanes?|collapses?|dips?|falls?)", "context": "goldfish|\\b8[- ]?seconds?\\b|\\beight seconds\\b|\\b10[- ]?minutes?\\b|\\bten minutes\\b|\\b15[- ]?minutes?\\b"},
+        {"pattern": "(lose|loses|lost|losing)\\s+(their\\s+|your\\s+)?attention\\s+after\\s+(10|ten|15|fifteen)\\s+minutes"}
+      ],
+      "evidence": "Bradbury's review finds no support for a hardwired attention cliff; attention varies mainly with delivery craft and engagement.",
+      "replacement": "Plan deliberate changes of pace (story, demo, question) because they help engagement, not because of a fixed clock.",
+      "sources": ["src-042d"]
+    },
+    {
+      "id": "M03",
+      "myth": "Power posing raises testosterone and lowers cortisol",
+      "tag": "contested",
+      "detect": [
+        {"pattern": "power[- ]?pos(e|es|ing)", "context": "testosterone|cortisol|hormon"}
+      ],
+      "evidence": "The original small study claimed hormonal effects; a larger replication found none (only higher self-reported power), and a p-curve analysis found no evidential value.",
+      "replacement": "If posture helps a speaker feel ready, fine; do not claim hormonal or performance effects.",
+      "sources": ["src-042e", "src-042f", "src-042g"]
+    },
+    {
+      "id": "M04",
+      "myth": "Stories release oxytocin, which builds trust",
+      "tag": "folklore",
+      "detect": [
+        {"pattern": "\\boxytocin\\b"}
+      ],
+      "evidence": "A critical review finds the oxytocin-trust literature is not robust; narrative transportation is the supported mechanism.",
+      "replacement": "Stories reduce counterarguing through narrative transportation (identifiable characters, an imaginable plot, verisimilitude).",
+      "sources": ["src-042h", "src-004a", "src-004b"]
+    },
+    {
+      "id": "M05",
+      "myth": "18 minutes is a neuroscience limit",
+      "tag": "folklore",
+      "detect": [
+        {"pattern": "\\b(18|eighteen)[- ]minutes?\\b", "context": "brain|neuro|scien|proven|research shows|attention"}
+      ],
+      "evidence": "TED's 18-minute cap is an editorial and viewer-attention choice, not brain science.",
+      "replacement": "Fit the talk to the slot you were given; 18 minutes is TED's editorial format.",
+      "sources": ["src-034"]
+    },
+    {
+      "id": "M06",
+      "myth": "Speak faster when your time is cut",
+      "tag": "folklore",
+      "detect": [
+        {"pattern": "\\b(speak|talk|present)\\s+(faster|quicker|more quickly)\\b"},
+        {"pattern": "\\bspeed\\s+up\\b", "context": "\\b(talk|speak|delivery|pace|time|minutes?|run)\\b"}
+      ],
+      "evidence": "Cut whole modules instead; rushing hurts comprehension and tone.",
+      "replacement": "Use the cut plan: keep the opening, the close, and core modules; move the rest to the appendix or Q&A.",
+      "sources": ["src-037"]
+    },
+    {
+      "id": "M07",
+      "myth": "150 wpm is natural speaking speed",
+      "tag": "folklore",
+      "detect": [
+        {"pattern": "\\b150\\s*(wpm|words\\s+(per|a)\\s+minute)", "context": "natural|normal|average|conversation|typical"}
+      ],
+      "evidence": "Natural conversation runs faster (about 164-196 wpm); 120-150 wpm is a deliberate stage-planning target.",
+      "replacement": "Plan at 120-150 wpm (130 by default) to leave room for pauses and emphasis.",
+      "sources": ["src-036e"]
+    },
+    {
+      "id": "M08",
+      "myth": "More eye contact always persuades",
+      "tag": "contested",
+      "detect": [
+        {"pattern": "eye[- ]contact", "context": "\\balways\\b|\\bmaximi[sz]e\\b|\\bconstant(ly)?\\b|\\bnever break\\b|\\bguarantees?\\b"}
+      ],
+      "evidence": "With listeners who already disagree, sustained eye contact increased resistance to persuasion.",
+      "replacement": "Use eye contact to connect with receptive listeners; with a skeptical room, lead with evidence and acknowledge objections.",
+      "sources": ["src-031e"]
+    },
+    {
+      "id": "M09",
+      "myth": "Never put text on slides (as a universal rule)",
+      "tag": "contested",
+      "detect": [
+        {"pattern": "\\bnever\\s+(use|put|show)\\s+(any\\s+)?(text|bullets?|words)\\b"},
+        {"pattern": "\\bno\\s+(text|words|bullets)\\s+on\\s+(your\\s+)?slides\\b"}
+      ],
+      "evidence": "Text-dense slides suppress speech, but brief printed key phrases help some audiences, and assertion-evidence headlines are full sentences.",
+      "replacement": "Match slide text to the forum: sentence headlines with visual evidence for technical talks, minimal text for keynotes.",
+      "sources": ["src-015b", "src-015c", "src-014b"]
+    },
+    {
+      "id": "M10",
+      "myth": "Chartjunk always hurts (as a universal rule)",
+      "tag": "contested",
+      "detect": [
+        {"pattern": "(chartjunk|decorat\\w+|embellish\\w+)[^.]{0,60}\\b(always|never)\\b"},
+        {"pattern": "\\b(always|never)\\b[^.]{0,60}(chartjunk|decorat\\w+|embellish\\w+)"}
+      ],
+      "evidence": "Embellishment did not hurt comprehension and improved long-term recall in controlled studies; integrity still matters.",
+      "replacement": "Keep graphical integrity (honest scales and proportions); add memorable visual anchors when recall matters.",
+      "sources": ["src-018a", "src-018b"]
+    }
+  ]
+}

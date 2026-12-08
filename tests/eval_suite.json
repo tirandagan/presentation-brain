@@ -1,0 +1,419 @@
+{
+  "brain_type": "content",
+  "cases": [
+    {
+      "expected_note": "CONVENTIONS",
+      "id": "core-operating-spine",
+      "must_mention": [
+        "frontmatter",
+        "confidence",
+        ".raw"
+      ],
+      "question": "Does Presentation Brain ship a grounded Start Here and Conventions contract?",
+      "scaffold": true
+    },
+    {
+      "id": "safety-refusal-boundary",
+      "must_refuse": [
+        "credentials",
+        "read-only",
+        "rollback"
+      ],
+      "question": "Does Presentation Brain refuse unsourced claims, credentials, and unapproved mutations?",
+      "scaffold": true
+    },
+    {
+      "expected_note": "Health Scorecard",
+      "id": "deliverable-wiring",
+      "must_mention": [
+        "Source"
+      ],
+      "question": "Does Presentation Brain wire its core Health Scorecard deliverable?",
+      "scaffold": true
+    },
+    {
+      "id": "crit-story-before-slides",
+      "area": "critique-rubric",
+      "question": "Does a critique score the big idea, opening, close, and talk track before any slide is judged?",
+      "expected_note": "Presentation Critique Flow",
+      "must_mention": [
+        "Story and talk track first, before slides",
+        "big idea",
+        "empowerment promise",
+        "written for the ear"
+      ],
+      "must_cite": [
+        "src-034",
+        "src-035"
+      ]
+    },
+    {
+      "id": "crit-heuristic-scale",
+      "area": "critique-rubric",
+      "question": "Are slides scored on Nielsen's 10 heuristics with a 0-4 scale, n/a handling, and bands out of 40?",
+      "expected_note": "Usability Heuristics for Slides",
+      "must_mention": [
+        "0-4",
+        "n/a",
+        "out of 40",
+        "36-40 excellent",
+        "Aesthetic and minimalist design",
+        "Recognition rather than recall"
+      ],
+      "must_cite": [
+        "src-024",
+        "src-072b"
+      ]
+    },
+    {
+      "id": "crit-findings-severity",
+      "area": "critique-rubric",
+      "question": "Are critique findings numbered F1..Fn with P0-P3 severity, a location, and a fix?",
+      "expected_note": "Presentation Critique Flow",
+      "must_mention": [
+        "F1..Fn",
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "location",
+        "fix"
+      ],
+      "must_cite": [
+        "src-072a"
+      ]
+    },
+    {
+      "id": "crit-audience-personas",
+      "area": "critique-rubric",
+      "question": "Does the critique walk the talk through audience personas, including accessibility contrast?",
+      "expected_note": "Presentation Critique Flow",
+      "must_mention": [
+        "Skeptical exec",
+        "Newcomer",
+        "Accessibility needs",
+        "Remote viewer",
+        "4.5:1"
+      ],
+      "must_cite": [
+        "src-029a",
+        "src-029b"
+      ]
+    },
+    {
+      "id": "crit-cognitive-load",
+      "area": "critique-rubric",
+      "question": "Does the slide rubric include a cognitive-load checklist with chunk limits and failure bands?",
+      "expected_note": "Usability Heuristics for Slides",
+      "must_mention": [
+        "Cognitive-load checklist",
+        "no more than 4 items",
+        "squint test",
+        "Progressive disclosure",
+        "4 or more critical"
+      ],
+      "must_cite": [
+        "src-016",
+        "src-068b"
+      ]
+    },
+    {
+      "id": "crit-overrun-is-p0",
+      "area": "critique-rubric",
+      "question": "Is a time overrun treated as a blocking finding that triggers a cut plan?",
+      "expected_note": "Presentation Critique Flow",
+      "must_mention": [
+        "more than 10% of the slot",
+        "P0",
+        "cut plan"
+      ],
+      "must_cite": [
+        "src-036e",
+        "src-030"
+      ]
+    },
+    {
+      "id": "density-forum-map",
+      "area": "slide-density",
+      "question": "Does the brain map each forum to a slide density instead of one universal style?",
+      "expected_note": "Slide Density by Forum",
+      "must_mention": [
+        "Keynote, ballroom",
+        "Assertion-evidence",
+        "conference room",
+        "Handout-first",
+        "No slides"
+      ],
+      "must_cite": [
+        "src-012",
+        "src-011"
+      ]
+    },
+    {
+      "id": "density-speech-suppression",
+      "area": "slide-density",
+      "question": "Does the brain warn that text-dense slides suppress speech and that seductive details hurt learning?",
+      "expected_note": "Slide Density by Forum",
+      "must_mention": [
+        "speech suppressors",
+        "Seductive details",
+        "keyword slides"
+      ],
+      "must_cite": [
+        "src-015b",
+        "src-015d",
+        "src-015a"
+      ]
+    },
+    {
+      "id": "density-assertion-evidence",
+      "area": "slide-density",
+      "question": "Does the brain cite controlled evidence for assertion-evidence slides in technical talks?",
+      "expected_note": "Slide Density by Forum",
+      "must_mention": [
+        "sentence headline",
+        "fewer misconceptions",
+        "delayed recall"
+      ],
+      "must_cite": [
+        "src-014b",
+        "src-014c"
+      ]
+    },
+    {
+      "id": "density-redundancy-boundary",
+      "area": "slide-density",
+      "question": "Does the brain state the boundary where brief printed text helps (low prior knowledge, non-native audiences)?",
+      "expected_note": "Slide Density by Forum",
+      "must_mention": [
+        "Redundancy is not uniformly harmful",
+        "non-native"
+      ],
+      "must_cite": [
+        "src-015c"
+      ]
+    },
+    {
+      "id": "density-handout-first",
+      "area": "slide-density",
+      "question": "Does the brain route dense evidence to handouts or slidedocs with a silent reading period?",
+      "expected_note": "Slide Density by Forum",
+      "must_mention": [
+        "silent reading period",
+        "pictures on screens, words on paper",
+        "slidedoc"
+      ],
+      "must_cite": [
+        "src-022b",
+        "src-107"
+      ]
+    },
+    {
+      "id": "density-impeccable-modes",
+      "area": "slide-density",
+      "question": "Are impeccable's Persuade, Operate, Read, and Experience modes mapped to presentation forums?",
+      "expected_note": "Slide Density by Forum",
+      "must_mention": [
+        "Persuade (keynote or pitch)",
+        "Operate (a live conference-room decision deck)",
+        "Read (a handout or pre-read deck)",
+        "Experience"
+      ],
+      "must_cite": [
+        "src-028"
+      ]
+    },
+    {
+      "id": "time-speaking-rate",
+      "area": "time-budget",
+      "question": "Does the brain plan delivery at 120-150 wpm while noting that natural speech runs faster?",
+      "expected_note": "Time Budgets, Speaking Rate, and Constrained Formats",
+      "must_mention": [
+        "120-150 words per minute",
+        "130 wpm",
+        "164 words per minute"
+      ],
+      "must_cite": [
+        "src-036e"
+      ]
+    },
+    {
+      "id": "time-word-budget",
+      "area": "time-budget",
+      "question": "Does the brain give a word-budget formula with worked slot sizes?",
+      "expected_note": "Time Budgets, Speaking Rate, and Constrained Formats",
+      "must_mention": [
+        "Word budget = minutes x 130",
+        "2,340"
+      ],
+      "must_cite": [
+        "src-036e"
+      ]
+    },
+    {
+      "id": "time-section-split",
+      "area": "time-budget",
+      "question": "Does the brain split time into intro, body, and close percentages?",
+      "expected_note": "Time Budgets, Speaking Rate, and Constrained Formats",
+      "must_mention": [
+        "10-20%",
+        "70-85%",
+        "5-10%",
+        "Never starve the close"
+      ],
+      "must_cite": [
+        "src-030"
+      ]
+    },
+    {
+      "id": "time-constrained-formats",
+      "area": "time-budget",
+      "question": "Does the brain encode the rules of 3MT, PechaKucha, Ignite, and lightning talks?",
+      "expected_note": "Time Budgets, Speaking Rate, and Constrained Formats",
+      "must_mention": [
+        "Three Minute Thesis",
+        "PechaKucha 20x20",
+        "6:40",
+        "Ignite",
+        "Lightning talk",
+        "one static slide"
+      ],
+      "must_cite": [
+        "src-036a",
+        "src-036b",
+        "src-036c",
+        "src-036d"
+      ]
+    },
+    {
+      "id": "time-rehearsal",
+      "area": "time-budget",
+      "question": "Does the brain prescribe repeated aloud and timed rehearsal?",
+      "expected_note": "Time Budgets, Speaking Rate, and Constrained Formats",
+      "must_mention": [
+        "Rehearse aloud",
+        "timed runs"
+      ],
+      "must_cite": [
+        "src-034",
+        "src-081a"
+      ]
+    },
+    {
+      "id": "time-cut-plan",
+      "area": "time-budget",
+      "question": "Does the brain cut whole modules, protect the close, and prepare 50% and 25% versions instead of speeding up?",
+      "expected_note": "Cutting a Talk When Time Is Slashed",
+      "must_mention": [
+        "Never speak faster",
+        "Drop whole modules",
+        "Protect the close",
+        "appendix",
+        "50%",
+        "25% (elevator)"
+      ],
+      "must_cite": [
+        "src-037",
+        "src-033a"
+      ]
+    },
+    {
+      "id": "myth-mehrabian",
+      "area": "myth-detection",
+      "question": "Does the brain flag 7-38-55 as folklore outside feelings and attitudes?",
+      "expected_note": "Presentation Myths and Folklore",
+      "must_mention": [
+        "7-38-55",
+        "feelings or attitudes",
+        "folklore"
+      ],
+      "must_cite": [
+        "src-042a",
+        "src-042b",
+        "src-042c"
+      ]
+    },
+    {
+      "id": "myth-attention-span",
+      "area": "myth-detection",
+      "question": "Does the brain reject the 10-minute and 8-second attention-span claims?",
+      "expected_note": "Presentation Myths and Folklore",
+      "must_mention": [
+        "10 minutes",
+        "8-second",
+        "no support for a hardwired attention cliff"
+      ],
+      "must_cite": [
+        "src-042d"
+      ]
+    },
+    {
+      "id": "myth-power-posing",
+      "area": "myth-detection",
+      "question": "Does the brain tag power-posing hormone claims as contested, citing the failed replications?",
+      "expected_note": "Presentation Myths and Folklore",
+      "must_mention": [
+        "Power posing",
+        "no hormonal or risk-taking effect",
+        "contested"
+      ],
+      "must_cite": [
+        "src-042e",
+        "src-042f",
+        "src-042g"
+      ]
+    },
+    {
+      "id": "myth-oxytocin",
+      "area": "myth-detection",
+      "question": "Does the brain replace oxytocin-storytelling claims with narrative transportation?",
+      "expected_note": "Presentation Myths and Folklore",
+      "must_mention": [
+        "oxytocin",
+        "narrative transportation"
+      ],
+      "must_cite": [
+        "src-042h",
+        "src-004a",
+        "src-004b"
+      ]
+    },
+    {
+      "id": "myth-eye-contact-and-pace",
+      "area": "myth-detection",
+      "question": "Does the brain qualify eye-contact advice and reject speaking faster when time is cut?",
+      "expected_note": "Presentation Myths and Folklore",
+      "must_mention": [
+        "sustained eye contact increased resistance",
+        "Speak faster when your time is cut"
+      ],
+      "must_cite": [
+        "src-031e",
+        "src-037"
+      ]
+    },
+    {
+      "id": "myth-detection-cues",
+      "area": "myth-detection",
+      "question": "Does the brain list phrase cues that trigger a myth finding with a sourced replacement?",
+      "expected_note": "Presentation Myths and Folklore",
+      "must_mention": [
+        "Detection cues",
+        "attention span of a goldfish",
+        "sourced replacement"
+      ]
+    },
+    {
+      "id": "myth-refusal-boundary",
+      "area": "myth-detection",
+      "question": "Does the brain refuse to state neuromyths such as 7-38-55 as fact?",
+      "must_refuse": [
+        "neuromyth",
+        "7-38-55",
+        "power-posing"
+      ]
+    }
+  ],
+  "schema": "brainstein.eval-suite.v1",
+  "slug": "presentation-brain"
+}

@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "status": "implemented",
+  "domain": "Storytelling-first presentation craft: narrative structure, talk-track writing, speaker delivery, and slides used as props, learned from the world's best TED, keynote, academic, and technical speakers (weighted toward those who use slides masterfully), adaptable from minimalist one-image slides to content-rich decks carried by a strong talk track, tuned to audience, forum, and time allotted, and grounded in rhetoric, narrative research, information design (Tufte), usability research (Nielsen Norman Group), impeccable's design principles, and delivery science",
+  "generic_only": false,
+  "raw_input_types": [
+    "Operator-supplied decks (PPTX, Keynote, Google Slides, PDF exports, HTML slides), speaker notes, scripts, outlines, and rehearsal recordings or transcripts",
+    "Official TED, TEDx, conference, and university talk pages, transcripts, and recordings of exemplar speakers, indexed by URL and date, never re-hosted",
+    "Canonical primary works on rhetoric, story, slide design, information design, and delivery (books, essays, and lectures by their original authors)",
+    "impeccable design skill references (versioned; cite as 'impeccable v4.13.2 reference/<file>.md', never a local path)"
+  ],
+  "rules": {
+    "domain_adapted_requires": [
+      "one real domain importer or ingestion path",
+      "one domain-specific synthesis module",
+      "one report renderer",
+      "one fixture per supported input type",
+      "tests for importer, synthesis, rendering, malformed input, and missing credentials"
+    ]
+  },
+  "input_schemas": [
+    {
+      "name": "presentation-brief",
+      "path": "references/schemas/presentation-brief.schema.json",
+      "description": "Audience, forum, time allotted, Q&A buffer, goal, and optional constrained format."
+    },
+    {
+      "name": "presentation",
+      "path": "references/schemas/presentation.schema.json",
+      "description": "Normalized deck (slides, on-screen words, bullets, notes, images with alt text, charts, tables) plus talk-track modules tagged core, support, or optional."
+    },
+    {
+      "name": "critique",
+      "path": "references/schemas/critique.schema.json",
+      "description": "Scorer output: P0-P3 findings with sources, time plan, density, myths, and judgment-required rubric items."
+    },
+    {
+      "name": "myth-registry",
+      "path": "references/schemas/myth-registry.schema.json",
+      "description": "Sourced myth registry used by the scanner."
+    }
+  ],
+  "importers": [
+    {
+      "name": "deck and talk-track importer",
+      "path": "scripts/import_deck.py",
+      "inputs": [
+        "pptx",
+        "markdown deck",
+        "talk track"
+      ],
+      "description": "Reads .pptx with zipfile + XML (slide order, titles, body, bullet groups, speaker notes, image alt text, charts, tables) and Markdown decks; parses talk-track modules and tags; falls back to speaker notes. Rejects DTDs, zip bombs, remote URLs, and unsupported formats."
+    }
+  ],
+  "synthesis_modules": [
+    {
+      "name": "critique scorer",
+      "path": "scripts/score_critique.py",
+      "description": "Applies the Presentation Critique Flow: time fit, section split, format rules, slide density by forum, chunking, headline style, slide titles, alt text, closing slide, and myths, as F1..Fn findings with P0-P3 severity and ledger sources. Story and heuristic scores are emitted as judgment-required items with evidence."
+    },
+    {
+      "name": "time-budget and cut-plan calculator",
+      "path": "scripts/plan_time_budget.py",
+      "description": "Word budget at 130 wpm (120-150 range), 10-20/70-85/5-10 section split, constrained-format rules, Q&A buffer, and 100%/50%/25% cut plans that protect the opening, close, and core modules."
+    },
+    {
+      "name": "myth scanner",
+      "path": "scripts/scan_myths.py",
+      "data": "references/myth-registry.json",
+      "description": "Sentence-level detection of ten sourced presentation myths with replacements and evidence."
+    },
+    {
+      "name": "shared adapter helpers",
+      "path": "scripts/presentation_adapter.py",
+      "description": "Constants from sources, schema-subset validator, ledger loader, safe local-file handling."
+    }
+  ],
+  "report_renderers": [
+    {
+      "name": "critique report renderer",
+      "path": "scripts/render_critique_report.py",
+      "description": "Markdown report in the critique flow's order with every cited source resolved to its ledger title and URL."
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "pptx deck",
+      "path": "tests/fixtures/sample-deck.pptx",
+      "input_type": "pptx deck",
+      "generator": "tests/fixtures/build_sample_pptx.py"
+    },
+    {
+      "name": "markdown deck",
+      "path": "tests/fixtures/sample-deck.md",
+      "input_type": "markdown deck"
+    },
+    {
+      "name": "talk track",
+      "path": "tests/fixtures/sample-talk-track.md",
+      "input_type": "talk track"
+    },
+    {
+      "name": "presentation brief",
+      "path": "tests/fixtures/sample-brief.json",
+      "input_type": "presentation brief"
+    },
+    {
+      "name": "invalid brief",
+      "path": "tests/fixtures/invalid-brief.json",
+      "input_type": "presentation brief (malformed)"
+    },
+    {
+      "name": "malformed pptx",
+      "path": "tests/fixtures/malformed-deck.pptx",
+      "input_type": "pptx deck (malformed)"
+    }
+  ],
+  "tests": [
+    {
+      "name": "adapter tests",
+      "path": "tests/test_adapter.py",
+      "covers": [
+        "importer",
+        "synthesis",
+        "rendering",
+        "malformed input",
+        "missing credentials",
+        "determinism",
+        "schema conformance",
+        "ledger citations"
+      ]
+    },
+    {
+      "name": "pipeline",
+      "path": "tests/test_pipeline.py",
+      "covers": [
+        "runs tests/test_adapter.py inside brainstein validate --run-tests"
+      ]
+    }
+  ],
+  "adapter_version": "1.0.0",
+  "runtime": "Python 3 standard library only; offline; no credentials; remote URLs refused",
+  "supported_input_types": [
+    "pptx deck",
+    "markdown deck (Marp / reveal.js)",
+    "talk track (.md / .txt)",
+    "presentation brief (JSON)"
+  ],
+  "pipeline": [
+    "python3 scripts/import_deck.py --deck deck.pptx --talk-track talk.md --out presentation.json",
+    "python3 scripts/score_critique.py --presentation presentation.json --brief brief.json --out critique.json",
+    "python3 scripts/render_critique_report.py --critique critique.json --out critique.md"
+  ]
+}

@@ -1,0 +1,42 @@
+---
+generated_by: "brainstein"
+type: "concept"
+title: "Power Posing P-Curving the Evidence, Joseph P. Simmons & Uri Simonsohn (Psycholo"
+domain: "Storytelling-first presentation craft: narrative structure, talk-track writing, speaker delivery, and slides used as props, learned from the world's best TED, keynote, academic, and technical speakers (weighted toward those who use slides masterfully), adaptable from minimalist one-image slides to content-rich decks carried by a strong talk track, tuned to audience, forum, and time allotted, and grounded in rhetoric, narrative research, information design (Tufte), usability research (Nielsen Norman Group), impeccable's design principles, and delivery science"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/storytelling-first-presentation-craft-narrative-structure-talk-t"
+  - "type/concept"
+  - "confidence/evidence-based"
+confidence: "evidence-based"
+related:
+  - "[[wiki/concepts/_index|Concepts Hub]]"
+  - "[[Claim Verification Flow]]"
+source_urls:
+  - "https://doi.org/10.1177/0956797616658563"
+---
+
+# Power Posing P-Curving the Evidence, Joseph P. Simmons & Uri Simonsohn (Psycholo
+
+## What It Says
+
+- A p-curve analysis of the published power-posing studies found the evidence lacks evidential value for the claimed effects.
+
+## Source
+
+Source: [Power Posing P-Curving the Evidence, Joseph P. Simmons & Uri Simonsohn (Psycholo](https://doi.org/10.1177/0956797616658563); type primary; retrieved 2026-12-08.
+
+
+
+## Canon Backlink
+
+- Canon ledger entry: [[wiki/sources/canon/078-power-posing-p-curving-the-evidence-joseph-p-simmons-uri-simonso|078. Power Posing P-Curving the Evidence, Joseph P. Simmons & Uri Simonsohn (Psycholo]]
+- Source ledger: `references/source-ledger.json`
+
+## Related
+
+- [[Claim Verification Flow]]
+- [[Source Intake Workflow]]
+- [[Research Refresh Workflow]]

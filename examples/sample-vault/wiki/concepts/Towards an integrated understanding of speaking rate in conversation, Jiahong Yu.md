@@ -1,0 +1,43 @@
+---
+generated_by: "brainstein"
+type: "concept"
+title: "Towards an integrated understanding of speaking rate in conversation, Jiahong Yu"
+domain: "Storytelling-first presentation craft: narrative structure, talk-track writing, speaker delivery, and slides used as props, learned from the world's best TED, keynote, academic, and technical speakers (weighted toward those who use slides masterfully), adaptable from minimalist one-image slides to content-rich decks carried by a strong talk track, tuned to audience, forum, and time allotted, and grounded in rhetoric, narrative research, information design (Tufte), usability research (Nielsen Norman Group), impeccable's design principles, and delivery science"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/storytelling-first-presentation-craft-narrative-structure-talk-t"
+  - "type/concept"
+  - "confidence/evidence-based"
+confidence: "evidence-based"
+related:
+  - "[[wiki/concepts/_index|Concepts Hub]]"
+  - "[[Claim Verification Flow]]"
+source_urls:
+  - "https://www.isca-archive.org/interspeech_2006/yuan06_interspeech.html"
+---
+
+# Towards an integrated understanding of speaking rate in conversation, Jiahong Yu
+
+## What It Says
+
+- Empirical American English conversation averages ~164 words per minute per speaker turn and ~196 WPM across elapsed conversation (~236 WPM pause-free), faster than the 150 WPM textbook rule of thumb.
+- Because natural speech runs briskly, stage-planning targets of 120-150 WPM represent deliberate pacing with room for pauses and comprehension rather than natural baseline speed.
+
+## Source
+
+Source: [Towards an integrated understanding of speaking rate in conversation, Jiahong Yu](https://www.isca-archive.org/interspeech_2006/yuan06_interspeech.html); type primary; retrieved 2026-12-08.
+
+
+
+## Canon Backlink
+
+- Canon ledger entry: [[wiki/sources/canon/065-towards-an-integrated-understanding-of-speaking-rate-in-conversa|065. Towards an integrated understanding of speaking rate in conversation, Jiahong Yu]]
+- Source ledger: `references/source-ledger.json`
+
+## Related
+
+- [[Claim Verification Flow]]
+- [[Source Intake Workflow]]
+- [[Research Refresh Workflow]]

@@ -1,0 +1,26 @@
+{
+	"nodes":[
+		{"id":"start","type":"file","file":"wiki/meta/Start Here.md","x":0,"y":0,"width":320,"height":180},
+		{"id":"hot","type":"file","file":"wiki/hot.md","x":380,"y":0,"width":300,"height":170},
+		{"id":"conventions","type":"file","file":"wiki/meta/CONVENTIONS.md","x":740,"y":0,"width":320,"height":200},
+		{"id":"taxonomy","type":"file","file":"wiki/meta/Tag Taxonomy.md","x":740,"y":260,"width":320,"height":180},
+		{"id":"dashboard","type":"file","file":"wiki/meta/dashboard.md","x":380,"y":260,"width":320,"height":210},
+		{"id":"gap","type":"file","file":"wiki/gaps/Controlled evidence on minimalist vs text-rich slides for live business audience.md","x":0,"y":250,"width":320,"height":180},
+		{"id":"question","type":"file","file":"wiki/questions/For a given audience, forum, and time slot, when should a speaker go no-slides,.md","x":0,"y":500,"width":340,"height":180},
+		{"id":"experiment","type":"file","file":"wiki/experiments/Critique one real deck and talk track with the brain's rubric, apply the top thr.md","x":380,"y":540,"width":330,"height":180},
+		{"id":"source-flow","type":"file","file":"wiki/flows/Source Intake Workflow.md","x":1120,"y":0,"width":320,"height":190},
+		{"id":"claim-flow","type":"file","file":"wiki/flows/Claim Verification Flow.md","x":1120,"y":260,"width":320,"height":190}
+	],
+	"edges":[
+		{"id":"o1","fromNode":"start","toNode":"hot","fromSide":"right","toSide":"left"},
+		{"id":"o2","fromNode":"hot","toNode":"conventions","fromSide":"right","toSide":"left"},
+		{"id":"o3","fromNode":"conventions","toNode":"taxonomy","fromSide":"bottom","toSide":"top"},
+		{"id":"o4","fromNode":"taxonomy","toNode":"dashboard","fromSide":"left","toSide":"right"},
+		{"id":"o5","fromNode":"dashboard","toNode":"gap","fromSide":"left","toSide":"right"},
+		{"id":"o6","fromNode":"gap","toNode":"question","fromSide":"bottom","toSide":"top"},
+		{"id":"o7","fromNode":"question","toNode":"experiment","fromSide":"right","toSide":"left"},
+		{"id":"o8","fromNode":"conventions","toNode":"source-flow","fromSide":"right","toSide":"left"},
+		{"id":"o9","fromNode":"source-flow","toNode":"claim-flow","fromSide":"bottom","toSide":"top"},
+		{"id":"o10","fromNode":"claim-flow","toNode":"dashboard","fromSide":"left","toSide":"right"}
+	]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "presentation-brain.presentation-brief.v1",
+  "title": "Presentation brief",
+  "description": "Intake for a critique or a new talk: audience, forum, time allotted, and goal. Collected before any scoring (Presentation Critique Flow).",
+  "type": "object",
+  "required": ["title", "audience", "forum", "time_minutes", "goal"],
+  "properties": {
+    "title": {"type": "string"},
+    "audience": {"type": "string"},
+    "forum": {"type": "string", "enum": ["keynote", "technical", "decision", "pre-read", "ceremonial", "constrained-format"]},
+    "time_minutes": {"type": "number", "minimum": 0.25},
+    "qa_buffer_minutes": {"type": "number", "minimum": 0},
+    "goal": {"type": "string", "enum": ["inform", "persuade", "inspire", "decide"]},
+    "format": {"type": "string", "enum": ["3mt", "pechakucha", "ignite", "lightning", "ted", "elevator"]},
+    "speaker_style": {"type": "string"}
+  }
+}

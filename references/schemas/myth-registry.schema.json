@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "presentation-brain.myth-registry.v1",
+  "title": "Myth registry",
+  "description": "Sourced presentation myths used by scripts/scan_myths.py. Mirrors the Presentation Myths and Folklore note.",
+  "type": "object",
+  "required": ["schema", "myths"],
+  "properties": {
+    "myths": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "myth", "tag", "detect", "evidence", "replacement", "sources"],
+        "properties": {
+          "tag": {"type": "string", "enum": ["folklore", "contested"]},
+          "detect": {"type": "array", "items": {"type": "object", "required": ["pattern"]}},
+          "sources": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

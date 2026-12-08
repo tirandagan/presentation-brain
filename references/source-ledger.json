@@ -1,0 +1,2794 @@
+{
+  "version": 1,
+  "status": "researched",
+  "domain": "Storytelling-first presentation craft: narrative structure, talk-track writing, speaker delivery, and slides used as props, learned from the world's best TED, keynote, academic, and technical speakers (weighted toward those who use slides masterfully), adaptable from minimalist one-image slides to content-rich decks carried by a strong talk track, tuned to audience, forum, and time allotted, and grounded in rhetoric, narrative research, information design (Tufte), usability research (Nielsen Norman Group), impeccable's design principles, and delivery science",
+  "refresh_cadence": "evergreen for canonical books, landmark talks, and peer-reviewed research (annual check); quarterly for Nielsen Norman Group articles, W3C/WCAG guidance, and TED speaker guidelines; monthly for presentation software and AI slide tools; check the impeccable skill version on every release",
+  "rules": {
+    "researched_requires": [
+      "at least two captured sources for fast-moving or high-stakes domains",
+      "at least one official/primary source for lower-risk domains",
+      "retrieved dates, refresh_due dates, source_type, confidence, and claim coverage",
+      "no placeholder/example URLs"
+    ],
+    "accepted_primary_types": [
+      "official",
+      "primary",
+      "vendor",
+      "regulator",
+      "government",
+      "standards",
+      "standards-body",
+      "authority",
+      "api-docs"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src-001",
+      "canon_index": 1,
+      "title": "Resonate: Present Visual Stories that Transform Audiences, Nancy Duarte, 1st ed. (2010)",
+      "url": "https://www.wiley.com/en-us/shop/general-introductory-business-management/resonate-present-visual-stories-that-transform-audiences-p-9780470632017",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Effective persuasive presentations cast the audience as the hero and the presenter as the mentor who guides them across a turning point.",
+        "Alternating between 'what is' and 'what could be' builds narrative contrast and momentum toward a clear call to action.",
+        "A presentation should include a deliberate STAR (Something They'll Always Remember) moment that anchors the core message."
+      ],
+      "notes": "John Wiley & Sons, 1st ed., 2010 (ISBN 978-0-470-63201-7). Practitioner framework synthesizing classical dramatic structure and mythic hero/mentor roles; overlaps with Campbell, Vogler, and Miller."
+    },
+    {
+      "id": "src-002",
+      "canon_index": 2,
+      "title": "The Secret Structure of Great Talks, Nancy Duarte, TEDxEast (2011)",
+      "url": "https://www.ted.com/talks/nancy_duarte_the_secret_structure_of_great_talks",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Iconic persuasive speeches—illustrated by Steve Jobs's 2007 iPhone launch and Martin Luther King Jr.'s 'I Have a Dream'—oscillate repeatedly between current reality and a desired future.",
+        "Visualizing a talk's emotional and rhetorical shape ('sparkline') reveals flat stretches and missing calls to action before rehearsal."
+      ],
+      "notes": "Official TED talk page for Nancy Duarte's TEDxEast talk (November 2011). Case-study analysis of two iconic speeches rather than a large statistical sample; best suited to inspirational and persuasive forums."
+    },
+    {
+      "id": "src-003a",
+      "canon_index": 3,
+      "title": "On Rhetoric: A Theory of Civic Discourse, Aristotle (trans. George A. Kennedy), 2nd ed. (2007)",
+      "url": "https://books.google.com/books/about/On_Rhetoric.html?id=0mxVngEACAAJ",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Persuasion relies on three interdependent modes of proof calibrated to the audience: ethos (speaker credibility), pathos (emotional disposition), and logos (reasoned argument).",
+        "Rhetorical forum determines genre and proof: deliberative (future decisions/boardrooms), forensic (past facts/audits), and epideictic (shared values/keynotes)."
+      ],
+      "notes": "Oxford University Press, 2nd ed., 2007 (ISBN 978-0-19-530509-8), translated by George A. Kennedy. OUP's product page returns an automated bot challenge (HTTP 202), so Google Books' bibliographic record is cited. Written for ancient civic forums; foundational to modern persuasion theory."
+    },
+    {
+      "id": "src-003b",
+      "canon_index": 3,
+      "title": "Poetics, Aristotle (trans. Malcolm Heath), Penguin Classics ed. (1996)",
+      "url": "https://www.penguinrandomhouse.com/books/260883/poetics-by-aristotle/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Cohesive narrative structure requires unity of action—events connected by necessity or probability rather than mere chronological sequence.",
+        "Reversal of fortune (peripeteia) and sudden recognition (anagnorisis) generate narrative tension and cognitive payoff."
+      ],
+      "notes": "Penguin Classics (Penguin Random House), 1996 (ISBN 978-0-14-044636-4), translated by Malcolm Heath. Analyzes Greek tragedy rather than brief non-fiction talks; often misread as a rigid three-act template."
+    },
+    {
+      "id": "src-004a",
+      "canon_index": 4,
+      "title": "The Role of Transportation in the Persuasiveness of Public Narratives, Melanie C. Green and Timothy C. Brock, Journal of Personality and Social Psychology 79(5):701-721 (2000)",
+      "url": "https://researchconnect.buffalo.edu/en/publications/the-role-of-transportation-in-the-persuasiveness-of-public-narrat/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Narrative transportation—mental absorption integrating attention, imagery, and emotion—reduces counterarguing and increases story-consistent beliefs.",
+        "Persuasive belief shifts under transportation occur even when a narrative is explicitly labeled as fiction rather than fact.",
+        "Highly transported audiences notice fewer false notes and evaluate sympathetic protagonists more favorably."
+      ],
+      "notes": "Journal of Personality and Social Psychology, 2000, Vol. 79(5), pp. 701-721; DOI 10.1037/0022-3514.79.5.701 (confirmed via Crossref and PubMed PMID 11079236; APA DOI page uses a JS gate, so lead author Melanie Green's official SUNY University at Buffalo publication record is linked). Lab text experiments; breaks down if credibility or verisimilitude collapses."
+    },
+    {
+      "id": "src-004b",
+      "canon_index": 4,
+      "title": "The Extended Transportation-Imagery Model: A Meta-Analysis of the Antecedents and Consequences of Consumers' Narrative Transportation, Tom van Laer, Ko de Ruyter, Luca M. Visconti, and Martin Wetzels, Journal of Consumer Research 40(5):797-817 (2014)",
+      "url": "https://openaccess.city.ac.uk/id/eprint/18870/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Across 76 published and unpublished studies, narrative transportation robustly increases affective responses, story-consistent beliefs, attitudes, and behavioral intentions while reducing critical thoughts.",
+        "Three storyteller-controlled levers drive transportation: identifiable characters, an imaginable plot, and verisimilitude (lifelike plausibility)."
+      ],
+      "notes": "Journal of Consumer Research, 2014, Vol. 40(5), pp. 797-817; DOI 10.1086/673383 (confirmed via Crossref; OUP publisher page returns HTTP 403 to automated fetchers, so lead author Tom van Laer's official City Research Online open-access repository record is linked). Mostly text and video consumer studies rather than live boardroom talks."
+    },
+    {
+      "id": "src-005",
+      "canon_index": 5,
+      "title": "Storyworthy: Engage, Teach, Persuade, and Change Your Life through the Power of Storytelling, Matthew Dicks, 1st ed. (2018)",
+      "url": "https://newworldlibrary.com/product/storyworthy",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Every compelling personal story pivots on a 'five-second moment' of transformation contrasted sharply against the speaker's opening state.",
+        "Replacing chronological 'and then' links with 'but' and 'therefore' turns flat event logs into causal narrative tension.",
+        "Stakes mechanics (the elephant in the room, loading the audience's backpack, and breadcrumbs) sustain suspense across short spoken tales."
+      ],
+      "notes": "New World Library, 1st ed., 2018. Written by a 50+-time Moth StorySLAM winner; optimized for 3-to-7-minute personal stage stories and keynotes, not analytical or status-update slide decks."
+    },
+    {
+      "id": "src-006",
+      "canon_index": 6,
+      "title": "How to Tell a Story: The Essential Guide to Memorable Storytelling from The Moth, The Moth, Meg Bowles, Catherine Burns, Jenifer Hixson, Sarah Austin Jenness, and Kate Tellers, 1st ed. (2022)",
+      "url": "https://www.penguinrandomhouse.com/books/635183/how-to-tell-a-story-by-meg-bowles-catherine-burns-jenifer-hixson-sarah-austin-jenness-and-kate-tellers-foreword-by-padma-lakshmi-introduction-by-chenjerai-kumanyika/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Effective live spoken stories center on high personal stakes and genuine change ('why this story, why now?') rather than essays, rants, or stand-up routines.",
+        "Presenters should memorize their opening and closing lines but rehearse the middle aloud without verbatim scripting so live delivery stays human and responsive."
+      ],
+      "notes": "Crown / Penguin Random House, 2022 (hardcover ISBN 978-0-593-13900-4; paperback ISBN 978-0-593-13902-8). Grounded in 25+ years of live Moth coaching; built for note-free, slide-free monologues and requires adaptation for analytical or multi-slide business presentations."
+    },
+    {
+      "id": "src-007",
+      "canon_index": 7,
+      "title": "The Greatest Sales Deck I've Ever Seen, Andy Raskin, Medium / The Mission (2016)",
+      "url": "https://web.archive.org/web/20230529060159/https://medium.com/the-mission/the-greatest-sales-deck-ive-ever-seen-4f4ef3391ba0",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "High-converting B2B sales and category-creation decks open by naming a big, undeniable shift in the world rather than pitching product features or insulting the buyer with a 'problem' slide.",
+        "The five-step strategic narrative arc moves from External Change to Winners and Losers, Teasing the Promised Land, Features as 'Magic Gifts,' and Proof."
+      ],
+      "notes": "Published September 2016 on Medium (The Mission); archived Wayback Machine snapshot linked because live Medium returns HTTP 403 to automated fetchers (author's site https://andyraskin.com/ also confirmed live). Unvalidated empirically and overused into SaaS cliché; unsuitable for neutral status or technical reviews."
+    },
+    {
+      "id": "src-008",
+      "canon_index": 8,
+      "title": "Made to Stick: Why Some Ideas Survive and Others Die, Chip Heath and Dan Heath, 1st ed. (2007)",
+      "url": "https://www.penguinrandomhouse.com/books/77687/made-to-stick-by-chip-heath-and-dan-heath/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Memorable messages follow six traits (SUCCESs): Simple core, Unexpected curiosity gaps, Concrete sensory specifics, Credible proof, Emotional stakes, and Stories as mental flight simulators.",
+        "The 'Curse of Knowledge' causes domain experts to speak in abstractions that audiences cannot decode or recall without concrete examples."
+      ],
+      "notes": "Random House / Penguin Random House, 2007 (ISBN 978-1-4000-6428-1; author site https://heathbrothers.com/books/made-to-stick/ also confirmed). Grounded in cognitive and social psychology studies synthesized into a practitioner checklist; the SUCCESs framework as a combined package is not directly tested as a single experimental construct."
+    },
+    {
+      "id": "src-009",
+      "canon_index": 9,
+      "title": "The Pyramid Principle: Logic in Writing and Thinking, Barbara Minto, 3rd ed. (2009)",
+      "url": "https://www.pearson.com/en-gb/subject-catalog/p/the-pyramid-principle/P200000015259/9781292763255",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Executive and decision-oriented communication should lead with the governing answer at the top of a pyramid supported by logically grouped, MECE (mutually exclusive, collectively exhaustive) arguments.",
+        "Openings should frame the governing recommendation with an SCQ (Situation, Complication, Question) narrative before diving into supporting evidence."
+      ],
+      "notes": "Pearson / FT Publishing International, 3rd ed., 2009 (orig. 1987; author site https://www.barbaraminto.com/ also confirmed). Gold standard for executive briefings and board decks; opposite of suspenseful keynote storytelling and must be chosen according to forum and audience expectation."
+    },
+    {
+      "id": "src-010",
+      "canon_index": 10,
+      "title": "Words Like Loaded Pistols: Rhetoric from Aristotle to Obama, Sam Leith, US ed. (2012; UK 2011)",
+      "url": "https://www.hachettebookgroup.com/titles/sam-leith/words-like-loaded-pistols/9781541603738/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Classical rhetorical figures—such as tricolon, anaphora, antithesis, and chiasmus—make spoken talk tracks rhythmic, quotable, and far easier to process aloud than written slide prose.",
+        "Understanding the five canons and three appeals as a unified toolkit lets speakers deliberately shape tone, phrasing, and cadence."
+      ],
+      "notes": "Profile Books (UK, 2011) and Basic Books / Hachette (US, 2012; current Basic Books catalog ISBN 978-1-5416-0373-8). Accessible popular synthesis of classical rhetoric rather than original research; does not address visual slide design."
+    },
+    {
+      "id": "src-011",
+      "canon_index": 11,
+      "title": "Presentation Zen: Simple Ideas on Presentation Design and Delivery, Garr Reynolds, 3rd ed. (2019/2020)",
+      "url": "https://www.peachpit.com/store/presentation-zen-simple-ideas-on-presentation-design-9780135800911",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Restraint, empty space, and one clear idea per slide reduce visual clutter and keep attention on the speaker.",
+        "Slides should function as visual anchors paired with an analog-planned story rather than as standalone text documents."
+      ],
+      "notes": "New Riders / Peachpit (Pearson), 3rd ed., published Dec 2019 (copyright 2020), ISBN 9780135800911. Caveat: minimalist photo-first slides break down in dense analytical or executive decision forums and risk decorative seductive details if images are not structurally relevant."
+    },
+    {
+      "id": "src-012",
+      "canon_index": 12,
+      "title": "Advanced Presentations by Design: Creating Communication that Drives Action, Andrew V. Abela, 2nd ed. (2013)",
+      "url": "https://www.wiley.com/en-us/shop/general-introductory-business-management/advanced-presentations-by-design-creating-communication-that-drives-action-2nd-edition-p-9781118347911",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Forum dictates visual style: distinguish minimalist ballroom decks from information-rich conference-room slides built to drive executive action.",
+        "Structured persuasion combines audience analysis, logical sequencing, and scannable visual layouts rather than defaulting to either bare images or bullet walls."
+      ],
+      "notes": "Pfeiffer / Wiley, 2nd ed., 2013, ISBN 9781118347911. Caveat: conference-room layouts can slip into visual density if presenters read slides aloud instead of guiding the eye."
+    },
+    {
+      "id": "src-013",
+      "canon_index": 13,
+      "title": "Multimedia Learning, Richard E. Mayer, 3rd ed. (2020)",
+      "url": "https://doi.org/10.1017/9781316941355",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Dual-channel processing and limited working-memory capacity mean learners comprehend better from graphics paired with spoken narration than from text-heavy slides read aloud.",
+        "Coherence and redundancy principles favor excluding extraneous decorative material and verbatim on-screen narration."
+      ],
+      "notes": "Cambridge University Press, 3rd ed., 2020, DOI 10.1017/9781316941355 (print ISBN 9781316638088). Caveat: boundary conditions apply—brief on-screen keywords can aid novices, non-native speakers, and audiences encountering unfamiliar jargon."
+    },
+    {
+      "id": "src-014a",
+      "canon_index": 14,
+      "title": "The Craft of Scientific Presentations: Critical Steps to Succeed and Critical Errors to Avoid, Michael Alley, 2nd ed. (2013)",
+      "url": "https://link.springer.com/book/10.1007/978-1-4419-8279-7",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Replacing topic-phrase headlines and bulleted lists with a concise sentence assertion supported by visual evidence improves clarity in technical and scientific talks.",
+        "Speech-first preparation and deliberate visual emphasis counter default slideware templates."
+      ],
+      "notes": "Springer, 2nd ed., 2013, DOI 10.1007/978-1-4419-8279-7. Caveat: optimized for STEM and instructional briefings; strict sentence headlines across long creative or visionary keynotes can feel rigid or cause reading fatigue."
+    },
+    {
+      "id": "src-014b",
+      "canon_index": 14,
+      "title": "How the Design of Presentation Slides Affects Audience Comprehension: A Case for the Assertion-Evidence Approach, Joanna K. Garner & Michael Alley (2013)",
+      "url": "https://www.ijee.ie/articles/Vol29-6/23_ijee2791ns.pdf",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "In a controlled technical-lecture study (n=110), assertion-evidence slides produced higher audience comprehension, fewer misconceptions, lower perceived cognitive load, and stronger delayed recall than default topic-bullet slides."
+      ],
+      "notes": "International Journal of Engineering Education, Vol. 29, No. 6, pp. 1564-1579, 2013 (IJEE does not assign Crossref DOIs; direct journal PDF). Caveat: single-domain engineering sample; generalizability to non-technical persuasive forums requires judgment."
+    },
+    {
+      "id": "src-014c",
+      "canon_index": 14,
+      "title": "Slide Structure Can Influence the Presenter's Understanding of the Presentation's Content, Joanna K. Garner & Michael Alley (2016)",
+      "url": "https://writing.engr.psu.edu/Garner_et_al_2016.pdf",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Authoring slides with the assertion-evidence structure significantly improved presenters' own conceptual understanding of complex technical material compared to default bulleted slide creation (n=120)."
+      ],
+      "notes": "International Journal of Engineering Education, Vol. 32, No. 1(A), pp. 39-54, 2016 (direct Penn State author PDF; listed with collaborator Shannon Aippersbach on assertion-evidence.com). Caveat: undergraduate engineering sample."
+    },
+    {
+      "id": "src-015a",
+      "canon_index": 15,
+      "title": "Effectiveness of PowerPoint presentations in lectures, Robert A. Bartsch & Kristi M. Cobern (2003)",
+      "url": "https://doi.org/10.1016/S0360-1315(03)00027-7",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Adding non-relevant decorative graphics and gratuitous slide effects lowers audience recall compared with clean text or content-relevant visuals, even when audiences rate decorated slides as more entertaining."
+      ],
+      "notes": "Computers & Education, Vol. 41, No. 1, pp. 77-86, 2003, Elsevier, DOI 10.1016/S0360-1315(03)00027-7. Caveat: university classroom context."
+    },
+    {
+      "id": "src-015b",
+      "canon_index": 15,
+      "title": "Slide presentations as speech suppressors: When and why learners miss oral information, Christof Wecker (2012)",
+      "url": "https://doi.org/10.1016/j.compedu.2012.01.013",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Regular text-dense slides suppress retention of spoken information because audiences prioritize reading on-screen prose over attending to oral delivery.",
+        "Concise keyword slides avoid the speech-suppression effect while still orienting listeners."
+      ],
+      "notes": "Computers & Education, Vol. 59, No. 2, pp. 260-273, 2012, Elsevier, DOI 10.1016/j.compedu.2012.01.013. Caveat: experimental lecture setting."
+    },
+    {
+      "id": "src-015c",
+      "canon_index": 15,
+      "title": "Verbal redundancy in multimedia learning environments: A meta-analysis, Olusola O. Adesope & John C. Nesbit (2012)",
+      "url": "https://doi.org/10.1037/a0026147",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Verbal redundancy is not uniformly harmful: while verbatim text accompanying complex diagrams overloads learners, brief spoken-plus-printed redundancy can aid low-prior-knowledge learners and text-only or slower-paced contexts."
+      ],
+      "notes": "Journal of Educational Psychology, 2012, APA, DOI 10.1037/a0026147. Caveat: meta-analysis spans instructional multimedia broadly rather than only live talks; establishes key boundary conditions on strict anti-text dogma."
+    },
+    {
+      "id": "src-015d",
+      "canon_index": 15,
+      "title": "Keep it Coherent: A Meta-Analysis of the Seductive Details Effect, Narayankripa Sundararajan & Olusola O. Adesope (2020)",
+      "url": "https://doi.org/10.1007/s10648-020-09522-4",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Interesting but structurally irrelevant text, anecdotes, or decorative visuals (seductive details) produce a statistically significant negative effect on learning and retention across studies."
+      ],
+      "notes": "Educational Psychology Review, 2020, Springer, DOI 10.1007/s10648-020-09522-4. Caveat: effect magnitude varies by pacing and learner expertise; warns directly against purely decorative TED-style stock photography."
+    },
+    {
+      "id": "src-016",
+      "canon_index": 16,
+      "title": "Cognitive Load Theory, John Sweller, Paul Ayres, & Slava Kalyuga (2011)",
+      "url": "https://link.springer.com/book/10.1007/978-1-4419-8126-4",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Working memory is sharply constrained; slide and talk design should minimize extraneous load (split attention, redundant prose) to preserve capacity for intrinsic and germane processing.",
+        "Expertise reversal means scaffolds helpful for novices can become redundant distractions for expert audiences."
+      ],
+      "notes": "Springer New York, 2011, DOI 10.1007/978-1-4419-8126-4 (builds on Sweller's 1988 Cognitive Science paper, DOI 10.1207/s15516709cog1202_4). Caveat: instructional-design framework; requires calibration for persuasive or emotional speaking contexts."
+    },
+    {
+      "id": "src-017",
+      "canon_index": 17,
+      "title": "The Visual Display of Quantitative Information, Edward R. Tufte, 2nd ed. (2001)",
+      "url": "https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Graphical integrity requires visual proportions to match numerical quantities (Lie Factor near 1) with clear, direct labeling.",
+        "Eliminating non-data visual clutter and maximizing data-ink improves clarity in dense quantitative displays.",
+        "Small multiples enable rapid multivariate comparison within a single visual field."
+      ],
+      "notes": "Graphics Press LLC, 2nd ed. 2001 (1st ed. 1983). Caveats: strict data-ink minimalism and anti-chartjunk dogma are contested for presentation recall (see Bateman et al. 2010 and Borkin et al. 2013); anti-pie-chart blanket rule nuanced by Skau & Kosara (2016)."
+    },
+    {
+      "id": "src-018a",
+      "canon_index": 18,
+      "title": "Useful Junk? The Effects of Visual Embellishment on Comprehension and Memorability of Charts, Scott Bateman, Regan L. Mandryk, Carl Gutwin, Aaron Genest, David McDine, and Christopher Brooks (CHI 2010)",
+      "url": "https://doi.org/10.1145/1753326.1753716",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Visual embellishments in charts did not degrade immediate comprehension accuracy compared to minimalist equivalents.",
+        "Embellished charts produced significantly stronger long-term recall (after 2-3 weeks) than plain Tufte-style charts.",
+        "Challenges strict anti-chartjunk minimalism for presentation contexts where audience memorability matters."
+      ],
+      "notes": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '10), pp. 2573-2582, ACM, 2010. DOI confirmed via CrossRef and doi.org handle API (resolves to dl.acm.org). Small lab sample (20 participants) using Nigel Holmes charts; boundary conditions apply when embellishment distorts data scales."
+    },
+    {
+      "id": "src-018b",
+      "canon_index": 18,
+      "title": "What Makes a Visualization Memorable?, Michelle A. Borkin, Azalea A. Vo, Zoya Bylinskii, Phillip Isola, Shashank Sunkavalli, Aude Oliva, and Hanspeter Pfister (IEEE TVCG, 2013)",
+      "url": "https://doi.org/10.1109/TVCG.2013.234",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Human-recognizable pictorial objects, distinctive layouts, and higher visual density strongly increase chart memorability compared to minimalist standard charts.",
+        "Attributes that optimize quick analytical reading do not automatically optimize long-term recall.",
+        "Presentation designers should balance perceptual accuracy with memorable visual anchors depending on forum and goal."
+      ],
+      "notes": "IEEE Transactions on Visualization and Computer Graphics, vol. 19, no. 12, pp. 2306-2315, Dec 2013. DOI confirmed via CrossRef and doi.org handle API (resolves to ieeexplore.ieee.org/document/6634103/). Tested memorability of over 2,000 visualizations; memorability alone does not guarantee accurate quantitative decoding."
+    },
+    {
+      "id": "src-019a",
+      "canon_index": 19,
+      "title": "Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods, William S. Cleveland and Robert McGill (JASA, 1984)",
+      "url": "https://doi.org/10.1080/01621459.1984.10478080",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Human quantitative judgment accuracy follows an empirical hierarchy of elementary perceptual tasks: position along a common scale outperforms non-aligned position, length, angle/slope, area, and volume/shading.",
+        "Choosing higher-accuracy visual encodings (e.g., bar or dot plots over area or pie charts) reduces quantitative reading error."
+      ],
+      "notes": "Journal of the American Statistical Association, vol. 79, no. 387, pp. 531-554, Sep 1984. DOI confirmed via CrossRef and doi.org handle API (resolves to tandfonline.com). Core ranking replicated by Heer & Bostock (2010), though task context, chart size, and part-to-whole goals (Skau & Kosara 2016) modulate strict adherence."
+    },
+    {
+      "id": "src-019b",
+      "canon_index": 19,
+      "title": "Crowdsourcing Graphical Perception: Using Mechanical Turk to Assess Visualization Design, Jeffrey Heer and Michael Bostock (CHI 2010)",
+      "url": "https://idl.uw.edu/papers/crowdsourcing-graphical-perception",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Replicated Cleveland and McGill's 1984 graphical perception hierarchy at scale via crowdsourced experiments, confirming the advantage of aligned position encodings.",
+        "Demonstrated that rectangular area comparisons (treemaps) and circular area comparisons carry higher perceptual error than length/position encodings."
+      ],
+      "notes": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '10), pp. 203-212, ACM, 2010 (DOI: 10.1145/1753326.1753357). Verified via author lab page (UW Interactive Data Lab) and CrossRef/doi.org."
+    },
+    {
+      "id": "src-020",
+      "canon_index": 20,
+      "title": "Storytelling with Data: A Data Visualization Guide for Business Professionals, Cole Nussbaumer Knaflic (1st ed. 2015; 10th Anniversary ed. 2025/2026)",
+      "url": "https://www.wiley.com/en-us/shop/general-introductory-mathematics/storytelling-with-data-a-data-visualization-guide-for-business-professionals-p-9781119002253",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Separate exploratory analysis from explanatory communication; show only the data needed to support the core takeaway.",
+        "Reduce cognitive load on slides by stripping non-essential gridlines, borders, and legends, pushing context to neutral gray and using one strategic accent color with direct annotations.",
+        "Anchor visual hierarchy and slide headlines to the specific audience, mechanism, and desired action."
+      ],
+      "notes": "Wiley, 1st ed. Nov 2015 (ISBN 978-1-119-00225-3); 10th Anniversary ed. 2025/2026. Follow-ups (Wiley): Let's Practice! (2019), Storytelling with You (2022), Before and After (with Cisneros & Velez, 2025). Caveats: lighter formal cognitive-science grounding than academic texts; original anti-pie stance softened post-Skau & Kosara (2016)."
+    },
+    {
+      "id": "src-021",
+      "canon_index": 21,
+      "title": "Beautiful Evidence, Edward R. Tufte (1st ed., 2006)",
+      "url": "https://www.edwardtufte.com/book/beautiful-evidence/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Analytical displays should integrate words, numbers, and images seamlessly rather than segregating prose from evidence.",
+        "Sparklines provide intense, word-sized inline graphics for compact comparison of trends and baselines.",
+        "Presentation evidence must show comparisons, causality, multivariate structure, and documented sources."
+      ],
+      "notes": "Graphics Press LLC, 1st ed. 2006. Chapter 7 incorporates The Cognitive Style of PowerPoint. Caveats: optimized for high-resolution print and analytical handouts rather than projected stage slides."
+    },
+    {
+      "id": "src-022a",
+      "canon_index": 22,
+      "title": "The Cognitive Style of PowerPoint: Pitching Out Corrupts Within, Edward R. Tufte, 2nd ed. (2006)",
+      "url": "https://www.edwardtufte.com/book/the-cognitive-style-of-powerpoint-pitching-out-corrupts-within-ebook/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "contested",
+      "claims": [
+        "Default bulleted slideware templates enforce low data density, deeply nested bullet hierarchies, and sequential fragmentation that weaken analytical reasoning.",
+        "Over-reliance on slideware templates encourages sales-pitch framing even in high-stakes technical reviews."
+      ],
+      "notes": "Graphics Press LLC, 2nd ed. 2006 (1st ed. 2003); also Ch. 7 of Beautiful Evidence (2006). Controversy: critics argue Tufte over-attributes institutional risk culture and communication failures in the NASA Space Shuttle Columbia disaster to PowerPoint alone, and conflates bad bullet-template habits with all slide-supported speaking."
+    },
+    {
+      "id": "src-022b",
+      "canon_index": 22,
+      "title": "PowerPoint Does Rocket Science--and Better Techniques for Technical Reports (Presentation Advice on Handouts and Meetings), Edward R. Tufte (edwardtufte.com)",
+      "url": "https://www.edwardtufte.com/notebook/powerpoint-does-rocket-science-and-better-techniques-for-technical-reports/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "contested",
+      "claims": [
+        "For data-heavy technical or executive meetings, replace bulleted slide decks with dense, high-resolution paper handouts (such as folded 11x17 briefs) or wall-scale supergraphics.",
+        "Open evidence-heavy meetings with a silent reading period so participants absorb full context in parallel before discussion, reserving projection for high-resolution images."
+      ],
+      "notes": "Author's official notebook on edwardtufte.com (see also microsofts-ceo-wants-et-method-of-presentation-not-powerpoint). Caveats: strong fit for technical reviews and executive memos, but poorly suited to keynote stages, persuasive talks, or large auditoriums without table surfaces."
+    },
+    {
+      "id": "src-023a",
+      "canon_index": 23,
+      "title": "Visual Hierarchy in UX: Definition, Kelley Gordon (Nielsen Norman Group, Jan 17, 2021)",
+      "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Visual hierarchy organizes elements so the viewer's eye consumes information in the exact order of intended importance.",
+        "Primary levers are scale, color/contrast, and spatial grouping; flat hierarchy forces audiences to hunt across a slide."
+      ],
+      "notes": "Nielsen Norman Group article, Jan 17, 2021 (companion: 5 Principles of Visual Design in UX, Mar 1, 2020). Boundary condition: NN/g studies self-paced screens and web pages, not projected slides paced by a live speaker."
+    },
+    {
+      "id": "src-023b",
+      "canon_index": 23,
+      "title": "Proximity Principle in Visual Design, Aurora Harley (Nielsen Norman Group, Aug 2, 2020)",
+      "url": "https://www.nngroup.com/articles/gestalt-proximity/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Objects placed close together are perceived as a unified group, reducing the need for heavy borders or container boxes on slides.",
+        "Direct spatial proximity between labels, callouts, and data marks lowers visual scanning effort."
+      ],
+      "notes": "Nielsen Norman Group article, Aug 2, 2020, grounded in Gestalt perceptual psychology. Boundary condition: written for web/UI layouts; applies directly to slide spatial grouping."
+    },
+    {
+      "id": "src-023c",
+      "canon_index": 23,
+      "title": "Similarity Principle in Visual Design, Aurora Harley (Nielsen Norman Group, Sep 6, 2020)",
+      "url": "https://www.nngroup.com/articles/gestalt-similarity/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Elements sharing visual attributes (color, shape, size, typography) are perceived as functionally or categorically related.",
+        "Avoid accidental visual similarity across unrelated slide elements, and reserve shared accent colors for linked data series or recurring concepts."
+      ],
+      "notes": "Nielsen Norman Group article, Sep 6, 2020, grounded in Gestalt perceptual psychology. Boundary condition: written for web/UI layouts; directly transferable to slide design systems."
+    },
+    {
+      "id": "src-023d",
+      "canon_index": 23,
+      "title": "F-Shaped Pattern of Reading on the Web: Misunderstood, But Still Relevant, Kara Pernice (Nielsen Norman Group, Nov 12, 2017)",
+      "url": "https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Unformatted blocks of text trigger F-shaped scanning where readers fixate on top lines and left edges while skipping lower-right detail.",
+        "Front-loading key words in slide titles and concise list items ensures scanners capture the point quickly."
+      ],
+      "notes": "Nielsen Norman Group eyetracking synthesis, Nov 12, 2017 (revisiting Jakob Nielsen's 2006 study). Boundary condition: eyetracking measured self-paced web pages, not projected slides competing with live speech."
+    },
+    {
+      "id": "src-023e",
+      "canon_index": 23,
+      "title": "The Layer-Cake Pattern of Scanning Content on the Web, Kara Pernice (Nielsen Norman Group, Aug 4, 2019)",
+      "url": "https://www.nngroup.com/articles/layer-cake-pattern-scanning/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Distinct, informative headings shift eye movement from inefficient F-scanning to horizontal layer-cake scanning of headers.",
+        "Clear assertion headlines and subheadings on slides or leave-behind decks let audiences orient rapidly without reading dense body copy."
+      ],
+      "notes": "Nielsen Norman Group eyetracking study, Aug 4, 2019. Boundary condition: measured on web pages; useful for structured slides and async read-ahead decks."
+    },
+    {
+      "id": "src-024",
+      "canon_index": 24,
+      "title": "10 Usability Heuristics for User Interface Design, Jakob Nielsen (Nielsen Norman Group, Apr 24, 1994; updated Jan 30, 2024)",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Aesthetic and minimalist design warns that every extra unit of information competes with relevant signal and lowers relative visibility.",
+        "Recognition rather than recall favors direct on-chart labels and persistent visual cues over forcing audiences to memorize legends or prior slides.",
+        "Match between system and the real world requires using the audience's vocabulary and familiar conventions rather than internal jargon."
+      ],
+      "notes": "Nielsen Norman Group foundational heuristics derived from empirical usability factor analysis (1994; updated Jan 30, 2024). Boundary condition: formulated for interactive UIs; select heuristics (minimalism, recognition, consistency, real-world match) transfer cleanly to slide critique."
+    },
+    {
+      "id": "src-025",
+      "canon_index": 25,
+      "title": "The Non-Designer's Design Book, Robin Williams, 4th ed. (2014/2015)",
+      "url": "https://www.peachpit.com/store/non-designers-design-book-the-9780133966152",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Four foundational layout principles—Contrast, Repetition, Alignment, and Proximity (CRAP)—give non-designers a reliable grammar for clear visual hierarchy on slides.",
+        "Deliberate type contrast and whitespace grouping eliminate accidental clutter without requiring custom illustration."
+      ],
+      "notes": "Peachpit Press (Pearson), 4th ed., published 2014 (copyright 2015), ISBN 9780133966152. Caveat: print-oriented examples; covers layout mechanics rather than narrative or talk-track design."
+    },
+    {
+      "id": "src-026",
+      "canon_index": 26,
+      "title": "Thinking with Type: A Critical Guide for Designers, Writers, Editors, and Students, Ellen Lupton, 3rd ed. (2024)",
+      "url": "https://papress.com/products/thinking-with-type-3-edition",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Disciplined typography across Letter, Text, and Grid systems establishes clear visual hierarchy, scannability, and modular consistency across multi-element layouts.",
+        "Intentional scale, weight, spacing, and column alignment prevent competing focal points."
+      ],
+      "notes": "Princeton Architectural Press (Chronicle Books), 3rd Revised and Expanded ed., March 2024, ISBN 9781797226828. Caveat: geared toward print and web typography; presenters must scale sizes upward for projection distance."
+    },
+    {
+      "id": "src-027a",
+      "canon_index": 27,
+      "title": "impeccable Design Skill v4.13.2 - Craft Floor, Paul Bakaus (2026)",
+      "url": "https://github.com/pbakaus/impeccable/blob/skill-v4.13.2/skill/reference/craft-floor.md",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Enforces concrete visual quality floors: accessible text contrast (4.5:1 body, 3:1 large), disciplined spacing (more space above headings than below), readable measure, and single-method elevation.",
+        "Rejects generic AI/template defaults such as redundant card grids, eyebrow kickers above headings, gradient text, decorative glass/blur, and emoji standing in for consistent icons.",
+        "Requires verifying the rendered visual result at real display sizes rather than trusting code or intentions."
+      ],
+      "notes": "File: reference/craft-floor.md. Open-source design skill repository pbakaus/impeccable, release tag skill-v4.13.2 (also documented at impeccable.style). Built for web/native UI; visual craft, typography, contrast, and anti-slop rules adapt well to slide decks."
+    },
+    {
+      "id": "src-027b",
+      "canon_index": 27,
+      "title": "impeccable Design Skill v4.13.2 - Distill, Paul Bakaus (2026)",
+      "url": "https://github.com/pbakaus/impeccable/blob/skill-v4.13.2/skill/reference/distill.md",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Strip visual designs to their single primary purpose by eliminating redundant copy, nested containers, unnecessary cards, and competing accents.",
+        "Limit palettes to neutrals plus 1-2 intentional colors and restrain typography to one family with clear scale and weight steps without sacrificing clarity."
+      ],
+      "notes": "File: reference/distill.md. Open-source design skill repository pbakaus/impeccable, release tag skill-v4.13.2. Provides systematic simplification workflow applicable to overstuffed slides."
+    },
+    {
+      "id": "src-027c",
+      "canon_index": 27,
+      "title": "impeccable Design Skill v4.13.2 - Quieter, Paul Bakaus (2026)",
+      "url": "https://github.com/pbakaus/impeccable/blob/skill-v4.13.2/skill/reference/quieter.md",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Reduce visual intensity through lower color saturation, neutral dominance (accent limited to ~10%), lighter typographic weights, and generous whitespace without collapsing into generic flatness.",
+        "Never use plain gray text on colored surfaces; tint neutrals from the surface hue and retain clear hierarchy anchors."
+      ],
+      "notes": "File: reference/quieter.md. Open-source design skill repository pbakaus/impeccable, release tag skill-v4.13.2. Directly informs toning down noisy, over-saturated slide decks while preserving brand POV."
+    },
+    {
+      "id": "src-027d",
+      "canon_index": 27,
+      "title": "impeccable Design Skill v4.13.2 - Bolder, Paul Bakaus (2026)",
+      "url": "https://github.com/pbakaus/impeccable/blob/skill-v4.13.2/skill/reference/bolder.md",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Amplify flat sections by committing fully to one decisive structural or typographic move within the existing visual system, then quieting everything around it.",
+        "Use the skeleton test (stripping copy to inspect bare hierarchy and rhythm) so boldness comes from layout conviction rather than adding decorative effects."
+      ],
+      "notes": "File: reference/bolder.md. Open-source design skill repository pbakaus/impeccable, release tag skill-v4.13.2. Helps elevate bland keynote or hero slides without introducing gratuitous effects."
+    },
+    {
+      "id": "src-028",
+      "canon_index": 28,
+      "title": "impeccable Design Skill v4.13.2 - Core Principles and Modes, Paul Bakaus (2026)",
+      "url": "https://github.com/pbakaus/impeccable/blob/skill-v4.13.2/skill/SKILL.src.md",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Scale visual ambition to the surface's mode: Persuade and Experience warrant bold POV and imagery, whereas Operate and Read prioritize precision, scannability, and restraint.",
+        "Honor the brief's pinned constraints and distinguish targeted refinement (preserving incumbent identity) from full redesign."
+      ],
+      "notes": "File: SKILL.src.md. Open-source design skill repository pbakaus/impeccable, release tag skill-v4.13.2 (also shipped at .agents/skills/impeccable/SKILL.md and impeccable.style). Its 4 modes map cleanly onto keynote/pitch (Persuade), showcase (Experience), analytical review (Operate), and read-ahead deck (Read)."
+    },
+    {
+      "id": "src-029a",
+      "canon_index": 29,
+      "title": "Making Events Accessible: Checklist for meetings, conferences, training, and presentations, W3C Web Accessibility Initiative (WAI)",
+      "url": "https://www.w3.org/WAI/teach-advocate/accessible-presentations/",
+      "source_type": "standards",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Presenters should verbalize essential visual information aloud, avoid visual-only references, use microphones, repeat audience questions, and share accessible slides in advance.",
+        "Inclusive presentation design and delivery (captions, readable typography, clear pacing) benefit both disabled attendees and wider international or hybrid audiences."
+      ],
+      "notes": "W3C WAI living guidance (evolved from and hosted at the WAI accessible-presentations URL). Caveat: living standard subject to periodic WAI updates."
+    },
+    {
+      "id": "src-029b",
+      "canon_index": 29,
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation (October 5, 2023)",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "source_type": "standards",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Text should meet at least WCAG 2.2 Level AA contrast ratios (4.5:1 normal text, 3:1 large text under SC 1.4.3; 7:1 / 4.5:1 for Level AAA under SC 1.4.6).",
+        "Meaningful graphical objects such as charts and icons require at least 3:1 contrast against adjacent colors (SC 1.4.11) and must not rely on color alone."
+      ],
+      "notes": "W3C Recommendation, published Oct 5, 2023. Caveat: screen-calibrated contrast ratios often need extra headroom on washed-out conference projectors."
+    },
+    {
+      "id": "src-030",
+      "canon_index": 30,
+      "title": "The Art of Public Speaking, Stephen E. Lucas (13th ed., 2020; 2023 Release with Paul Stob)",
+      "url": "https://www.mheducation.com/highered/product/the-art-of-public-speaking-lucas.html",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Speech time budgeting generally allocates roughly 10-20% to the introduction, 70-85% to the body, and 5-10% to the conclusion.",
+        "Effective public speaking adapts organization, vocal pacing, pauses, and physical delivery to the specific audience, occasion, and room.",
+        "Structured preparation and rehearsal reduce nervousness and improve clarity across live and online forums."
+      ],
+      "notes": "McGraw-Hill Higher Education; 13th edition (2020) and updated 2023 Release co-authored with Paul Stob adding online-delivery guidance."
+    },
+    {
+      "id": "src-031a",
+      "canon_index": 31,
+      "title": "When do gestures communicate? A meta-analysis, Autumn B. Hostetter (Psychological Bulletin, 137(2), 297-315, 2011)",
+      "url": "https://doi.org/10.1037/a0022128",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Co-speech gestures have a reliable, statistically significant communicative benefit for listeners across studies.",
+        "Gestures communicate most strongly when they depict motor or spatial information and add meaning not redundant with speech alone."
+      ],
+      "notes": "American Psychological Association, Psychological Bulletin, 2011; PMID 21355631; DOI resolves to APA PsycNet (confirmed via DOI fetch, Crossref, and NCBI PubMed)."
+    },
+    {
+      "id": "src-031b",
+      "canon_index": 31,
+      "title": "Thinking with Your Hands: The Surprising Science Behind How Gestures Shape Our Thoughts, Susan Goldin-Meadow (2023)",
+      "url": "https://www.hachettebookgroup.com/titles/susan-goldin-meadow/thinking-with-your-hands/9781541600805/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Gesturing lightens cognitive load for speakers and actively supports thought organization and lexical retrieval.",
+        "Restricting a speaker's hands can impair fluency and conceptual clarity, while natural gestures help listeners integrate spoken ideas."
+      ],
+      "notes": "Basic Books / Hachette Book Group, 2023; accessible synthesis extending Goldin-Meadow's foundational Hearing Gesture (Harvard University Press, 2003)."
+    },
+    {
+      "id": "src-031c",
+      "canon_index": 31,
+      "title": "Charisma perception from text and speech, Andrew Rosenberg & Julia Hirschberg (Speech Communication, 51(7), 640-655, 2009)",
+      "url": "https://doi.org/10.1016/j.specom.2008.11.001",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Acoustic and prosodic variation in pitch contour, vocal intensity, and speaking rate significantly predicts audience perceptions of speaker charisma.",
+        "Perceived charisma depends on both what is said and dynamic vocal delivery rather than monotone reading."
+      ],
+      "notes": "Elsevier, Speech Communication, Vol. 51, Issue 7, 2009; DOI resolves via Elsevier LinkingHub (confirmed via DOI fetch and Crossref)."
+    },
+    {
+      "id": "src-031d",
+      "canon_index": 31,
+      "title": "Eye contact: A nonverbal determinant of speaker credibility, Steven A. Beebe (Speech Teacher, 23(1), 21-25, 1974)",
+      "url": "https://eric.ed.gov/?id=EJ094522",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Higher levels of direct speaker eye contact significantly increase audience ratings of perceived credibility, especially competence and trustworthiness.",
+        "Visual immediacy helps connect the speaker to listeners and supports message reception in live public speaking."
+      ],
+      "notes": "Speech Teacher (later renamed Communication Education), Vol. 23, Issue 1, 1974; DOI 10.1080/03634527409378052; confirmed via ERIC official record EJ094522."
+    },
+    {
+      "id": "src-031e",
+      "canon_index": 31,
+      "title": "In the Eye of the Beholder: Eye Contact Increases Resistance to Persuasion, Frances S. Chen, Julia A. Minson, Maren Schone, & Markus Heinrichs (Psychological Science, 24(11), 2254-2261, 2013)",
+      "url": "https://www.hks.harvard.edu/publications/eye-beholder-eye-contact-increases-resistance-persuasion",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Sustained direct eye contact decreases attitude change and increases resistance to persuasion when listeners already disagree with the speaker.",
+        "Eye contact correlates with greater receptiveness primarily among audiences who already share the speaker's viewpoint, qualifying blanket 'maintain maximum eye contact' advice."
+      ],
+      "notes": "Psychological Science, Vol. 24, Issue 11, 2013; DOI 10.1177/0956797613491968; PMID 24068114; confirmed via co-author Julia Minson's Harvard Kennedy School publication page and NCBI PubMed."
+    },
+    {
+      "id": "src-032a",
+      "canon_index": 32,
+      "title": "Personal Report of Communication Apprehension (PRCA-24), James C. McCroskey (1982)",
+      "url": "http://www.jamescmccroskey.com/measures/prca24.htm",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Communication apprehension is a measurable construct spanning four contexts: public speaking, meetings, group discussions, and interpersonal conversations.",
+        "Separating public-speaking subscores from general trait apprehension helps diagnose and tailor coaching interventions."
+      ],
+      "notes": "Introduced in McCroskey, An Introduction to Rhetorical Communication (4th ed., Prentice-Hall, 1982) and validated in McCroskey et al., Communication Quarterly 33(3), 165-173 (1985, DOI 10.1080/01463378509369595). Hosted on author's official measures archive."
+    },
+    {
+      "id": "src-032b",
+      "canon_index": 32,
+      "title": "Meta-analysis of self-report data on the effectiveness of public speaking anxiety treatment techniques, Mike Allen, John E. Hunter, & William A. Donohue (Communication Education, 38(1), 54-76, 1989)",
+      "url": "https://eric.ed.gov/?id=EJ383718",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Cognitive modification (restructuring), systematic desensitization, and public-speaking skills training all reliably reduce self-reported public speaking anxiety.",
+        "Combining cognitive, physiological, and skill-based techniques yields stronger anxiety reduction than relying on a single remedy."
+      ],
+      "notes": "Communication Education, Vol. 38, Issue 1, 1989; DOI 10.1080/03634528909378740; confirmed via ERIC official record EJ383718."
+    },
+    {
+      "id": "src-032c",
+      "canon_index": 32,
+      "title": "A Racing Heart, Rattling Knees, and Ruminative Thoughts: Defining, Explaining, and Treating Public Speaking Anxiety, Graham D. Bodie (Communication Education, 59(1), 70-105, 2010)",
+      "url": "https://eric.ed.gov/?id=EJ875338",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Public speaking anxiety comprises distinct physiological arousal, cognitive rumination, and behavioral dimensions that require targeted strategies.",
+        "Evidence-backed interventions—systematic desensitization, cognitive restructuring, and skills training—address different facets of stage fright."
+      ],
+      "notes": "Communication Education, Vol. 59, Issue 1, 2010; DOI 10.1080/03634520903443849; confirmed via ERIC official record EJ875338."
+    },
+    {
+      "id": "src-033a",
+      "canon_index": 33,
+      "title": "Presenting to Win: The Art of Telling Your Story, Jerry Weissman (FT Press / Pearson, 2003; updated 2008; 3rd ed., 2021)",
+      "url": "https://www.informit.com/store/presenting-to-win-updated-and-expanded-edition-9780136933113",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "High-stakes presentations must pass the 30-second 'Elevator Test' and center on the audience's explicit benefit ('WIIFY').",
+        "Placing deep data and secondary proofs in a structured appendix lets a presenter compress a talk cleanly when meeting time is cut short."
+      ],
+      "notes": "FT Press / Pearson Education (InformIT official store page for 3rd/Updated & Expanded edition, ISBN 9780136933113)."
+    },
+    {
+      "id": "src-033b",
+      "canon_index": 33,
+      "title": "In the Line of Fire: How to Handle Tough Questions... When It Counts, Jerry Weissman (FT Press / Pearson, 2005; 2nd ed., 2013)",
+      "url": "https://suasive.com/books/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Effective Q&A requires listening completely, reframing loaded or hostile questions neutrally, and bridging back to core key messages.",
+        "Anticipating hard questions in advance and rehearsing concise answers preserves executive credibility under pressure."
+      ],
+      "notes": "FT Press / Pearson Education (1st ed. 2005, 2nd ed. 2013); confirmed via Jerry Weissman's company Suasive official books page."
+    },
+    {
+      "id": "src-034",
+      "canon_index": 34,
+      "title": "TED Talks: The Official TED Guide to Public Speaking, Chris Anderson (Houghton Mifflin Harcourt / HarperCollins, 2016)",
+      "url": "https://www.harpercollins.com/products/ted-talks-chris-anderson",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "TED's 18-minute cap is a practical editorial and viewer-attention constraint ('long enough to be serious, short enough to hold attention') that forces a single cohesive through-line.",
+        "Speakers should rehearse aloud roughly 10-20+ times across staged runs until the through-line is internalized, stopping before delivery turns robotic.",
+        "Talks succeed when framed as a gift of one clear idea to the audience rather than a self-promotional pitch or exhaustive syllabus."
+      ],
+      "notes": "Houghton Mifflin Harcourt (now HarperCollins / Mariner), 2016; already in Presentation Brain canon, recorded here for Part B time-budgeting and rehearsal guidance."
+    },
+    {
+      "id": "src-035",
+      "canon_index": 35,
+      "title": "How to Speak, Patrick Henry Winston (MIT OpenCourseWare RES.TLL-005, January IAP 2018)",
+      "url": "https://ocw.mit.edu/courses/res-tll-005-how-to-speak-january-iap-2018/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Open with an empowerment promise telling the audience what they will understand or be able to do by the end, rather than a cold joke.",
+        "Use cycling (revisiting key ideas from new angles), building a fence (distinguishing your idea from similar work), and verbal punctuation (explicit transitions/signposts) so distracted listeners can rejoin.",
+        "End strongly on your core contribution rather than trailing off with a weak 'Thank you' or 'Questions?' slide."
+      ],
+      "notes": "MIT OpenCourseWare official archive of Patrick Winston's annual MIT IAP lecture (recorded January 2018); already in Presentation Brain canon."
+    },
+    {
+      "id": "src-036a",
+      "canon_index": 36,
+      "title": "Three Minute Thesis (3MT) Competition Rules, The University of Queensland",
+      "url": "https://threeminutethesis.uq.edu.au/resources/competition-rules",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Strict 3-minute maximum enforced by disqualification; timing begins on the presenter's first movement or spoken word.",
+        "Permits exactly one static PowerPoint slide with no transitions, animations, electronic media, or props, delivered in spoken word only."
+      ],
+      "notes": "Official rules from The University of Queensland, founder of the global 3MT competition."
+    },
+    {
+      "id": "src-036b",
+      "canon_index": 36,
+      "title": "PechaKucha 20x20 Official Platform, Astrid Klein & Mark Dytham (2003-present)",
+      "url": "https://www.pechakucha.com",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "PechaKucha 20x20 fixes talks at 20 image-driven slides advancing automatically every 20 seconds for a 6-minute-40-second total runtime.",
+        "Auto-advancing visual pacing prevents text-heavy rambling and forces disciplined rehearsal."
+      ],
+      "notes": "Created in Tokyo in 2003 by architects Astrid Klein and Mark Dytham (Klein Dytham architecture)."
+    },
+    {
+      "id": "src-036c",
+      "canon_index": 36,
+      "title": "Ignite Talks Official Format & Guidelines, Brady Forrest & Bre Pettis (2006-present)",
+      "url": "https://www.ignitetalks.io/",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Ignite enforces 20 slides auto-advancing every 15 seconds for a 5-minute total talk ('Enlighten us, but make it quick').",
+        "The tight 15-second cadence rewards crisp transitions and eliminates slide-by-slide digressions."
+      ],
+      "notes": "Founded in Seattle in 2006 by Brady Forrest and Bre Pettis; official global community hub."
+    },
+    {
+      "id": "src-036d",
+      "canon_index": 36,
+      "title": "Lightning Talks, Mark Jason Dominus (YAPC 2000)",
+      "url": "https://www.plover.com/~mjd/perl/lightning-talks.html",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Lightning talks impose a hard 5-minute cap with an audible warning and cutoff to force speakers to get straight to one focused point.",
+        "Short strict slots lower the barrier to sharing a single insight without padding into a 30-60 minute lecture."
+      ],
+      "notes": "Mark Jason Dominus's original page documenting the naming and 5-minute format introduced at YAPC (Yet Another Perl Conference) in June 2000."
+    },
+    {
+      "id": "src-036e",
+      "canon_index": 36,
+      "title": "Towards an integrated understanding of speaking rate in conversation, Jiahong Yuan, Mark Liberman, & Christopher Cieri (Interspeech 2006)",
+      "url": "https://www.isca-archive.org/interspeech_2006/yuan06_interspeech.html",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Empirical American English conversation averages ~164 words per minute per speaker turn and ~196 WPM across elapsed conversation (~236 WPM pause-free), faster than the 150 WPM textbook rule of thumb.",
+        "Because natural speech runs briskly, stage-planning targets of 120-150 WPM represent deliberate pacing with room for pauses and comprehension rather than natural baseline speed."
+      ],
+      "notes": "Proceedings of Interspeech 2006 (ISCA Archive); DOI 10.21437/Interspeech.2006-204; corpus study based on Switchboard word-aligned telephone speech."
+    },
+    {
+      "id": "src-037",
+      "canon_index": 37,
+      "title": "Confessions of a Public Speaker, Scott Berkun (O'Reilly Media, 2009; pbk. 2011)",
+      "url": "https://scottberkun.com/the-books/confessions-of-a-public-speaker/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Design talks in concentric modular layers (e.g., 5-min core, 15-min expanded, 30-min full) so you can drop outer layers cleanly when a slot is cut instead of talking faster.",
+        "Room mechanics, live rehearsal, and calm recovery from technical failures or hecklers matter more than memorized polish."
+      ],
+      "notes": "O'Reilly Media, 2009 (paperback 2011); confirmed via author's official book page (O'Reilly page blocks automated fetches with HTTP 403)."
+    },
+    {
+      "id": "src-038",
+      "canon_index": 38,
+      "title": "Clear and to the Point: 8 Psychological Principles for Compelling PowerPoint Presentations, Stephen M. Kosslyn (2007)",
+      "url": "https://www.stephenkosslyn.com/books",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Eight cognitive-psychology principles—spanning salience, discriminability, perceptual organization, limited capacity, and informative changes—translate human perception directly into slide-design rules.",
+        "Slides should match audience mental models and highlight only the information differences that carry meaning."
+      ],
+      "notes": "Oxford University Press, 2007, ISBN 9780195320695 (verified via author's official books page; OUP regional product page returned HTTP 202 challenge). Caveat: some PowerPoint UI examples are dated while cognitive principles remain durable."
+    },
+    {
+      "id": "src-039",
+      "canon_index": 39,
+      "title": "Global population growth, box by box, Hans Rosling, TED@Cannes (June 2010)",
+      "url": "https://www.ted.com/talks/hans_rosling_global_population_growth_box_by_box",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Physical props (IKEA boxes representing billions of people) can make abstract demographic scale immediately legible without a single slide.",
+        "Combining tactile stage manipulation with crisp live narration sustains attention across statistical arguments."
+      ],
+      "notes": "TED Conferences official talk page (TED@Cannes, June 2010); Gapminder visual-prop archetype."
+    },
+    {
+      "id": "src-040",
+      "canon_index": 40,
+      "title": "The best stats you've ever seen, Hans Rosling, TED2006 (February 2006)",
+      "url": "https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Animated multivariate charts (Gapminder bubble plots) work best when the presenter narrates them like live sports play-by-play rather than reading axes.",
+        "Opening by exposing audience misconceptions creates dramatic tension that data visualizations then resolve."
+      ],
+      "notes": "TED Conferences official talk page (TED2006, February 2006); foundational data-storytelling benchmark."
+    },
+    {
+      "id": "src-041a",
+      "canon_index": 41,
+      "title": "Laws that choke creativity, Lawrence Lessig, TED2007 (March 2007)",
+      "url": "https://www.ted.com/talks/lawrence_lessig_laws_that_choke_creativity",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Rapid-fire minimalist slides showing a single word, short phrase, or stark image synchronize visual rhythm to spoken cadence.",
+        "Stripping slides of standalone prose shifts the full narrative burden onto the human presenter and pulls audience eyes back to the stage."
+      ],
+      "notes": "TED Conferences official talk page (TED2007, March 2007); canonical live demonstration of Lessig's slide choreography."
+    },
+    {
+      "id": "src-041b",
+      "canon_index": 41,
+      "title": "The \"Lessig Method\" of presentation, Garr Reynolds, Presentation Zen (October 2005)",
+      "url": "https://web.archive.org/web/20061114040143/http://www.presentationzen.com/presentationzen/2005/10/the_lessig_meth.html",
+      "source_type": "practitioner",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "The Lessig Method pairs high slide counts (often dozens per minute) with extreme per-slide simplicity so slides act as visual punctuation rather than handouts.",
+        "Because the deck is unreadable on its own, the method requires tight rehearsal and fails when an audience expects a self-contained leave-behind."
+      ],
+      "notes": "Presentation Zen blog post (October 2005), archived via Internet Archive Wayback Machine after TypePad host shutdown; secondary practitioner coinage rather than a manual written by Lessig himself."
+    },
+    {
+      "id": "src-042a",
+      "canon_index": 42,
+      "title": "Inference of attitudes from nonverbal communication in two channels, Albert Mehrabian & Susan R. Ferris (Journal of Consulting Psychology, 31(3), 248-252, 1967)",
+      "url": "https://doi.org/10.1037/h0024648",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "folklore",
+      "claims": [
+        "The 55%/38% facial-vs-vocal weighting came from a narrow laboratory study of single spoken words paired with photographs to judge liking or disliking.",
+        "Generalizing this study into '93% of all presentation communication is nonverbal' is misapplied folklore outside its experimental scope."
+      ],
+      "notes": "Journal of Consulting Psychology, 31(3), 248-252, 1967; PMID 6046577; tagged 'folklore' for its misapplication to public speaking (narrow lab finding itself is real for incongruent liking/disliking). Confirmed via DOI fetch, Crossref, and NCBI PubMed."
+    },
+    {
+      "id": "src-042b",
+      "canon_index": 42,
+      "title": "Decoding of inconsistent communications, Albert Mehrabian & Morton Wiener (Journal of Personality and Social Psychology, 6(1), 109-114, 1967)",
+      "url": "https://doi.org/10.1037/h0024532",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "folklore",
+      "claims": [
+        "When single-word verbal meaning contradicts vocal tone in expressing feelings/attitudes, listeners rely primarily on vocal tone rather than lexical content.",
+        "The 7-38-55 formula applies only to ambiguous or incongruent communication of feelings and attitudes, not informational or persuasive presentations."
+      ],
+      "notes": "Journal of Personality and Social Psychology, 6(1), 109-114, 1967; PMID 6032751; paired with Mehrabian & Ferris (1967) to debunk the 7-38-55 myth. Confirmed via DOI fetch, Crossref, and NCBI PubMed."
+    },
+    {
+      "id": "src-042c",
+      "canon_index": 42,
+      "title": "Silent Messages, Albert Mehrabian (Wadsworth, 1971; 2nd ed., 1981)",
+      "url": "https://archive.org/details/silentmessages00mehr",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "folklore",
+      "claims": [
+        "Synthesizes Mehrabian's 1967 studies into the 7%-38%-55% equation strictly for implicit communication of feelings and attitudes (liking-disliking).",
+        "Mehrabian explicitly cautioned that unless a communicator is talking about their feelings or attitudes, these equations are not applicable."
+      ],
+      "notes": "Wadsworth Publishing, 1971 (2nd ed. 1981); Internet Archive record confirmed; cited in canon to document Mehrabian's own caveat against the 7-38-55 myth."
+    },
+    {
+      "id": "src-042d",
+      "canon_index": 42,
+      "title": "Attention span during lectures: 8 seconds, 10 minutes, or more?, Neil A. Bradbury (Advances in Physiology Education, 40(4), 509-513, 2016)",
+      "url": "https://doi.org/10.1152/advan.00109.2016",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Primary empirical evidence does not support a hardwired 10-to-15-minute (or 8-second) biological cliff in audience attention during lectures.",
+        "Variance in sustained attention is driven primarily by instructor craft, clarity, and engagement methods rather than a fixed physiological timer."
+      ],
+      "notes": "American Physiological Society, Advances in Physiology Education, Vol. 40, Issue 4, 2016; PMID 28145268; DOI resolution and exact metadata confirmed via Crossref and NCBI PubMed (APS web host returns HTTP 403 to non-browser clients)."
+    },
+    {
+      "id": "src-042e",
+      "canon_index": 42,
+      "title": "Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance, Dana R. Carney, Amy J. C. Cuddy & Andy J. Yap (Psychological Science 21(10), 1363-1368, 2010)",
+      "url": "https://doi.org/10.1177/0956797610383437",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "contested",
+      "claims": [
+        "Original power-posing study (small sample) claimed high-power poses raised testosterone, lowered cortisol, and increased risk tolerance; its hormonal and behavioral claims later failed to replicate."
+      ],
+      "notes": "Crossref-verified DOI. Cited only as the origin of the power-posing claim; see src-042f and src-042g for the replication record."
+    },
+    {
+      "id": "src-042f",
+      "canon_index": 42,
+      "title": "Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women, Eva Ranehill et al. (Psychological Science 26(5), 653-656, 2015)",
+      "url": "https://doi.org/10.1177/0956797614553946",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "A larger replication found no effect of power poses on testosterone, cortisol, or risk-taking; only self-reported feelings of power increased."
+      ],
+      "notes": "Crossref-verified DOI; authors Ranehill, Dreber, Johannesson, Leiberg, Sul, Weber."
+    },
+    {
+      "id": "src-042g",
+      "canon_index": 42,
+      "title": "Power Posing: P-Curving the Evidence, Joseph P. Simmons & Uri Simonsohn (Psychological Science 28(5), 687-693, 2017)",
+      "url": "https://doi.org/10.1177/0956797616658563",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "A p-curve analysis of the published power-posing studies found the evidence lacks evidential value for the claimed effects."
+      ],
+      "notes": "Crossref-verified DOI."
+    },
+    {
+      "id": "src-042h",
+      "canon_index": 42,
+      "title": "Does Oxytocin Increase Trust in Humans? A Critical Review of Research, Gideon Nave, Colin Camerer & Michael McCullough (Perspectives on Psychological Science 10(6), 772-789, 2015)",
+      "url": "https://doi.org/10.1177/1745691615600138",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "The evidence that oxytocin increases trust in humans is not robust: small samples, failed replications, and unreliable peripheral oxytocin measurement undermine the literature behind 'stories release oxytocin' claims."
+      ],
+      "notes": "Crossref-verified DOI. Basis for tagging oxytocin-storytelling claims as folklore; narrative transportation (src-004a, src-004b) is the supported mechanism."
+    },
+    {
+      "id": "src-043a",
+      "canon_index": 43,
+      "title": "De Oratore (Books I-II), Marcus Tullius Cicero (trans. E. W. Sutton and H. Rackham), Loeb Classical Library 348 (1942)",
+      "url": "https://www.loebclassics.com/display/marcus_tullius_cicero-de_oratore/1942/pb_LCL348.1.xml",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Effective public speaking requires mastering all five canons of rhetoric—invention, arrangement, style, memory, and delivery—rather than treating speaking as mere ornament.",
+        "Completing invention (argument discovery) and arrangement (structure) before polishing style prevents superficial, poorly reasoned talks."
+      ],
+      "notes": "Harvard University Press, Loeb Classical Library Vol. 348, 1942 (orig. 55 BCE). Classical rhetorical pedagogy predating visual slide media; memory techniques must be modernized for slide cues and live rehearsal."
+    },
+    {
+      "id": "src-043b",
+      "canon_index": 43,
+      "title": "The Orator's Education (Institutio Oratoria), Volume I: Books 1-2, Quintilian (trans. Donald A. Russell), Loeb Classical Library 124 (2002)",
+      "url": "https://www.loebclassics.com/display/LCL124/2002/volume.xml",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Systematic rhetorical training integrates ethical character, audience-centered arrangement, clear spoken style, memory, and disciplined vocal and physical delivery (actio).",
+        "Delivery and ethos are inseparable from persuasive structure; technical polish without moral credibility undermines persuasion."
+      ],
+      "notes": "Harvard University Press, Loeb Classical Library Vol. 124 (5-volume modern edition), 2002 (orig. c. 95 CE). Pre-visual-media classical manual whose five-canon workflow maps directly onto talk-first presentation design."
+    },
+    {
+      "id": "src-044a",
+      "canon_index": 44,
+      "title": "Story: Substance, Structure, Style, and the Principles of Screenwriting, Robert McKee, 1st ed. (1997)",
+      "url": "https://mckeestory.com/books/story",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "A true story beat turns a meaningful life or business value from positive to negative (or vice versa) through conflict rather than simply listing events.",
+        "Narrative energy is generated by an inciting incident that upsets equilibrium and by gaps between a protagonist's expectation and actual results."
+      ],
+      "notes": "ReganBooks / HarperCollins, 1st ed., 1997 (author's official site linked because HarperCollins returned HTTP 429). Built for feature-length fiction films; over-engineering McKee's full apparatus breaks short business briefings."
+    },
+    {
+      "id": "src-044b",
+      "canon_index": 44,
+      "title": "Storynomics: Story-Driven Marketing in the Post-Advertising World, Robert McKee and Thomas Gerace, 1st ed. (2018)",
+      "url": "https://www.hachettebookgroup.com/titles/robert-mckee/storynomics/9781538727935/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Business narratives earn attention when they focus on a relatable customer protagonist confronting an inciting problem rather than on self-promotional brand boasts.",
+        "Story-driven business communication builds trust by depicting realistic conflict and resolution instead of frictionless claims."
+      ],
+      "notes": "Twelve / Grand Central Publishing (Hachette Book Group), 2018 (ISBN 978-1-5387-2793-5). Marketing-oriented adaptation of McKee's screenwriting craft with light empirical backing."
+    },
+    {
+      "id": "src-045",
+      "canon_index": 45,
+      "title": "The Story Factor: Inspiration, Influence, and Persuasion through the Art of Storytelling, Annette Simmons, 3rd / Revised and Updated ed. (2019)",
+      "url": "https://www.hachettebookgroup.com/titles/annette-simmons/the-story-factor/9781541673496/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Six functional story archetypes—'Who I Am,' 'Why I Am Here,' 'The Vision,' 'Teaching,' 'Values-in-Action,' and 'I Know What You Are Thinking'—solve distinct influence challenges in talks.",
+        "Addressing audience skepticism directly through an 'I Know What You Are Thinking' story lowers defensiveness and establishes speaker authenticity."
+      ],
+      "notes": "Basic Books / Hachette Book Group, 3rd/revised ed., 2019 (orig. 2001; ISBN 978-1-5416-7349-6). High-utility practitioner taxonomy for organizational speaking; anecdotal and light on empirical testing or slide integration."
+    },
+    {
+      "id": "src-046",
+      "canon_index": 46,
+      "title": "Stories That Stick: How Storytelling Can Captivate Customers, Influence Audiences, and Transform Your Business, Kindra Hall, 1st ed. (2019)",
+      "url": "https://www.kindrahall.com/stories-that-stick-storytelling-business",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Four repeatable business story categories—Value, Founder, Purpose, and Customer—cover most commercial keynote and sales-deck narrative needs.",
+        "Short embedded business stories work best with a three-part Normal -> Explosion -> New Normal arc anchored in identifiable characters and a specific moment."
+      ],
+      "notes": "HarperCollins Leadership, 1st ed., 2019 (author's official book page linked because HarperCollins Focus returned HTTP 403). Caveat: uncritically repeats pop-neuroscience claims (including Paul Zak's contested oxytocin claims) and leans heavily toward commercial marketing."
+    },
+    {
+      "id": "src-047",
+      "canon_index": 47,
+      "title": "Building a StoryBrand 2.0: Clarify Your Message So Customers Will Listen, Donald Miller, 2nd ed. (2025)",
+      "url": "https://storybrand.com/building-a-storybrand-2-0/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Clarifying commercial pitches requires casting the customer as the hero facing external, internal, and philosophical problems, while positioning the presenter or brand as an empathetic, authoritative guide.",
+        "Explicitly articulating a simple plan, a clear call to action, and the contrast between success and failure prevents audience confusion."
+      ],
+      "notes": "HarperCollins Leadership, 2.0/2nd ed., January 2025 (orig. 2017; author's official book page linked because HarperCollins Leadership returned HTTP 403). Rigid marketing formula that overlaps Duarte's mentor positioning and poorly fits scientific, policy, or exploratory talks."
+    },
+    {
+      "id": "src-048a",
+      "canon_index": 48,
+      "title": "A Man Without a Country ('Shapes of Stories'), Kurt Vonnegut, 20th Anniversary ed. (Seven Stories Press, 2025; orig. 2005)",
+      "url": "https://www.sevenstories.com/books/4743-a-man-without-a-country",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Stories can be plotted on an ill-fortune-to-good-fortune axis over time, revealing recognizable emotional shapes such as 'Man in a Hole' and 'Cinderella.'",
+        "Sketching a presentation's fortune contour over allotted time exposes flat, monotonic talks that lack rise-and-fall tension."
+      ],
+      "notes": "Seven Stories Press, 2005 (essay distilling Vonnegut's long-running 'Shapes of Stories' lecture). Intuitive literary model rather than empirical research; complemented by Reagan et al. (2016). [verifier batch 1 correction]"
+    },
+    {
+      "id": "src-048b",
+      "canon_index": 48,
+      "title": "The Emotional Arcs of Stories Are Dominated by Six Basic Shapes, Andrew J. Reagan, Lewis Mitchell, Dilan Kiley, Christopher M. Danforth, and Peter Sheridan Dodds, EPJ Data Science 5:31 (2016)",
+      "url": "https://doi.org/10.1140/epjds/s13688-016-0093-1",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Computational sentiment analysis of 1,327 English-language novels identifies six core emotional arcs (Rags to Riches, Tragedy, Man in a Hole, Icarus, Cinderella, and Oedipus) validating Vonnegut's core intuition.",
+        "Emotional trajectories with clear shifts and compound arcs (such as Icarus, Oedipus, and two sequential Man-in-a-Hole arcs) are among the most popular narrative shapes."
+      ],
+      "notes": "EPJ Data Science, 2016, Vol. 5, Article 31 (Springer Nature; DOI resolves directly to publisher full text). Caveats: bag-of-words lexical sentiment misses irony and subtext, and the corpus consists of 19th-century Project Gutenberg fiction rather than live business presentations."
+    },
+    {
+      "id": "src-049",
+      "canon_index": 49,
+      "title": "slide:ology: The Art and Science of Creating Great Presentations, Nancy Duarte (2008)",
+      "url": "https://www.duarte.com/resources/books/slideology/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Thinking visually—translating ideas into diagrams, flow, contrast, and focal hierarchy—turns slides into visual storytelling props rather than teleprompters.",
+        "Separating glance-friendly live slides from detailed handout documents ('slideuments') protects audience comprehension."
+      ],
+      "notes": "O'Reilly Media, 2008, ISBN 9780596522346 (verified via Duarte's official book page; O'Reilly storefront returned HTTP 403). Caveat: practitioner craft book; later Duarte work on 'slidedocs' acknowledges corporate read-ahead tensions."
+    },
+    {
+      "id": "src-050",
+      "canon_index": 50,
+      "title": "Beyond Bullet Points: Using PowerPoint to tell a compelling story that gets results, Cliff Atkinson, 4th ed. (2018)",
+      "url": "https://www.microsoftpressstore.com/store/beyond-bullet-points-using-powerpoint-to-tell-a-9781509305537",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Structuring a presentation as a three-act narrative storyboard before designing slides aligns talk track, headlines, and visuals around audience transformation.",
+        "Applying multimedia-learning discipline to PowerPoint replaces dense bullet lists with concise headlines, meaningful visuals, and speaker notes."
+      ],
+      "notes": "Microsoft Press (Pearson), 4th ed., published March 2018, ISBN 9781509305537. Caveat: practitioner adaptation of story structure and Mayer's principles; formulaic three-act templates can feel over-structured for brief technical updates."
+    },
+    {
+      "id": "src-051",
+      "canon_index": 51,
+      "title": "Trees, Maps, and Theorems: Effective Communication for Rational Minds, Jean-luc Doumont (2009)",
+      "url": "https://principiae.be/X0100.php",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Effective technical presentations adapt strictly to audience needs, maximize signal-to-noise ratio, and structure arguments hierarchically ('trees') and spatially ('maps').",
+        "Slides are not inherently flawed (countering Tufte); disciplined authoring—such as message titles paired with clean visual evidence—makes slideware effective for rational audiences."
+      ],
+      "notes": "Principiae (Brussels), 2009, ISBN 9789081367707 (see also Doumont 2005, Technical Communication 52(1), pp. 64-70). Caveat: highly rationalist, STEM-oriented tone with less emphasis on emotional storytelling."
+    },
+    {
+      "id": "src-052",
+      "canon_index": 52,
+      "title": "Say It with Presentations: How to Design and Deliver Successful Business Presentations, Gene Zelazny, 2nd ed. (2006)",
+      "url": "https://archive.org/details/sayitwithpresent00zela",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Executive presentations should lock down an audience-centered storyline and action-oriented slide headlines before building visuals.",
+        "Storyboarding, matching visual formats to logical relationships, and structured Q&A preparation anchor consulting-style business decks."
+      ],
+      "notes": "McGraw-Hill Professional, 2nd Revised & Expanded ed., 2006, ISBN 9780071472890 (verified via Internet Archive record of the 2006 McGraw-Hill edition; direct McGraw-Hill trade product page discontinued). Caveat: visual styling reflects mid-2000s consulting conventions and overlaps partially with Minto's Pyramid Principle."
+    },
+    {
+      "id": "src-053",
+      "canon_index": 53,
+      "title": "The Back of the Napkin: Solving Problems and Selling Ideas with Pictures (Expanded Edition), Dan Roam (2009)",
+      "url": "https://www.penguinrandomhouse.com/books/300247/the-back-of-the-napkin-expanded-edition-by-dan-roam/9781591842699/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Simple hand-drawn visual frameworks clarify complex problems during ideation and live explanation via the Look-See-Imagine-Show process.",
+        "Matching six core question types (who/what, how much, where, when, how, why) to six basic visual forms helps presenters choose clarifying visuals quickly."
+      ],
+      "notes": "Portfolio (Penguin Random House), Expanded ed., 2009 (original 2008), ISBN 9781591842699. Caveat: strongest for ideation, whiteboarding, and storyboarding; sketch aesthetic may not fit formal scientific or regulated forums."
+    },
+    {
+      "id": "src-054",
+      "canon_index": 54,
+      "title": "Interaction of Color, Josef Albers, 50th Anniversary ed. (2013)",
+      "url": "https://yalebooks.yale.edu/book/9780300179354/interaction-of-color/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Color perception is relational rather than absolute: identical hues shift in apparent lightness and tone depending on surrounding background colors.",
+        "Controlling tonal value contrast and avoiding vibrating complementary edges prevents visual fatigue in slide palettes."
+      ],
+      "notes": "Yale University Press, 50th Anniversary ed., 2013 (original 1963), ISBN 9780300179354. Caveat: studio-art pedagogy rather than an applied slide handbook; best used as deep perceptual reference alongside WCAG contrast rules."
+    },
+    {
+      "id": "src-055",
+      "canon_index": 55,
+      "title": "Research Presentation and Slide Design Guidance, Dr. Echo Rivera (Creative Research Communications)",
+      "url": "https://www.echorivera.com/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Academic and research talks communicate more effectively when walls of bulleted text are replaced with plain-language framing, relevant visuals, and deliberate step-by-step pacing.",
+        "Separating outlining, storyboarding, and visual sourcing into distinct stages streamlines slide creation for researchers."
+      ],
+      "notes": "Official website of Dr. Echo Rivera / Creative Research Communications (ongoing courses, blog, and video training; no standalone traditional print textbook). Caveat: commercial practitioner training translating multimedia principles rather than peer-reviewed empirical studies of her specific workflow."
+    },
+    {
+      "id": "src-056",
+      "canon_index": 56,
+      "title": "Make your PowerPoint presentations accessible to people with disabilities, Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/accessibility/powerpoint/make-your-powerpoint-presentations-accessible-to-people-with-disabilities",
+      "source_type": "vendor",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Accessible slide decks require built-in slide layouts, unique slide titles, verified screen-reader reading order, meaningful alt text for visuals, and high-contrast readable fonts.",
+        "Running PowerPoint's Accessibility Checker catches structural barriers before sharing or exporting decks."
+      ],
+      "notes": "Microsoft Support living documentation. Caveat: tool-specific authoring checklist for PowerPoint; must be paired with W3C WAI delivery practices and WCAG 2.2 contrast criteria."
+    },
+    {
+      "id": "src-057",
+      "canon_index": 57,
+      "title": "The 10/20/30 Rule of PowerPoint (60 Second Start Up Series), Guy Kawasaki (2015; original essay 2005)",
+      "url": "https://www.youtube.com/watch?v=mdohST8phf4",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "folklore",
+      "claims": [
+        "Investor pitches should stay tightly constrained—roughly 10 core slides, 20 minutes of presentation time (leaving room for discussion), and at least 30-point type to prevent dense slide prose."
+      ],
+      "notes": "Official YouTube channel ('Guy Kawasaki's Remarkable People'), published Apr 13, 2015 (guykawasaki.com blog post was behind Cloudflare bot-gate on fetch). Caveat: memorable practitioner rule of thumb for venture pitches, not an empirically validated universal constraint across technical, educational, or executive-review forums."
+    },
+    {
+      "id": "src-058",
+      "canon_index": 58,
+      "title": "Envisioning Information, Edward R. Tufte (1st ed., 1990)",
+      "url": "https://www.edwardtufte.com/book/envisioning-information/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Use layering and separation (via muted grids, subtle color hierarchy, and typography) to convey multi-dimensional data without visual clutter.",
+        "Micro/macro readings and small multiples let viewers grasp both overall structure and fine detail without flipping between fragmented views."
+      ],
+      "notes": "Graphics Press LLC, 1st ed. 1990. Primarily print/cartography examples; principles of layering, separation, and color restraint transfer well to complex slides and handouts."
+    },
+    {
+      "id": "src-059",
+      "canon_index": 59,
+      "title": "Visual Explanations: Images and Quantities, Evidence and Narrative, Edward R. Tufte (1st ed., 1997)",
+      "url": "https://www.edwardtufte.com/book/visual-explanations-images-and-quantities-evidence-and-narrative/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Effective visual explanations show mechanism, process, and cause-and-effect rather than isolated snapshots.",
+        "Visual parallelism and explicit comparisons (as in his Challenger O-ring re-analysis) prevent fatal misreading of quantitative evidence."
+      ],
+      "notes": "Graphics Press LLC, 1st ed. 1997. Note: Tufte's Challenger analysis is widely cited as a classic lesson in ordering and framing charts for decision-makers, though historians emphasize organizational pressures alongside visual presentation."
+    },
+    {
+      "id": "src-060",
+      "canon_index": 60,
+      "title": "Seeing with Fresh Eyes: Meaning, Space, Data, Truth, Edward R. Tufte (1st ed., 2020)",
+      "url": "https://www.edwardtufte.com/book/seeing-with-fresh-eyes-meaning-space-data-truth/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Structure layouts around content-responsive space and graphical sentences that bind annotations directly to evidence.",
+        "Maintain transparent provenance, uncertainty framing, and skeptical scrutiny whenever visual data supports high-stakes claims."
+      ],
+      "notes": "Graphics Press LLC, 1st ed. 2020. Newest book in Tufte's series; extends his print/analytical-design essays into contemporary data displays and meeting practices."
+    },
+    {
+      "id": "src-061a",
+      "canon_index": 61,
+      "title": "The Functional Art: An Introduction to Information Graphics and Visualization, Alberto Cairo (1st ed., 2012)",
+      "url": "https://www.peachpit.com/store/functional-art-an-introduction-to-information-graphics-9780321834737",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Information graphics are functional tools first, requiring explicit trade-offs on the Visualization Wheel (abstraction vs. figuration, density vs. lightness, originality vs. familiarity).",
+        "Design choices should synthesize visual perception science with journalistic clarity rather than dogmatic aesthetic rules."
+      ],
+      "notes": "New Riders / Pearson, 1st ed. 2012 (ISBN 978-0-321-83473-7). Research-grounded practitioner guide bridging Tufte/Few functionalism and narrative infographics. [verifier batch 1 correction]"
+    },
+    {
+      "id": "src-061b",
+      "canon_index": 61,
+      "title": "The Truthful Art: Data, Charts, and Maps for Communication, Alberto Cairo (1st ed., 2016)",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/truthful-art-the-data-charts-and-maps-for-communication/P200000003080/9780133440546",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Great communicative charts must be truthful, functional, beautiful, insightful, and enlightening—never sacrificing statistical honesty for narrative drama.",
+        "Presenters should communicate distributions, variation, and uncertainty rather than misleading point-estimate averages alone."
+      ],
+      "notes": "New Riders / Pearson, 1st ed. 2016 (ISBN 978-0-13-344054-6). Strong bridge between statistical literacy and public/executive chart storytelling."
+    },
+    {
+      "id": "src-061c",
+      "canon_index": 61,
+      "title": "How Charts Lie: Getting Smarter about Visual Information, Alberto Cairo (1st ed., 2019)",
+      "url": "https://wwnorton.com/books/9781324001560",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Charts mislead through five primary failure modes: poor design, dubious data, insufficient data/context, concealed uncertainty, and suggestive patterns unsupported by evidence.",
+        "Slide headlines and verbal talk tracks must accurately match what the visual encoding actually shows."
+      ],
+      "notes": "W. W. Norton & Company, 1st ed. 2019 (ISBN 978-1-324-00156-0; paperback 978-0-393-35842-1). Companion newer book by Cairo: The Art of Insight (Wiley, 2023)."
+    },
+    {
+      "id": "src-062",
+      "canon_index": 62,
+      "title": "Good Charts, Updated and Expanded: The HBR Guide to Making Smarter, More Persuasive Data Visualizations, Scott Berinato (2nd/Updated ed., 2023)",
+      "url": "https://store.hbr.org/product/good-charts-updated-and-expanded-the-hbr-guide-to-making-smarter-more-persuasive-data-visualizations/10637",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Classify every visual on a 2x2 matrix—conceptual vs. data-driven and declarative (presentation) vs. exploratory—before choosing chart form.",
+        "Use a talk-and-sketch prototype workflow centered on one clear idea so slides reinforce the live talk track rather than dumping raw spreadsheets."
+      ],
+      "notes": "Harvard Business Review Press, Updated and Expanded ed. Aug 2023 (1st ed. 2016). Especially strong for business presentations and executive framing."
+    },
+    {
+      "id": "src-063",
+      "canon_index": 63,
+      "title": "Show Me the Numbers: Designing Tables and Graphs to Enlighten, Stephen Few, 2nd ed. (2012)",
+      "url": "https://www.perceptualedge.com/library.php",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Use tables for exact individual value lookup and graphs for revealing patterns, trends, and exceptions across datasets.",
+        "Apply preattentive visual attributes systematically and preserve quantitative scale integrity without 3D distortion or decorative chart noise."
+      ],
+      "notes": "Analytics Press, 2nd ed. 2012 (ISBN 978-0-9706019-7-1), archived on author's site Perceptual Edge. Caveats: criticized as overly dogmatic ('GraphCrimes') toward narrative/exploratory visuals and commercial BI tools; strict anti-pie stance nuanced by Skau & Kosara (2016)."
+    },
+    {
+      "id": "src-064",
+      "canon_index": 64,
+      "title": "Information Visualization: Perception for Design, Colin Ware, 4th ed. (2019/2021)",
+      "url": "https://shop.elsevier.com/books/information-visualization/ware/978-0-12-812875-6",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Visual design should align with human visual physiology: use luminance contrast for fine text/detail, opponent color channels for distinct categories, and preattentive pop-out selectively.",
+        "Visual working memory holds only a handful of objects at once, making clear visual grouping and minimal competing focal points essential."
+      ],
+      "notes": "Morgan Kaufmann / Elsevier, 4th ed., released late 2019 / copyright 2021 (ISBN 978-0-12-812875-6). Deep academic reference; best used as empirical backing rather than a quick slide-authoring handbook."
+    },
+    {
+      "id": "src-065",
+      "canon_index": 65,
+      "title": "Fundamentals of Data Visualization: A Primer on Making Informative and Compelling Figures, Claus O. Wilke (1st ed., 2019)",
+      "url": "https://clauswilke.com/dataviz/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Distinguishes 'ugly' (aesthetic flaws), 'bad' (perceptual/clarity flaws), and 'wrong' (mathematically misleading) figures to prioritize critique.",
+        "Advocates color-vision-deficiency-safe palettes, direct labeling, and clean multi-panel small multiples for quantitative clarity."
+      ],
+      "notes": "O'Reilly Media, Mar 2019 (ISBN 978-1-4920-3108-6); full author manuscript freely published at clauswilke.com/dataviz/. Oriented more toward scientific/report figures than stage pacing."
+    },
+    {
+      "id": "src-066",
+      "canon_index": 66,
+      "title": "Visualization Analysis and Design, Tamara Munzner (1st ed., 2014)",
+      "url": "https://www.cs.ubc.ca/~tmm/vadbook/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Structures visualization choices through a 'What-Why-How' framework linking data abstractions, audience tasks, and visual encoding idioms.",
+        "Applies expressiveness and effectiveness principles to rank marks and channels by data type (ordered vs. categorical) rather than aesthetic habit."
+      ],
+      "notes": "A K Peters / CRC Press (Taylor & Francis), 2014 (ISBN 978-1-4665-0891-0); official author companion site at UBC. Geared toward academic/interactive visualization design rather than live speaking."
+    },
+    {
+      "id": "src-067",
+      "canon_index": 67,
+      "title": "The Wall Street Journal Guide to Information Graphics: The Dos and Don'ts of Presenting Data, Facts, and Figures, Dona M. Wong (1st ed., 2010)",
+      "url": "https://wwnorton.com/books/9780393347289",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Enforces concise newsroom chart hygiene: zero baselines for bar charts, consistent axis intervals, direct labeling, and restrained color palettes.",
+        "Provides practical formatting rules for percentages, monetary units, missing data, and monochrome/print-safe charts."
+      ],
+      "notes": "W. W. Norton & Company, 1st ed. 2010 (hardcover ISBN 978-0-393-07295-2; paperback 978-0-393-34728-9). Concise quick-reference style guide, though somewhat dated in print-first conventions."
+    },
+    {
+      "id": "src-068a",
+      "canon_index": 68,
+      "title": "Minimize Cognitive Load to Maximize Usability, Kathryn Whitenton (Nielsen Norman Group, Dec 22, 2013)",
+      "url": "https://www.nngroup.com/articles/minimize-cognitive-load/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Eliminate extraneous visual clutter and unnecessary mental translation so audience working memory remains available for the core argument.",
+        "Build on familiar patterns and clear visual defaults rather than forcing viewers to decode novel layouts."
+      ],
+      "notes": "Nielsen Norman Group article, Dec 22, 2013, grounded in cognitive load theory. Boundary condition: written for web UIs; complements Mayer's multimedia principles for live slides."
+    },
+    {
+      "id": "src-068b",
+      "canon_index": 68,
+      "title": "How Chunking Helps Content Processing, Kate Moran (Nielsen Norman Group, Mar 20, 2016)",
+      "url": "https://www.nngroup.com/articles/chunking/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Breaking information into small, logically grouped visual chunks with generous whitespace accelerates scanning and improves retention.",
+        "Chunking works across both sparse slides and dense executive read-ahead decks by exposing content structure at a glance."
+      ],
+      "notes": "Nielsen Norman Group article, Mar 20, 2016, synthesizing working-memory and web readability research. Boundary condition: studied on web screens, not live-paced slides."
+    },
+    {
+      "id": "src-068c",
+      "canon_index": 68,
+      "title": "Progressive Disclosure, Jakob Nielsen (Nielsen Norman Group, Dec 3, 2006)",
+      "url": "https://www.nngroup.com/articles/progressive-disclosure/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Defer secondary details to subsequent layers so audiences grasp primary essentials without initial overwhelm.",
+        "In presentations, translates to purposeful step-by-step slide builds and appendix backup slides rather than front-loading every caveat."
+      ],
+      "notes": "Nielsen Norman Group article, Dec 3, 2006. Boundary condition: formulated for interactive UI flows; maps cleanly to slide sequencing and Q&A appendices."
+    },
+    {
+      "id": "src-069a",
+      "canon_index": 69,
+      "title": "Choosing Chart Types: Consider Context, Kate Moran (Nielsen Norman Group, Jan 30, 2022)",
+      "url": "https://www.nngroup.com/articles/choosing-chart-types/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Select explanatory chart types (defaulting to familiar bar, line, and scatter charts) based on the audience's question and communication context.",
+        "Prioritize immediate stakeholder comprehension over novel or decorative chart forms."
+      ],
+      "notes": "Nielsen Norman Group article, Jan 30, 2022 (part of the '3 Cs for Better Charts' series with Clutter-Free and Contrast). Boundary condition: oriented toward UX reports and dashboards."
+    },
+    {
+      "id": "src-069b",
+      "canon_index": 69,
+      "title": "Dashboards: Making Charts and Graphs Easier to Understand, Page Laubheimer (Nielsen Norman Group, Jun 18, 2017)",
+      "url": "https://www.nngroup.com/articles/dashboards-preattentive/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Harness preattentive visual attributes (2D position, length, color pop-out, size) so key data trends register before conscious reading.",
+        "Avoid stacking multiple competing preattentive encodings on one graphic, which cancels pop-out speed."
+      ],
+      "notes": "Nielsen Norman Group article, Jun 18, 2017, applying visual perception research to dashboards. Boundary condition: written for multi-chart dashboard screens rather than single-focus projected slides."
+    },
+    {
+      "id": "src-070a",
+      "canon_index": 70,
+      "title": "Inverted Pyramid: Writing for Comprehension, Amy Schade (Nielsen Norman Group, Feb 11, 2018)",
+      "url": "https://www.nngroup.com/articles/inverted-pyramid/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Lead with the core conclusion or takeaway first, followed by supporting evidence and background detail.",
+        "Aligns with executive deck structure (Minto's Pyramid Principle) and ensures time-pressed audiences catch the bottom line even if interrupted."
+      ],
+      "notes": "Nielsen Norman Group article, Feb 11, 2018 (builds on Jakob Nielsen's 1996 web writing research). Boundary condition: best for executive/informational decks; deliberate narrative suspense in keynotes may intentionally invert this order."
+    },
+    {
+      "id": "src-070b",
+      "canon_index": 70,
+      "title": "Plain Language Is for Everyone, Even Experts, Hoa Loranger (Nielsen Norman Group, Oct 8, 2017)",
+      "url": "https://www.nngroup.com/articles/plain-language-experts/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Domain experts process clear, concise plain language faster and prefer it over dense jargon-laden prose.",
+        "Using plain, direct phrasing on slides and in talk tracks builds credibility rather than dumbing down expertise."
+      ],
+      "notes": "Nielsen Norman Group article, Oct 8, 2017, citing empirical readability testing with educated and specialist audiences. Boundary condition: tested on web content, directly applicable to slide headlines and spoken explanations."
+    },
+    {
+      "id": "src-071a",
+      "canon_index": 71,
+      "title": "6 Rules for Persuasive Storytelling, Rachel Krause (Nielsen Norman Group, Apr 28, 2019)",
+      "url": "https://www.nngroup.com/articles/persuasive-storytelling/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Frame findings around audience-relevant narrative arcs (context, conflict, resolution) rather than chronological method dumps.",
+        "Adapt vocabulary, evidence granularity, and analogies to the stakeholders' priorities to motivate action."
+      ],
+      "notes": "Nielsen Norman Group article, Apr 28, 2019. Practitioner guidance focused on UX research communication to stakeholders."
+    },
+    {
+      "id": "src-071b",
+      "canon_index": 71,
+      "title": "Creating Engaging Reports & Asynchronous Presentations, Rachel Krause (Nielsen Norman Group, Apr 3, 2022)",
+      "url": "https://www.nngroup.com/articles/engaging-reports-presentations/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Explicitly distinguish live-spoken slide decks from asynchronous standalone presentations, which require self-contained signposting and narrative glue.",
+        "Use scannable formatting, clear summaries, and concrete analogies so stakeholders reading without a speaker still grasp implications."
+      ],
+      "notes": "Nielsen Norman Group article, Apr 3, 2022. Directly relevant to the Presentation Brain's forum/delivery-mode distinction (live talk vs. leave-behind deck)."
+    },
+    {
+      "id": "src-072a",
+      "canon_index": 72,
+      "title": "impeccable Design Skill v4.13.2 - Critique Method, Paul Bakaus (2026)",
+      "url": "https://github.com/pbakaus/impeccable/blob/skill-v4.13.2/skill/reference/critique.md",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Separates holistic design-director review (specificity, hierarchy, emotional journey, heuristics, personas) from deterministic mechanical checks before synthesis to prevent anchoring bias.",
+        "Reports every defect individually with P0-P3 severity, location, root issue, concrete fix, and what earns the next rubric point."
+      ],
+      "notes": "File: reference/critique.md. Open-source design skill repository pbakaus/impeccable, release tag skill-v4.13.2. Provides a disciplined dual-assessment critique architecture adaptable to AI presentation review."
+    },
+    {
+      "id": "src-072b",
+      "canon_index": 72,
+      "title": "impeccable Design Skill v4.13.2 - Critique Rubric, Paul Bakaus (2026)",
+      "url": "https://github.com/pbakaus/impeccable/blob/skill-v4.13.2/skill/reference/critique-rubric.md",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Evaluates intrinsic, extraneous, and germane cognitive load via an 8-item checklist anchored to Cowan's working-memory limit (4 simultaneous items/choices).",
+        "Scores Nielsen's 10 usability heuristics on an explicit 0-4 scale with mode-applicability rules and structured persona red-flag walkthroughs."
+      ],
+      "notes": "File: reference/critique-rubric.md. Open-source design skill repository pbakaus/impeccable, release tag skill-v4.13.2. Supplies concrete cognitive-load and heuristic scoring mechanics adaptable to slide and deck critique."
+    },
+    {
+      "id": "src-073a",
+      "canon_index": 73,
+      "title": "Think Faster, Talk Smarter: How to Speak Successfully When You're Put on the Spot, Matt Abrahams (Simon Element / Simon & Schuster, 2023)",
+      "url": "https://mattabrahams.com/books/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Simple repeatable structures such as 'What? So What? Now What?' let presenters organize impromptu remarks and Q&A answers under pressure.",
+        "Managing anxiety, reframing perfectionism, and listening actively improve spontaneous speaking clarity."
+      ],
+      "notes": "Simon Element / Simon & Schuster, September 2023; confirmed via author's official books page (Simon & Schuster site returns HTTP 403 to automated fetches)."
+    },
+    {
+      "id": "src-073b",
+      "canon_index": 73,
+      "title": "Speaking Up Without Freaking Out: 50 Techniques for Confident and Competent Presenting, Matt Abrahams (3rd ed., Kendall Hunt, 2016)",
+      "url": "https://archive.org/details/speakingupwithou0000abra_g0b1_3ed",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Translates public-speaking anxiety research into practical symptom-management and cognitive-reframing techniques before and during talks.",
+        "Audience-centered focus and structured preparation reduce cognitive load and fear of negative evaluation."
+      ],
+      "notes": "Kendall Hunt Publishing, 3rd edition, 2016; Internet Archive book record confirmed; also featured on mattabrahams.com/books/. [verifier batch 2 correction]"
+    },
+    {
+      "id": "src-074",
+      "canon_index": 74,
+      "title": "Steal the Show: From Speeches to Job Interviews to Deal-Closing Pitches, How to Guarantee a Standing Ovation for All the Performances in Your Life, Michael Port (Houghton Mifflin Harcourt / HarperCollins, 2015)",
+      "url": "https://www.harpercollins.com/products/steal-the-show-michael-port",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Theatrical craft—defining clear scene objectives, rehearsing beats out loud, and using physical space purposefully—elevates high-stakes presentations.",
+        "Disciplined performance rehearsal frees a speaker to stay present and responsive on stage."
+      ],
+      "notes": "Houghton Mifflin Harcourt (HarperCollins), 2015; publisher product page confirmed."
+    },
+    {
+      "id": "src-075",
+      "canon_index": 75,
+      "title": "How to Be Heard: Secrets for Powerful Speaking and Listening, Julian Treasure (Mango Publishing, 2017)",
+      "url": "https://howtobeheardbook.com",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Conscious control of the vocal toolbox—register, timbre, prosody, pace, pitch, and volume—makes delivery easier to follow and more persuasive.",
+        "Foundational speaking habits (honesty, authenticity, integrity, love/well-wishing) and deliberate vocal warm-ups improve listener trust."
+      ],
+      "notes": "Mango Publishing, 2017 (audiobook 2018); confirmed via official book website howtobeheardbook.com."
+    },
+    {
+      "id": "src-076a",
+      "canon_index": 76,
+      "title": "Power Cues: The Subtle Science of Leading Groups, Persuading Others, and Maximizing Your Personal Impact, Nick Morgan (Harvard Business Review Press, 2014)",
+      "url": "https://store.hbr.org/product/power-cues-the-subtle-science-of-leading-groups-persuading-others-and-maximizing-your-personal-impact/11710",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "contested",
+      "claims": [
+        "Alignment between a speaker's internal emotional intent, posture, vocal tone, and words prevents audience distrust triggered by incongruent cues.",
+        "Physical and vocal presence should be rehearsed deliberately rather than bolted on as superficial gestures."
+      ],
+      "notes": "Harvard Business Review Press, 2014; caveat: relies heavily on popularized mirror-neuron and unconscious-primacy neuroscience claims that exceed empirical consensus."
+    },
+    {
+      "id": "src-076b",
+      "canon_index": 76,
+      "title": "Give Your Speech, Change the World: How to Move Your Audience to Action, Nick Morgan (Harvard Business School Press, 2005)",
+      "url": "https://archive.org/details/giveyourspeechch0000morg",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Speakers run two parallel conversations—content and kinesthetic body language—that must be choreographed together during rehearsal.",
+        "Intentional stage blocking, open posture, and narrative arc move audiences from passive listening to action."
+      ],
+      "notes": "Harvard Business School Press, 2005 (originally published in 2003 as Working the Room); confirmed via Internet Archive and author's publicwords.com/books/."
+    },
+    {
+      "id": "src-077",
+      "canon_index": 77,
+      "title": "Pathways Learning Experience, Toastmasters International",
+      "url": "https://www.toastmasters.org/education/pathways",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Structured, repeated live speeches with strict timing signals and peer evaluation build practical delivery fluency and time discipline.",
+        "Streamlined from 11 legacy paths to 6 core paths (including Presentation Mastery and Persuasive Influence) emphasizing progressive project mastery."
+      ],
+      "notes": "Official Toastmasters International curriculum page; living program subject to periodic updates."
+    },
+    {
+      "id": "src-078",
+      "canon_index": 78,
+      "title": "Public Speaking and Influencing Men in Business, Dale Carnegie (Association Press, 1926; rev. 1937)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.272483",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Speaking from deep familiarity with a topic, concrete personal examples, and earnestness builds confidence and holds audience interest.",
+        "Repeated exposure to speaking before groups is the primary practical antidote to stage fright."
+      ],
+      "notes": "Association Press, 1926 (originally Public Speaking: A Practical Course for Business Men; revised 1937; adapted posthumously by Dorothy Carnegie in 1962 as The Quick and Easy Way to Effective Speaking). Dated mid-century examples."
+    },
+    {
+      "id": "src-079",
+      "canon_index": 79,
+      "title": "You've Got to Be Believed to Be Heard, Bert Decker (St. Martin's Press, 1992; 2nd ed., 2008)",
+      "url": "https://archive.org/details/youvegottobebeli00deck",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Audience trust is formed rapidly through behavioral basics—steady eye communication, natural energy, posture, and vocal variety—before analytical arguments land.",
+        "Video self-review and coaching on observable delivery habits accelerate executive presentation improvement."
+      ],
+      "notes": "St. Martin's Press, 1st ed. 1992/1993, 2nd rev. ed. 2008; Internet Archive record confirmed. Caveat: includes popularized 'First Brain' and nonverbal generalizations."
+    },
+    {
+      "id": "src-080",
+      "canon_index": 80,
+      "title": "Training from the BACK of the Room!: 65 Ways to Step Aside and Let Them Learn, Sharon L. Bowman (Pfeiffer / Wiley, 2009)",
+      "url": "https://www.wiley.com/en-us/shop/general-introductory-business-management/training-from-the-back-of-the-room!-65-ways-to-step-aside-and-let-them-learn-p-9780787996628",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Multi-hour workshops retain engagement and transfer learning best when direct instruction is chunked into ~10-20 minute segments alternating with active learner exercises.",
+        "The 4 Cs workshop design model (Connections, Concepts, Concrete Practice, Conclusions) budgets time for learner-driven processing rather than continuous lecturing."
+      ],
+      "notes": "Pfeiffer / John Wiley & Sons, 2009 (companion to The Ten-Minute Trainer, Pfeiffer, 2005); Wiley product page confirmed. Note: frame 10-20 min chunking as active-learning workshop pacing rather than a hardwired biological attention cliff (see Bradbury 2016)."
+    },
+    {
+      "id": "src-081a",
+      "canon_index": 81,
+      "title": "TEDx Speaker Guide, TED Conferences",
+      "url": "https://storage.ted.com/tedx/manuals/tedx_speaker_guide.pdf",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Structure talks around one clear idea worth spreading with an explicit through-line, staying strictly within the allotted cap (up to 18 minutes).",
+        "Rehearse aloud repeatedly—including timed runs and live practice in front of trusted listeners—until the talk feels conversational rather than memorized."
+      ],
+      "notes": "Official TEDx Speaker Guide PDF hosted on storage.ted.com (confirmed HTTP 200 PDF)."
+    },
+    {
+      "id": "src-081b",
+      "canon_index": 81,
+      "title": "TEDx Organizer Guide: Prepare Speakers and Program, TED Conferences",
+      "url": "https://www.ted.com/tedx/organizer-guide/prepare-speakers-and-program",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Speaker curation and iterative coaching—script review, slide simplification, and timed dress rehearsals—ensure talks fit the forum and time cap.",
+        "Official TEDx preparation enforces content guidelines (no sales pitches, substantiated claims, strict timing discipline)."
+      ],
+      "notes": "Official TEDx Organizer Guide section on speaker preparation (ted.com; confirmed HTTP 200)."
+    },
+    {
+      "id": "src-082",
+      "canon_index": 82,
+      "title": "TED's secret to great public speaking, Chris Anderson, TED, 2016",
+      "url": "https://www.ted.com/talks/chris_anderson_ted_s_secret_to_great_public_speaking",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Effective talks focus on transferring one clear, well-formed idea into the audience's mind rather than covering many unrelated points.",
+        "Speakers build comprehension by starting from concepts the audience already understands, sparking curiosity, and using familiar language and metaphors.",
+        "Every idea shared on stage should serve the audience's interests rather than the speaker's ego or sales pitch."
+      ],
+      "notes": "TED Conferences, April 2016 studio talk accompanying Anderson's official TED speaking guide; distillation of TED curatorial practice."
+    },
+    {
+      "id": "src-083",
+      "canon_index": 83,
+      "title": "Inside the mind of a master procrastinator, Tim Urban, TED2016, 2016",
+      "url": "https://www.ted.com/talks/tim_urban_inside_the_mind_of_a_master_procrastinator",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Simple, hand-drawn recurring visual characters (Rational Decision-Maker, Instant Gratification Monkey, Panic Monster) make abstract psychology concrete and memorable.",
+        "Building comedic momentum early creates emotional receptivity for a serious, reflective pivot (the Life Calendar) at the close."
+      ],
+      "notes": "TED2016 (February 2016, released April 2016); exemplar of minimalist custom-illustrated slides paired with a narrative shift from comedy to gravitas."
+    },
+    {
+      "id": "src-084a",
+      "canon_index": 84,
+      "title": "An Inconvenient Truth, Al Gore (dir. Davis Guggenheim), Paramount Classics / Participant Productions, 2006",
+      "url": "https://www.paramountmovies.com/movies/an-inconvenient-truth",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "A slide-heavy, data-dense deck can sustain narrative tension when structured around recurring contrast between current crisis and achievable future.",
+        "Physical staging and scale (such as using a scissor lift to trace a rising CO2 graph) turn abstract trendlines into visceral persuasion.",
+        "Interleaving personal memoir with scientific graphs humanizes the presenter and prevents data fatigue."
+      ],
+      "notes": "Paramount Classics / Participant Productions, 2006 documentary built around Gore's Duarte-designed Keynote slideshow; analyzed extensively in Duarte's Resonate and Reynolds' Presentation Zen. Some specific climate projections and dramatic framings drew later scientific and political critique."
+    },
+    {
+      "id": "src-084b",
+      "canon_index": 84,
+      "title": "Averting the climate crisis, Al Gore, TED2006, 2006",
+      "url": "https://www.ted.com/talks/al_gore_averting_the_climate_crisis",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Self-deprecating opening humor disarms partisan skepticism before delivering a policy-heavy visual argument.",
+        "Adapting a long-form slideshow to a tight TED time slot requires distilling the argument to crisp problem-solution beats and actionable audience takeaways."
+      ],
+      "notes": "TED2006 (February 2006); concise 16-minute adaptation of Gore's climate slideshow focusing on practical actions and persuasive framing."
+    },
+    {
+      "id": "src-084c",
+      "canon_index": 84,
+      "title": "New thinking on the climate crisis, Al Gore, TED2008, 2008",
+      "url": "https://www.ted.com/talks/al_gore_new_thinking_on_the_climate_crisis",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Iterative slide storytelling updates visual metaphors and evidence for a returning audience while preserving a consistent core narrative.",
+        "Full-bleed photography and stark visual juxtapositions carry emotional urgency without relying on dense text bullets."
+      ],
+      "notes": "TED2008 (March 2008); follow-up visual deck demonstrating how a speaker evolves a signature slideshow across forums and years."
+    },
+    {
+      "id": "src-084d",
+      "canon_index": 84,
+      "title": "The case for optimism on climate change, Al Gore, TED2016, 2016",
+      "url": "https://www.ted.com/talks/al_gore_the_case_for_optimism_on_climate_change",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Organizing a complex policy talk around three explicit sequential questions ('Must we change? Can we change? Will we change?') gives listeners a clear structural roadmap.",
+        "Pairing high-impact documentary imagery with cost-curve charts shifts tone from alarm to agency."
+      ],
+      "notes": "TED2016 (February 2016); structured three-question visual talk showing Gore's shift toward solution-oriented framing."
+    },
+    {
+      "id": "src-085",
+      "canon_index": 85,
+      "title": "Macworld 2007 Keynote (iPhone Introduction), Steve Jobs, Apple Inc., 2007",
+      "url": "https://archive.org/details/mw2007_iphone1000_100.1",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Establishing a clear villain (clunky plastic-keyboard smartphones) and repeating a three-part reveal builds theatrical suspense before showing the product.",
+        "Minimalist dark-background slides with a single headline, number, or product visual keep attention on the speaker and the live demo.",
+        "Alternating brief conceptual framing with live, choreographed hardware demonstrations makes technical breakthroughs immediately self-evident."
+      ],
+      "notes": "Apple Inc., January 9, 2007, Moscone West, San Francisco (archived full keynote recording on Internet Archive; official Apple Newsroom release at apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/). Caveat: behind-the-scenes accounts later noted the live prototype relied on tightly scripted demo paths to avoid crashes."
+    },
+    {
+      "id": "src-086",
+      "canon_index": 86,
+      "title": "We need to talk about an injustice, Bryan Stevenson, TED2012, 2012",
+      "url": "https://www.ted.com/talks/bryan_stevenson_we_need_to_talk_about_an_injustice",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Opening with warm personal family stories builds trust and moral authority before introducing stark systemic statistics on mass incarceration.",
+        "A no-slides talk can sustain high emotional and intellectual persuasion through vocal cadence, repetition, and an explicit moral call to action."
+      ],
+      "notes": "TED2012 (March 2012); highlighted in Chris Anderson's TED Talks for moral persuasion and earned longest standing ovation at TED2012."
+    },
+    {
+      "id": "src-087",
+      "canon_index": 87,
+      "title": "The power of vulnerability, Brené Brown, TEDxHouston, 2010",
+      "url": "https://www.ted.com/talks/brene_brown_the_power_of_vulnerability",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Self-deprecating humor and candid disclosure of a personal turning point lower audience defenses when presenting qualitative social research.",
+        "Framing research findings as a personal investigative journey turns academic methodology into an accessible narrative arc."
+      ],
+      "notes": "TEDxHouston (June 2010); one of the most-watched TED talks. Grounded-theory qualitative research; popular self-help extrapolations go beyond controlled experimental evidence."
+    },
+    {
+      "id": "src-088",
+      "canon_index": 88,
+      "title": "Do schools kill creativity?, Sir Ken Robinson, TED2006, 2006",
+      "url": "https://www.ted.com/talks/sir_ken_robinson_do_schools_kill_creativity",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Regular comedic beats interwoven with a unified throughline keep an 18-minute no-slides talk absorbing from start to finish.",
+        "Closing with a specific biographical triumph story (Gillian Lynne) crystallizes an abstract critique of institutional systems into an unforgettable takeaway."
+      ],
+      "notes": "TED2006 (February 2006); most-watched TED talk of all time; structurally analyzed in Anderson's TED Talks, Duarte's Resonate, and Gallo's Talk Like TED."
+    },
+    {
+      "id": "src-089",
+      "canon_index": 89,
+      "title": "The beauty of data visualization, David McCandless, TEDGlobal 2010, 2010",
+      "url": "https://www.ted.com/talks/david_mccandless_the_beauty_of_data_visualization",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "contested",
+      "claims": [
+        "Reframing raw numbers into visual comparisons (such as relative-scale treemaps) can surface surprising patterns for non-specialist audiences.",
+        "Visual aesthetics alone cannot substitute for analytical precision; ornamental charts risk obscuring comparisons and misleading viewers."
+      ],
+      "notes": "TEDGlobal 2010 (July 2010). Contested: data-visualization authorities (including Stephen Few and Alberto Cairo) criticize McCandless's infographics for prioritizing visual eye-candy over perceptual accuracy and rigorous sourcing, clashing with Tufte-aligned design principles."
+    },
+    {
+      "id": "src-090",
+      "canon_index": 90,
+      "title": "How great leaders inspire action, Simon Sinek, TEDxPugetSound, 2009",
+      "url": "https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "contested",
+      "claims": [
+        "A simple three-circle visual model (Why-How-What) and memorable refrain make a leadership narrative easy for audiences to repeat.",
+        "Relying on shaky pop-neuroscience or cherry-picked history undermines credibility with critical audiences, and messy flipchart writing weakens visual clarity."
+      ],
+      "notes": "TEDxPugetSound (September 2009, posted May 2010). Contested: critics note Sinek maps his model onto the outdated triune-brain concept (falsely claiming the limbic brain cannot process language) and distorts Wright brothers vs. Samuel Pierpont Langley history."
+    },
+    {
+      "id": "src-091",
+      "canon_index": 91,
+      "title": "My stroke of insight, Jill Bolte Taylor, TED2008, 2008",
+      "url": "https://www.ted.com/talks/jill_bolte_taylor_my_stroke_of_insight",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "contested",
+      "claims": [
+        "Bringing a shocking, tangible physical prop on stage (a real preserved human brain) immediately commands attention and anchors anatomical explanation.",
+        "Alternating clinical detachment with raw first-person vulnerability creates powerful dramatic tension across a personal crisis narrative."
+      ],
+      "notes": "TED2008 (February 2008); analyzed in Anderson's TED Talks and Duarte's Resonate. Contested science: neuroscientists praise her clinical stroke memoir and stagecraft but criticize her sharp left-brain/right-brain spiritual dichotomy as an oversimplified neuromyth."
+    },
+    {
+      "id": "src-092",
+      "canon_index": 92,
+      "title": "Mosquitos, malaria and education, Bill Gates, TED2009, 2009",
+      "url": "https://www.ted.com/talks/bill_gates_mosquitos_malaria_and_education",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "A single provocative physical prop (releasing uninfected mosquitoes from a jar) creates an unforgettable concrete anchor for an abstract public-health funding gap.",
+        "Pivoting abruptly from global malaria eradication to U.S. education reform mid-talk illustrates the structural cost of forcing two unrelated topics into one slot."
+      ],
+      "notes": "TED2009 (February 2009); featured in Carmine Gallo's Talk Like TED ('Jaw-Dropping Moments'). Caveat: critics called the mosquito stunt sensationalist and disputed his data-driven U.S. teacher-evaluation prescriptions."
+    },
+    {
+      "id": "src-093",
+      "canon_index": 93,
+      "title": "The radical promise of the multi-touch interface, Jeff Han, TED2006, 2006",
+      "url": "https://www.ted.com/talks/jeff_han_the_radical_promise_of_the_multi_touch_interface",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Effective live technical demos skip lengthy introductory slides and let the audience witness escalating capabilities firsthand (photos to maps to physics).",
+        "Calm, understated narration lets a breakthrough physical prototype speak for itself without hype."
+      ],
+      "notes": "TED2006 (February 2006); landmark multi-touch FTIR prototype demonstration cited in Carmine Gallo's Talk Like TED."
+    },
+    {
+      "id": "src-094",
+      "canon_index": 94,
+      "title": "The thrilling potential of SixthSense technology, Pranav Mistry, TEDIndia 2009, 2009",
+      "url": "https://www.ted.com/talks/pranav_mistry_the_thrilling_potential_of_sixthsense_technology",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Combining live wearable-hardware interaction, everyday physical props (paper, hand gestures), and pre-recorded video clips de-risks complex technical demos.",
+        "Choreographed proof-of-concept demos can create intense audience excitement that outpaces real-world product viability."
+      ],
+      "notes": "TEDIndia 2009 (November 2009); featured in Gallo's Talk Like TED. Caveat: SixthSense was later criticized by technologists as overhyped academic 'vaporware' that never shipped commercially."
+    },
+    {
+      "id": "src-095",
+      "canon_index": 95,
+      "title": "The transformative power of classical music, Benjamin Zander, TED2008, 2008",
+      "url": "https://www.ted.com/talks/benjamin_zander_the_transformative_power_of_classical_music",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Using a live instrument and progressive contrast (playing Chopin mechanically vs. expressively) makes expert nuance immediately audible to novices.",
+        "High physical energy, audience participation, and clear emotional stakes convert passive listeners into engaged witnesses without needing slides."
+      ],
+      "notes": "TED2008 (February 2008); cited in Chris Anderson's TED Talks. Controversy: Zander was fired from the New England Conservatory in 2012 after knowingly hiring a registered sex offender as an orchestra videographer without notifying school leadership."
+    },
+    {
+      "id": "src-096",
+      "canon_index": 96,
+      "title": "Life lessons from an ad man, Rory Sutherland, TEDGlobal 2009, 2009",
+      "url": "https://www.ted.com/talks/rory_sutherland_life_lessons_from_an_ad_man",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Text-free, single-image slides serve cleanly as comedic beat markers and conceptual framing props while the spoken talk track carries the argument.",
+        "Reframing familiar problems through unexpected analogies (Eurostar speed vs. experience; Prussian potatoes) makes abstract behavioral economics memorable."
+      ],
+      "notes": "TEDGlobal 2009 (July 2009); featured in Carmine Gallo's Talk Like TED as an example of persuasive reframing and image-only slide support."
+    },
+    {
+      "id": "src-097",
+      "canon_index": 97,
+      "title": "Why city flags may be the worst-designed thing you've never noticed, Roman Mars, TED2015, 2015",
+      "url": "https://www.ted.com/talks/roman_mars_why_city_flags_may_be_the_worst_designed_thing_you_ve_never_noticed",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Rapid side-by-side visual comparisons (bad vs. good city flags) allow an audience to grasp five graphic-design principles instantaneously without text clutter.",
+        "A content-rich visual deck feels effortless when every slide displays one clear visual specimen directly synchronized to the narrator's critique."
+      ],
+      "notes": "TED2015 (March 2015, posted May 2015); builds on Ted Kaye / NAVA's Good Flag, Bad Flag rules and sparked real-world municipal flag redesigns."
+    },
+    {
+      "id": "src-098",
+      "canon_index": 98,
+      "title": "The danger of a single story, Chimamanda Ngozi Adichie, TEDGlobal 2009, 2009",
+      "url": "https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Stacking intimate, humorous personal anecdotes that progressively widen into a structural thesis creates an authoritative no-slides narrative arc.",
+        "Unrushed cadence, deliberate pauses, and poised delivery from written notes show that theatrical movement and slide decks are optional when writing and voice are strong."
+      ],
+      "notes": "TEDGlobal 2009 (July 2009); cited in Chris Anderson's TED Talks as a benchmark for pure oral storytelling."
+    },
+    {
+      "id": "src-099",
+      "canon_index": 99,
+      "title": "Designing books is no laughing matter. OK, it is., Chip Kidd, TED2012, 2012",
+      "url": "https://www.ted.com/talks/chip_kidd_designing_books_is_no_laughing_matter_ok_it_is",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Precise slide-advance timing turns visual reveals and before/after cover comparisons into deadpan comedic punchlines.",
+        "Showing visual artifacts sequentially while asking 'what does a story look like?' teaches graphic shorthand through concrete examples rather than abstract theory."
+      ],
+      "notes": "TED2012 (February/March 2012); Alfred A. Knopf graphic designer demonstrating minimalist visual-artifact storytelling."
+    },
+    {
+      "id": "src-100",
+      "canon_index": 100,
+      "title": "The puzzle of motivation, Dan Pink, TEDGlobal 2009, 2009",
+      "url": "https://www.ted.com/talks/dan_pink_the_puzzle_of_motivation",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "contested",
+      "claims": [
+        "Structuring a persuasive talk like a courtroom brief anchored by one concrete visual puzzle (Duncker's candle problem) makes behavioral arguments vivid and easy to follow.",
+        "Oversimplifying narrow lab experiments into sweeping universal rules risks misrepresenting nuanced empirical meta-analyses."
+      ],
+      "notes": "TEDGlobal 2009 (July 2009); cited in Anderson's TED Talks and Gallo's Talk Like TED. Contested: organizational-psychology meta-analyses show contingent financial incentives do not uniformly harm creative work as broadly as Pink claims."
+    },
+    {
+      "id": "src-101",
+      "canon_index": 101,
+      "title": "The happy secret to better work, Shawn Achor, TEDxBloomington, 2011",
+      "url": "https://www.ted.com/talks/shawn_achor_the_happy_secret_to_better_work",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "contested",
+      "claims": [
+        "Mocking presentation clichés upfront (opening with a deliberately 'boring' fake-data outlier scatter plot) turns a statistical concept into a comedic hook.",
+        "Rapid stand-up pacing and recurring verbal callbacks sustain energy across a short 12-minute slot."
+      ],
+      "notes": "TEDxBloomington (May 2011); featured in Carmine Gallo's Talk Like TED. Contested: positive-psychology priming and rapid brain-rewiring claims face replication scrutiny, causality questions, and 'toxic positivity' critiques."
+    },
+    {
+      "id": "src-102",
+      "canon_index": 102,
+      "title": "10 things you didn't know about orgasm, Mary Roach, TED2009, 2009",
+      "url": "https://www.ted.com/talks/mary_roach_10_things_you_didn_t_know_about_orgasm",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Deadpan scientific curiosity paired with curated archival and medical slides (such as journal ultrasound images) disarms potentially awkward or taboo topics.",
+        "A numbered-list spine works smoothly on stage when each item delivers a distinct visual surprise and tight comedic beat."
+      ],
+      "notes": "TED2009 (February 2009); cited in Chris Anderson's TED Talks and Carmine Gallo's Talk Like TED for effective use of humor in science communication."
+    },
+    {
+      "id": "src-103",
+      "canon_index": 103,
+      "title": "How to speak so that people want to listen, Julian Treasure, TEDGlobal 2013, 2013",
+      "url": "https://www.ted.com/talks/julian_treasure_how_to_speak_so_that_people_want_to_listen",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Vocal mechanics (register, timbre, prosody, pace, pitch, volume, and deliberate silence) act as a primary presentation instrument capable of carrying a talk with zero slides.",
+        "Leading a live audience through brief physical vocal warm-ups converts abstract delivery advice into immediate embodied experience."
+      ],
+      "notes": "TEDGlobal 2013 (June 2013); top-10 all-time most-viewed TED talk; featured in Carmine Gallo's Talk Like TED."
+    },
+    {
+      "id": "src-104",
+      "canon_index": 104,
+      "title": "The price of shame, Monica Lewinsky, TED2015, 2015",
+      "url": "https://www.ted.com/talks/monica_lewinsky_the_price_of_shame",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Addressing audience skepticism directly in the opening minute with self-aware candor wins over a pre-judging room without visual crutches.",
+        "Deliberate, heavy pauses around emotionally charged words and a disciplined pivot from personal trauma to a universal societal issue maximize rhetorical impact."
+      ],
+      "notes": "TED2015 (March 2015); delivered with zero slides as a case study in high-stakes reputation reframing and quiet vocal gravity."
+    },
+    {
+      "id": "src-105",
+      "canon_index": 105,
+      "title": "Inventing on Principle, Bret Victor, CUSEC 2012 (January 20, 2012)",
+      "url": "https://vimeo.com/906418692",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Live interactive prototypes can carry an entire technical keynote without bullet slides when each demo escalates a single governing thesis.",
+        "Framing technical craft around a moral principle and closing with historical context turns a tool demo into a manifesto."
+      ],
+      "notes": "Bret Victor's official Vimeo upload (vimeo.com/worrydream), linked directly from worrydream.com; recorded at CUSEC 2012, Montreal (older CUSEC Vimeo URL 36579366 is no longer active)."
+    },
+    {
+      "id": "src-106a",
+      "canon_index": 106,
+      "title": "The Character of Physical Law (1964 Cornell Messenger Lectures), Richard P. Feynman, M.I.T. Press (1965)",
+      "url": "https://archive.org/details/characterofphysi00feyn",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Public academic lectures succeed by building physical intuition through concrete analogies and sequential chalkboard derivations before introducing formalism.",
+        "Conversational phrasing and visible intellectual curiosity make advanced scientific principles accessible to non-specialist audiences."
+      ],
+      "notes": "M.I.T. Press (1965), digitized at Internet Archive; published text of the seven Messenger Lectures delivered at Cornell University (November 9-19, 1964). Caveat: Feynman's later memoir Surely You're Joking, Mr. Feynman! (1985) documents misogynistic attitudes toward women that historians of science critique as an excused genius-pass."
+    },
+    {
+      "id": "src-106b",
+      "canon_index": 106,
+      "title": "Report of the Presidential Commission on the Space Shuttle Challenger Accident, Volume IV, Part 4 (Public Hearing of February 11, 1986), NASA History Division (1986)",
+      "url": "https://www.nasa.gov/history/rogersrep/v4part4.htm",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "A 30-second physical demonstration (clamping an O-ring in a glass of ice water) can cut through bureaucratic ambiguity faster than dozens of technical slides.",
+        "Effective speakers radically adapt medium and compression across forums—shifting from hour-long lectures to an unmistakable empirical prop in a televised government hearing."
+      ],
+      "notes": "NASA History Division official transcript of the Rogers Commission February 11, 1986 hearing in Washington, D.C., containing Feynman's O-ring ice-water demonstration."
+    },
+    {
+      "id": "src-106c",
+      "canon_index": 106,
+      "title": "Personal Observations on Reliability of Shuttle (Rogers Commission Report, Volume II, Appendix F), Richard P. Feynman, NASA History Division (June 1986)",
+      "url": "https://www.nasa.gov/history/rogersrep/v2appf.htm",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "When institutional review forums bury engineering risk in optimistic summary charts, a clear written minority appendix preserves evidentiary precision.",
+        "Communicating technical uncertainty honestly requires distinguishing management wishful thinking from empirical failure rates."
+      ],
+      "notes": "NASA History Division official archive of Feynman's Appendix F to the Rogers Commission Report (June 1986); written companion to his televised O-ring demonstration."
+    },
+    {
+      "id": "src-107",
+      "canon_index": 107,
+      "title": "Internet Trends 2019, Mary Meeker, BOND Capital (Code Conference, June 11, 2019)",
+      "url": "https://www.bondcap.com/reports/it19/",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "contested",
+      "claims": [
+        "Extreme content-rich decks (333 dense chart slides) succeed as dual-purpose reference artifacts when the live presenter curates a rapid spoken synthesis rather than reading every chart.",
+        "Minimalist slide rules are context-dependent: investor and analytical forums often prize downloadable data density over sparse stage visuals."
+      ],
+      "notes": "BOND Capital official report page (June 11, 2019, Code Conference). Contested: widely adopted in finance/strategy, yet dense live slides directly conflict with multimedia cognitive-load guidance when audiences try to read and listen simultaneously."
+    },
+    {
+      "id": "src-108",
+      "canon_index": 108,
+      "title": "GTC March 2024 Keynote with NVIDIA CEO Jensen Huang, NVIDIA (SAP Center, San Jose, March 18, 2024)",
+      "url": "https://www.youtube.com/watch?v=Y2F8yisiS6E",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Long-format (~2-hour) technical product keynotes sustain momentum by alternating macro industry framing, architectural diagrams, physical hardware props, and live demonstrations.",
+        "Cinema-scale background visuals work as stage scenography when the presenter anchors each chapter with clear transitional signposts."
+      ],
+      "notes": "Official NVIDIA YouTube channel recording of GTC 2024 opening keynote at SAP Center, San Jose (March 18, 2024)."
+    },
+    {
+      "id": "src-109",
+      "canon_index": 109,
+      "title": "Randy Pausch's Last Lecture: Achieving Your Childhood Dreams, Randy Pausch, Carnegie Mellon University (September 18, 2007)",
+      "url": "https://www.youtube.com/watch?v=ji5_MqicxSo",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Addressing an emotional elephant in the room upfront with humor and physical action (performing push-ups onstage) frees the audience to engage with the talk's substance.",
+        "Narrative head fakes—framing enduring lessons inside playful autobiographical stories and closing with an audience-reframing twist—create durable emotional resonance."
+      ],
+      "notes": "Official Carnegie Mellon University YouTube channel recording (September 18, 2007; formal lecture title: Really Achieving Your Childhood Dreams)."
+    },
+    {
+      "id": "src-110",
+      "canon_index": 110,
+      "title": "I Have a Dream (Freedom's Ring annotated speech archive), Martin Luther King Jr., March on Washington (August 28, 1963)",
+      "url": "https://freedomsring.stanford.edu/?view=Speech",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Zero-slide ceremonial oratory relies on structural metaphor (the promissory note), rhythmic anaphora, and vocal crescendo to move a mass audience from grievance to shared vision.",
+        "Reading the room matters even for historic texts: prompted onstage by Mahalia Jackson, King departed from his prepared manuscript into the improvised dream sequence."
+      ],
+      "notes": "Stanford University Martin Luther King, Jr. Research and Education Institute official interactive archive (Lincoln Memorial, August 28, 1963). Historical note: the 'Let freedom ring' finale adapts Archibald Carey Jr.'s 1952 RNC cadence within African American communal preaching traditions (distinct from academic plagiarism controversies regarding King's doctoral dissertation)."
+    },
+    {
+      "id": "src-111",
+      "canon_index": 111,
+      "title": "Justice: What's The Right Thing To Do? Episode 01 \"The Moral Side of Murder\", Michael Sandel, Harvard University (recorded Fall 2005)",
+      "url": "https://www.youtube.com/watch?v=kBdfcR-8hEY",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Slide-free Socratic dialogue can scale to 1,000+ attendees by posing concrete moral dilemmas, calling on audience members by name, and steel-manning opposing arguments.",
+        "Restating a participant's point more sharply than they phrased it turns individual Q&A into collective intellectual momentum."
+      ],
+      "notes": "Official Harvard University YouTube channel recording from Sanders Theatre (recorded Fall 2005, broadcast 2009); course companion portal at justiceharvard.org."
+    },
+    {
+      "id": "src-112",
+      "canon_index": 112,
+      "title": "Simple Made Easy, Rich Hickey, Strange Loop 2011 (St. Louis, September 2011; published October 20, 2011)",
+      "url": "https://www.infoq.com/presentations/Simple-Made-Easy/",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Anchoring an hour-long technical talk on a crisp definitional distinction ('simple' versus 'easy') lets calm, text-and-diagram slides carry deep architectural critique without showmanship.",
+        "Systematically comparing familiar habits against a disciplined mental model persuades skeptical engineering audiences better than hype."
+      ],
+      "notes": "Official InfoQ / Strange Loop 2011 presentation recording and transcript (St. Louis, September 18-20, 2011; published October 20, 2011)."
+    },
+    {
+      "id": "src-113",
+      "canon_index": 113,
+      "title": "Wat, Gary Bernhardt, CodeMash 2012 (Sandusky, Ohio, January 12, 2012)",
+      "url": "https://www.destroyallsoftware.com/talks/wat",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "In a 4-minute lightning talk, stripping slides to bare code outputs and relying on deadpan pauses and escalating comic beats maximizes impact per second.",
+        "Comedic structure (setup, rule-of-three escalation, absurd reveal) makes dry language-semantics quirks unforgettable."
+      ],
+      "notes": "Speaker's official Destroy All Software talk archive (CodeMash 2012, January 12, 2012)."
+    },
+    {
+      "id": "src-114a",
+      "canon_index": 114,
+      "title": "Intro to Large Language Models (1hr Talk), Andrej Karpathy, YouTube (November 2023)",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Opening a complex technical overview with a concrete artifact (two files on disk) grounds abstract machine-learning concepts before introducing training pipelines and system metaphors.",
+        "Calibrating abstraction depth to a strict one-hour budget lets a technical explainer serve both practitioners and informed generalists."
+      ],
+      "notes": "Speaker's official YouTube channel (November 2023); concise 1-hour companion to his 2025 deep dive."
+    },
+    {
+      "id": "src-114b",
+      "canon_index": 114,
+      "title": "Deep Dive into LLMs like ChatGPT, Andrej Karpathy, YouTube (February 2025)",
+      "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+      "source_type": "primary",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Asynchronous online technical lectures can run over three hours when structured around progressive whiteboard diagrams, live interactive tool demos, and step-by-step mental models.",
+        "Minimal slide polish with maximal explanatory clarity builds high technical credibility for self-paced learner forums."
+      ],
+      "notes": "Speaker's official YouTube channel (February 2025); ~3.5-hour technical walkthrough covering pretraining, SFT, and RL."
+    },
+    {
+      "id": "src-115",
+      "canon_index": 115,
+      "title": "WWDC 2023 Keynote — June 5 (Apple Vision Pro Launch), Apple (Apple Park, Cupertino, June 5, 2023)",
+      "url": "https://www.youtube.com/watch?v=GYkq9Rgoj8E",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Post-Jobs Apple keynotes replace the lone-visionary live stage with pre-recorded cinematic ensemble relays, handing specialized features to domain engineers.",
+        "Pre-recorded product films compress pacing, deploy camera choreography as visual transitions, and eliminate live-demo failure risk at the cost of spontaneous audience energy."
+      ],
+      "notes": "Official Apple YouTube channel recording of WWDC 2023 opening keynote (Apple Park, Cupertino, June 5, 2023)."
+    },
+    {
+      "id": "src-116",
+      "canon_index": 116,
+      "title": "Steve Jobs' 2005 Stanford Commencement Address, Steve Jobs, Stanford University (June 12, 2005)",
+      "url": "https://www.youtube.com/watch?v=UF8uR6Z6KLc",
+      "source_type": "official",
+      "retrieved": "2026-12-08",
+      "evergreen": true,
+      "confidence": "practitioner",
+      "claims": [
+        "Adapting to forum trumps personal trademark style: the archetype of minimalist slide theater dropped slides and demos completely to read a three-story manuscript at an outdoor commencement.",
+        "A tight three-act autobiographical structure ('connecting the dots', 'love and loss', 'death') delivers clarity and emotional arc in under 15 minutes without visual aids."
+      ],
+      "notes": "Official Stanford University YouTube channel recording (June 12, 2005); contrasts directly with Jobs's 2007 iPhone launch to demonstrate cross-forum adaptation."
+    },
+    {
+      "id": "mkt-01",
+      "title": "The Chapman University Survey of American Fears: Key Findings 2026",
+      "url": "https://www.chapman.edu/wilkinson/research-centers/babbie-center/_files/2025/2026-Fear-Study-Key-Findings.pdf",
+      "source_type": "market",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "In the 12th annual Chapman University Survey of American Fears (2026), 28.9% of U.S. adults reported being afraid or very afraid of public speaking, ranking #51 among surveyed fears."
+      ],
+      "notes": "Chapman University Earl Babbie Research Center, 2026. Fielded online in English by NORC using its probability-based AmeriSpeak Panel (April 7-21, 2026; n=1,221 completed interviews; margin of error +/-3.79 percentage points). Measures only 'afraid' or 'very afraid' responses, excluding mild or situational anxiety."
+    },
+    {
+      "id": "mkt-02",
+      "title": "Dwyer & Davidson (2012) on Public Speaking vs. Fear of Death (as quoted in Cuny, 2015, ERIC EJ1329849)",
+      "url": "https://eric.ed.gov/?id=EJ1329849",
+      "source_type": "market",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "evidence-based",
+      "claims": [
+        "Replicating the 1973 fear-list survey among college students entering a public speaking course, Dwyer and Davidson (2012, p. 107) found that public speaking was the most commonly selected fear overall, selected more often than other fears.",
+        "When respondents chose their single top-rated fear, however, death was selected most often, followed by public speaking and financial problems—debunking the popular claim that public speaking is literally feared more than death."
+      ],
+      "notes": "Peer-reviewed ERIC record EJ1329849 (Kimberly M. Cuny, Communication Center Journal, Vol. 1 No. 1, Dec 2015, pp. 37-48) quoting verbatim from Karen Kangas Dwyer & Marlina M. Davidson, 'Is Public Speaking Really More Feared Than Death?', Communication Research Reports, 29(2), 99-107 (April 2012; DOI 10.1080/08824096.2012.667772 verified via Crossref). Primary publisher page returned HTTP 403/paywall; sample consists of U.S. college students starting a public speaking course rather than general working adults."
+    },
+    {
+      "id": "mkt-03",
+      "title": "Toastmasters International Fact Sheet (Item TFS100, Rev. 09/2026)",
+      "url": "https://filecache.mediaroom.com/mr5smr_toastmasters/204698/download/TFS100-toastmasters-international-fact-sheet.pdf",
+      "source_type": "market",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Toastmasters International reports over 245,000 members across more than 14,000 clubs (6,000+ U.S. and 7,000+ international) in nearly 150 countries.",
+        "Corporate clubs represent 24.1% of all clubs (behind community clubs at 67.6%), 59.9% of members work for private for-profit organizations, and 80.4% hold a bachelor's degree or higher (41.8% master's or higher)."
+      ],
+      "notes": "Toastmasters International official media fact sheet, Item TFS100, revised September 2026. Self-reported nonprofit organizational membership and demographic figures; club counts are rounded floor estimates (U.S. and international subtotals do not sum exactly to the 14,000+ global figure)."
+    },
+    {
+      "id": "mkt-04",
+      "title": "Duarte Academy: Communication Training for Corporate Teams & Leaders",
+      "url": "https://www.duarte.com/training/",
+      "source_type": "market",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Duarte Academy sells structured corporate team, public, and on-demand workshops focused on shaping narratives, recommendations, and delivery for board briefings, sales pitches, all-hands meetings, and organizational change.",
+        "Duarte reports that 98% of its corporate customers purchase a second or third workshop, with a 9.5/10 average facilitator score and a 9/10 attendee rating for boosting job performance."
+      ],
+      "notes": "Duarte Inc. official training page, accessed December 8, 2026 (promoting 2027 public and on-demand workshops). Customer repeat-purchase and rating metrics are vendor self-reported without disclosed sample sizes, survey dates, or evaluation methodology."
+    },
+    {
+      "id": "mkt-05",
+      "title": "TED Masterclass: TED's Official Public Speaking Course",
+      "url": "https://masterclass.ted.com/",
+      "source_type": "market",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "TED operates an official paid public speaking course—TED Masterclass, also distributed via YouTube Courses in the United States—targeting both individuals and organizations.",
+        "The curriculum focuses on identifying core ideas, crafting compelling narratives, explaining complex ideas, and delivering more persuasive presentations, with proceeds supporting TED-Ed's nonprofit mission."
+      ],
+      "notes": "TED Conferences, LLC (copyright 2026), accessed December 8, 2026. Official product landing page demonstrating sustained consumer and institutional demand for structured talk-crafting curricula; enrollment numbers and current pricing are not disclosed on the landing page."
+    },
+    {
+      "id": "mkt-06",
+      "title": "Microsoft Support: Rehearse your slide show with Speaker Coach",
+      "url": "https://support.microsoft.com/en-us/powerpoint/rehearse-your-slide-show-with-speaker-coach",
+      "source_type": "market",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Microsoft ships built-in rehearsal coaching (Speaker Coach, formerly Presenter Coach) across PowerPoint for Microsoft 365 on Windows, Mac, Web, iPad, and Android tablets.",
+        "Speaker Coach delivers real-time feedback and a post-rehearsal statistics report covering pacing, pitch, filler words, informal speech, euphemisms, culturally sensitive terms, wordiness, and reading slide text verbatim."
+      ],
+      "notes": "Microsoft Support official product documentation (undated living document, accessed December 8, 2026). Signals mass-market demand for private rehearsal critique, while remaining limited to delivery mechanics rather than audience-specific argument structure or forum adaptation."
+    },
+    {
+      "id": "mkt-07",
+      "title": "Microsoft Support: Create a new presentation with Copilot in PowerPoint",
+      "url": "https://support.microsoft.com/en-us/powerpoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint",
+      "source_type": "market",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Copilot in PowerPoint generates presentations from natural-language prompts or structured Word documents while applying organization Brand Kits (logos, templates, fonts, colors, brand voice, and skills).",
+        "During deck creation, Copilot explicitly prompts users with clarifying questions on audience, desired deck length, template or design direction, and imagery."
+      ],
+      "notes": "Microsoft Support official documentation, last updated October 2026. Demonstrates enterprise vendor investment in document-to-deck and audience/length scoping workflows; requires an eligible Microsoft 365 Copilot license."
+    },
+    {
+      "id": "mkt-08",
+      "title": "Google Workspace Updates: Introducing Nano Banana Pro in Slides, Vids, Gemini app, and NotebookLM",
+      "url": "https://workspaceupdates.googleblog.com/2025/11/workspace-nano-banana-pro.html",
+      "source_type": "market",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "practitioner",
+      "claims": [
+        "Google upgraded 'Help me visualize' in Google Slides with Nano Banana Pro (Gemini 3 Pro Image) to generate infographics, images, and slides directly from prompts.",
+        "Google simultaneously launched 'Beautify this slide' in Google Slides to redesign existing slide content into polished individual visuals."
+      ],
+      "notes": "Google Workspace Updates official release blog, published November 20, 2025. Reflects major-suite investment in slide visual generation and redesign for Workspace customers, though centered on visual styling rather than talk-track critique or rhetorical structure."
+    },
+    {
+      "id": "mkt-09",
+      "title": "Study Reveals Beautiful.ai Presentation Tools Return Over $1B in Annual Productivity Value",
+      "url": "https://www.beautiful.ai/blog/study-reveals-beautiful-ai-presentation-tools-return-over-1b-in-annual-productivity-value",
+      "source_type": "market",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "contested",
+      "claims": [
+        "In a November 2025 in-product survey of 550 active Beautiful.ai users (out of more than 100,000 paying customers), respondents reported saving a median of 3 hours per week and an average of 5.6 hours per week on presentation work, with 58% saving 3 or more hours weekly.",
+        "Reported weekly time savings reached 8 hours/week among Sales & Marketing teams and 6+ hours/week among HR, Finance, and Creative teams, which Beautiful.ai extrapolated to 15 million hours and over $1 billion in annual productivity value across 100,000 paid users."
+      ],
+      "notes": "Beautiful.ai blog by Kathryn Brown, published December 15, 2025 (surveying 550 active users in November 2025; reported 98% CI, +/-5% MoE relative to customer base). Marked contested because it is a vendor-run, self-reported survey of active paying customers with commercial marketing incentives and modeled U.S. fully loaded compensation multipliers."
+    },
+    {
+      "id": "mkt-10",
+      "title": "Presentation Habits Presenters Don't Like To Admit (Prezi & Harris Poll Survey)",
+      "url": "https://prezi.com/blog/presentation-habits-presenters-dont-like-to-admit/",
+      "source_type": "market",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "contested",
+      "claims": [
+        "In a Prezi/Harris Poll survey of over 2,000 U.S. adults, nearly 70% of regular presenters agreed presentations are critical to work success and 75% wanted to improve their presentation skills, yet almost two-thirds agreed slide-based presentations can be boring and ineffective.",
+        "Almost half of respondents admitted doing something other than listening during a co-worker's presentation (28% sending text messages, 27% checking email, 17% falling asleep), and more than one in five employed adults said they would take steps to avoid presenting (including one in ten pretending to be sick)."
+      ],
+      "notes": "Prezi Blog by Chelsi Nakano, published June 15, 2016 (last updated March 26, 2019), reporting a survey fielded with Harris Poll and Carmine Gallo. Marked contested because it is vendor-sponsored by a PowerPoint competitor, dates to 2016, and the published blog post omits full Harris Poll sampling weights, subgroup base sizes, exact question wording, and margin of error."
+    },
+    {
+      "id": "mkt-11",
+      "title": "Results of the 2019 Annoying PowerPoint Survey",
+      "url": "https://www.thinkoutsidetheslide.com/free-resources/latest-annoying-powerpoint-survey-results/",
+      "source_type": "market",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "contested",
+      "claims": [
+        "Among 236 business-audience respondents in Dave Paradi's 2019 survey, almost 32% reported seeing at least one presentation every business day and over 78% saw two or more each week.",
+        "Across all nine biennial surveys since 2003, the top three audience annoyances have remained the presenter reading slides verbatim, text too small to read, and full sentences instead of concise points, with more than one-quarter in 2019 also citing lack of clear purpose or flow of ideas ('brain dump' slides)."
+      ],
+      "notes": "Dave Paradi, Think Outside The Slide, 2019 (9th biennial survey since 2003). Marked contested because it relies on a small opt-in convenience sample (n=236) recruited from a presentation consultant's audience rather than a probability sample, and reflects pre-2020 presentation habits."
+    },
+    {
+      "id": "mkt-12",
+      "title": "Absolute PowerPoint: Can a software package edit our thoughts?",
+      "url": "https://www.newyorker.com/magazine/2001/05/28/absolute-powerpoint",
+      "source_type": "market",
+      "retrieved": "2026-12-08",
+      "refresh_due": "2027-03-08",
+      "confidence": "folklore",
+      "claims": [
+        "Ian Parker reported in 2001 that 'According to Microsoft estimates, at least thirty million PowerPoint presentations are made every day' across 250 million computers worldwide, with roughly 95% market share."
+      ],
+      "notes": "Ian Parker, The New Yorker, May 28, 2001. Marked folklore because no Microsoft telemetry methodology, definition, or primary report accompanied the 2001 estimate, and neither Microsoft nor independent researchers have published verifiable updated daily global presentation counts—yet the 30 million (and later 35 million) daily figure has been recycled unverified for 25 years, as documented by Geetesh Bajaj on Indezine (2013)."
+    }
+  ]
+}

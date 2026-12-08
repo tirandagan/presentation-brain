@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "presentation-brain.critique.v1",
+  "title": "Presentation critique",
+  "description": "Output of scripts/score_critique.py: mechanical findings with P0-P3 severity plus judgment-required rubric items. Rendered by scripts/render_critique_report.py.",
+  "type": "object",
+  "required": ["schema", "brief", "presentation_source", "verdict", "summary", "time", "density", "cognitive_load", "myths", "story", "heuristics", "personas", "manual_checks", "findings", "sources_cited"],
+  "properties": {
+    "schema": {"type": "string", "enum": ["presentation-brain.critique.v1"]},
+    "verdict": {"type": "string", "enum": ["blocked", "needs-work", "ready-for-judgment-review"]},
+    "summary": {"type": "object", "required": ["P0", "P1", "P2", "P3"]},
+    "time": {"type": "object", "required": ["talk_slot_minutes", "word_budget", "cut_plan", "sources"]},
+    "story": {"type": "object", "required": ["status", "dimensions"]},
+    "heuristics": {"type": "array", "items": {"type": "object", "required": ["n", "name", "score", "status", "evidence"]}},
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "severity", "check", "location", "problem", "fix", "sources"],
+        "properties": {
+          "severity": {"type": "string", "enum": ["P0", "P1", "P2", "P3"]},
+          "sources": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "sources_cited": {"type": "array", "items": {"type": "string"}}
+  }
+}
