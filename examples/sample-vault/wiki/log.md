@@ -18,11 +18,19 @@ related:
   - "[[Start Here]]"
 source_urls: []
 ---
-
 # Log
 
 Related: [[Hot]] | [[Index]] | [[Dashboard]]
 
-- 2026-05-16 - Presentation Brain scaffolded.
+## Template History
+
+- 2026-12-08 - Recorded 185 dated sources in `references/source-ledger.json` (173 canon entries for 116 canon works, 12 market sources).
+- 2026-12-08 - Folded the canon into concept and source notes and answered seven research questions with cited decision rules.
+- 2026-12-08 - Registered 10 presentation myths in `references/myth-registry.json`.
+- 2026-12-08 - Rebuilt `references/claim-ledger.md` with 42 atomic claims; rewrote [[Health Scorecard]], [[Action Roadmap]], [[Weekly Report]], [[Hot]], and [[Best Practices Kernel]] from the research.
+
+## Vault Log
+
+- 2026-05-16 - Vault created for Sample Client from the Presentation Brain template.
 - 2026-05-16 - Ingested source [[sample-source]] from `.raw/sources/sample-source.md`.
 - 2026-05-16 - Synthesized source-cited starter deliverables. Folded 185 source-ledger canon entries. Folded 10 adapter manifest entries.

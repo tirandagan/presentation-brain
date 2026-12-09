@@ -45,10 +45,10 @@ https://github.com/user-attachments/assets/e6c0bb70-daeb-4b2d-85bd-39f74fb25003
 
 ## Quick start
 
-You need Python 3.11 or newer. There are no runtime dependencies. Obsidian is
-optional, for browsing the knowledge vault.
+Your agent runs the bundled scripts with Python 3.11 or newer. There are no
+other dependencies.
 
-### Option A: Claude Code plugin (recommended)
+### Claude Code (recommended)
 
 Run these inside Claude Code:
 
@@ -61,16 +61,12 @@ Then run `/reload-plugins` or restart Claude Code. The plugin adds the
 `presentation-brain` skill and its subagents: `presentation-secretary`, a
 grounded question-answerer, and nine topic curators.
 
-### Option B: the install script (Claude Code, Codex, Gemini CLI, and others)
+### Codex, Gemini CLI, and other agents
 
 ```bash
 git clone https://github.com/tirandagan/presentation-brain.git
 cd presentation-brain
-./install.sh                     # Claude Code: ~/.claude/skills/presentation-brain
-./install.sh --target codex      # Codex and .agents runtimes: ~/.agents/skills/presentation-brain
-./install.sh --target gemini     # Gemini CLI: ~/.gemini/skills/presentation-brain
-./install.sh --target all        # every supported runtime
-./install.sh --target custom --path <your-agent-skill-root>
+./install.sh --target codex      # or: gemini, claude, all
 ```
 
 To remove it, run `./uninstall.sh` with the same `--target`.
@@ -89,6 +85,9 @@ You get the best results when you include three things:
    Export Keynote or Google Slides decks to `.pptx` first.
 2. **The room:** who is listening, and what kind of forum it is.
 3. **The clock:** the time slot, and how much of it is Q&A.
+
+If you tag the headings in your talk track `[core]`, `[support]`, or
+`[optional]`, the cut plan knows which modules to protect.
 
 ### Example prompts
 
@@ -171,7 +170,9 @@ Did Tufte say bullet points are always bad? What are the boundary conditions?
 ### What you get back
 
 Here is part of the real report for the bundled sample talk. The deck is
-`tests/fixtures/sample-deck.pptx`, a 5-minute keynote for a fictional company.
+[`tests/fixtures/sample-deck.pptx`](tests/fixtures/sample-deck.pptx), a
+5-minute keynote for a fictional company, run through the
+[Presentation Critique Flow](assets/template-brain/wiki/flows/Presentation%20Critique%20Flow%20(intake%20to%20story%20scoring%20to%20slide%20heuristics%20to%20prior.md).
 
 > **Verdict:** Blocked: at least one P0 finding must be fixed before this talk is ready.
 >
@@ -183,83 +184,59 @@ Here is part of the real report for the bundled sample talk. The deck is
 > | F8 | P2 | slide 8 ("Questions?") | The talk ends on a "Thank you" or "Questions?" slide. | End on your core contribution or the ask. |
 
 Every finding in the full report names its sources, and the report ends with a
-source list linked to `references/source-ledger.json`. The story and heuristic
-scores are left for judgment: the scripts compute only what can be measured,
-and the agent (or you) scores the rest using the vault's critique notes.
+source list linked to the [source ledger](references/source-ledger.json). The
+story and heuristic scores are left for judgment: the scripts compute only what
+can be measured, and the agent scores the rest using the vault's critique
+notes.
 
-## Run the tools directly
+## What's inside
 
-The agent runs these for you, but they also work on their own. Run them from
-the repo or the installed skill folder:
+| Component | Count | What it holds |
+|---|---:|---|
+| [Concept notes](assets/template-brain/wiki/concepts/_index.md) | 117 | The craft guidance: story, talk track, slides, data graphics, delivery, time, and exemplar speakers |
+| [Canon](references/canon/_index.md) | 116 | One distilled evidence file per canon work, from Aristotle and Duarte to Tufte, Mayer, and Rosling |
+| [Source notes](examples/sample-vault/wiki/sources/canon/) | 185 | One readable note per verified source: what it says, its link, and its confidence tag |
+| [Source ledger](references/source-ledger.json) | 185 | The master record of every source and every verified claim |
+| [Claim ledger](references/claim-ledger.md) | 42 | Key claims with a verdict: corroborated, single-source, contested, authoritative, or demoted |
+| [Myths and folklore](assets/template-brain/wiki/concepts/Presentation%20Myths%20and%20Folklore.md) | 10 | The myths the critique flags, each with the research that replaces it ([registry](references/myth-registry.json)) |
+| [Flows](assets/template-brain/wiki/flows/_index.md) | 11 | Step-by-step guides: new presentation, critique, time cut, visual and data-graphic review, Q&A prep, claim verification |
+| [Open questions](assets/template-brain/wiki/questions/_index.md) | 7 | The research questions the brain was built to answer, each with a decision rule |
+| [Evidence gaps](assets/template-brain/wiki/gaps/_index.md) | 7 | Where the research runs out, stated plainly |
+| [Experiments](assets/template-brain/wiki/experiments/_index.md) | 5 | Tests you can run, such as rebuilding one section in three slide styles and comparing recall |
+| [Agents](agents/) | 10 | The grounded secretary plus nine topic curators |
+| [Evals](tests/eval_suite.json) | 28 | Test cases the brain must pass, 25 written for this domain |
+| [Research pack](assets/template-brain/wiki/sources/research-pack-2026-12-08.md) | 1 | How every source was found and checked |
+| [Confidence tags](references/CONFIDENCE_TAGS.md) | 4 | What `evidence-based`, `practitioner`, `contested`, and `folklore` mean |
+| [Safety gates](references/safety-gates.md) | 1 | What the brain refuses to do, and why |
 
-```bash
-# 1. Import a deck (.pptx or Markdown) and its talk track
-python3 scripts/import_deck.py --deck deck.pptx --talk-track talk.md --out presentation.json
+To browse it all in Obsidian, open the `examples/sample-vault/` folder as a
+vault and start at [`wiki/index.md`](examples/sample-vault/wiki/index.md). Its
+565 notes are joined by about 6,600 links, so the graph view shows how ideas,
+speakers, and sources connect.
 
-# 2. Critique it against a brief (audience, forum, time), then render the report
-python3 scripts/score_critique.py --presentation presentation.json --brief brief.json --out critique.json
-python3 scripts/render_critique_report.py --critique critique.json --out critique.md
+### Where the facts live
 
-# Time budget and cut plan for a 15-minute slot with 5 minutes of Q&A
-python3 scripts/plan_time_budget.py --minutes 15 --qa-buffer 5 --presentation presentation.json
+Every fact traces back to one file, the
+[source ledger](references/source-ledger.json). Each of its 185 entries is one
+source, with:
 
-# Myth scan on any text
-python3 scripts/scan_myths.py --text-file talk.md
-```
+- a title naming the authors or speaker, year, and publisher, journal, or venue;
+- a link and the date it was retrieved;
+- the source type (primary, official, standards, market, practitioner, vendor);
+- a confidence tag;
+- the specific claims verified against it;
+- a refresh date for living documents such as NN/g articles, W3C guidance, and
+  AI slide-tool docs.
 
-A minimal `brief.json` (the schema is in
-`references/schemas/presentation-brief.schema.json`):
-
-```json
-{
-  "title": "Why New Users Leave in Week One",
-  "audience": "Product and growth leadership",
-  "forum": "keynote",
-  "time_minutes": 5,
-  "qa_buffer_minutes": 1,
-  "goal": "persuade"
-}
-```
-
-`forum` is one of `keynote`, `technical`, `decision`, `pre-read`,
-`ceremonial`, or `constrained-format`. `goal` is one of `inform`, `persuade`,
-`inspire`, or `decide`. Tag the headings in your talk track `[core]`,
-`[support]`, or `[optional]` so the cut plan knows what to protect.
-
-To try the whole pipeline on the bundled sample, use
-`tests/fixtures/sample-deck.pptx`, `tests/fixtures/sample-talk-track.md`, and
-`tests/fixtures/sample-brief.json`.
-
-## Browse the knowledge in Obsidian
-
-Open `examples/sample-vault/` in Obsidian and start at `wiki/index.md`. The
-vault holds:
-
-- 117 concept notes, one per canon work or core idea (story, slides, data
-  graphics, delivery, time, and myths);
-- 11 flows, including the critique, time-cut, visual review, and Q&A prep
-  flows;
-- the open questions, evidence gaps, and experiments;
-- the dated research pack that records how every source was checked.
-
-Every concept note carries a confidence tag: `evidence-based`, `practitioner`,
-`contested`, or `folklore`.
-
-To start your own vault for a client or a team:
-
-```bash
-python3 -m pip install -e .
-presentation-brain new acme --client-name "Acme Co" --owner "Your Name" --out-dir ~/presentation-brain-vaults
-presentation-brain ingest --vault ~/presentation-brain-vaults/acme --file tests/fixtures/sample-source.md
-presentation-brain synthesize --vault ~/presentation-brain-vaults/acme
-presentation-brain report --vault ~/presentation-brain-vaults/acme --html-only
-```
+Concept notes cite ledger entries by id, such as `(src-014b)`, and the
+[source notes](examples/sample-vault/wiki/sources/canon/) turn each entry into
+a note you can read.
 
 ## How it stays honest
 
-- **Dated sources:** 185 sources sit in `references/source-ledger.json`. Each
-  has a URL, a retrieved date, a confidence level, and a refresh date for
-  living documents.
+- **Dated sources:** 185 sources sit in the
+  [source ledger](references/source-ledger.json). Each has a URL, a retrieved
+  date, a confidence level, and a refresh date for living documents.
 - **Independent fact-check:** fresh-context auditors checked every factual
   claim in the authored vault notes against the ledger, and every correction
   was applied.
@@ -298,7 +275,8 @@ slot.
 V1 is advisory and read-only. It does not edit your decks, mutate accounts or
 systems, or publish anything. It does not re-host Tufte figures, NN/g paid
 reports, book chapters, or talk transcripts; it gives summaries, links, and
-short verified quotes only. It never states a neuromyth as fact.
+short verified quotes only. It never states a neuromyth as fact. The full list
+is in [Product Boundaries](docs/PRODUCT_BOUNDARIES.md).
 
 ### Maturity gates
 
@@ -309,26 +287,15 @@ short verified quotes only. It never states a neuromyth as fact.
 5. Market-ready: the audit score is at least 90, with no critical failures.
 
 Scores are capped by maturity, so a scaffold cannot become market-ready by
-editing markdown alone. Check the current state with
-`python3 scripts/audit_brain.py --require market-ready`.
+editing markdown alone.
 
 ### Research policy
 
 Use official, primary, or publisher sources first. Use market or practitioner
-sources only as supporting evidence. Record evidence in
-`references/source-ledger.json`; prose-only research notes do not count.
-Living documents are re-checked by their refresh date (next: 2027-03-08).
-
-### Release
-
-```bash
-python3 scripts/package_release.py --version 0.1.0
-python3 scripts/package_release.py --version 1.0.0 --release-type market-ready
-```
-
-Release packaging scans for secrets, local paths, symlinks, untracked drift,
-and unsafe ZIP entries before it writes `dist/RELEASE_MANIFEST.json` and
-`dist/SHA256SUMS`. A market-ready release also runs `scripts/audit_brain.py`.
+sources only as supporting evidence. Every source goes in the
+[source ledger](references/source-ledger.json); prose-only research notes do
+not count. Living documents are re-checked by their refresh date (next:
+2027-03-08).
 
 ## Contributing and support
 

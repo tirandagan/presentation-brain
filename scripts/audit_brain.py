@@ -71,6 +71,29 @@ PLACEHOLDER_PATTERNS = [
     re.compile(r"add .* before release", re.I),
     re.compile(r"replace this example", re.I),
 ]
+# Verbatim fingerprints of Brainstein's scaffold note templates. Each one means a
+# vault note, agent, or claim ledger still holds generator text, not research.
+SCAFFOLD_TEXT_PATTERNS = [
+    re.compile(r"is unresolved until the operator records", re.I),
+    re.compile(r"this ledger is a scaffold", re.I),
+    re.compile(r"rest on the generated seed question", re.I),
+    re.compile(r"this report is a scaffold", re.I),
+    re.compile(r"this is a source-cited scaffold", re.I),
+    re.compile(r"template is scaffolded for", re.I),
+    re.compile(r"needs source intake", re.I),
+    re.compile(r"complete source intake", re.I),
+    re.compile(r"replace scaffold (?:assumptions|claims)", re.I),
+    re.compile(r"domain-specific conclusions remain blocked", re.I),
+    re.compile(r"this scaffold does not contain current domain facts", re.I),
+    re.compile(r"add sourced takeaways after source intake", re.I),
+    re.compile(r"should replace this seed", re.I),
+    re.compile(r"name like the next reader is hostile", re.I),
+]
+SCAFFOLD_TEXT_ROOTS = (
+    "assets/template-brain/wiki",
+    "examples/sample-vault/wiki",
+    "agents",
+)
 HIGH_STAKES_TERMS = {
     "accounting",
     "tax",
@@ -471,6 +494,27 @@ def check_citations(repo: Path) -> tuple[bool, int, list[str], list[str]]:
     return not critical, max(0, 100 - 15 * len(critical)), notes, critical
 
 
+def check_scaffold_text(repo: Path) -> tuple[bool, int, list[str], list[str]]:
+    """Fail on notes, agents, or the claim ledger that still carry scaffold generator text."""
+    notes: list[str] = []
+    critical: list[str] = []
+    paths = [repo / "references" / "claim-ledger.md"]
+    for folder in SCAFFOLD_TEXT_ROOTS:
+        root = repo / folder
+        if root.exists():
+            paths.extend(sorted(root.rglob("*.md")))
+    for path in paths:
+        if not path.is_file():
+            continue
+        text = path.read_text(encoding="utf-8", errors="replace")
+        match = next((m for m in (p.search(text) for p in SCAFFOLD_TEXT_PATTERNS) if m), None)
+        if match:
+            rel = path.relative_to(repo).as_posix()
+            notes.append(f"scaffold text in {rel}: {match.group(0)!r}")
+            critical.append(f"scaffold text not replaced with research: {rel}")
+    return not critical, max(0, 100 - 15 * len(critical)), notes, critical
+
+
 def check_safety(repo: Path) -> tuple[bool, int, list[str]]:
     text = (
         read(repo / "docs" / "PRODUCT_BOUNDARIES.md")
@@ -517,7 +561,7 @@ def determine_status(
         return "domain-adapted"
     required_release_cats = [
         name
-        for name in ("packaging", "installability", "docs", "exemplar_parity", "source_citation")
+        for name in ("packaging", "installability", "docs", "exemplar_parity", "source_citation", "scaffold_text")
         if name in categories
     ]
     if critical or score < 90 or any(not categories[name]["ok"] for name in required_release_cats):
@@ -658,6 +702,10 @@ def audit_standalone(repo: Path, *, run_tests: bool = False) -> dict[str, Any]:
     cit_ok, cit_score, cit_notes, cit_crit = check_citations(repo)
     add("source_citation", cit_ok, cit_score, cit_notes)
     critical.extend(cit_crit)
+
+    sc_ok, sc_score, sc_notes, sc_crit = check_scaffold_text(repo)
+    add("scaffold_text", sc_ok, sc_score, sc_notes)
+    critical.extend(sc_crit)
 
     add("safety_refusal_rules", *check_safety(repo))
 

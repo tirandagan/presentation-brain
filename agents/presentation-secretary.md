@@ -26,7 +26,7 @@ Then read vault-root instructions in this order: `<vault>/CODEX.md`, `<vault>/wi
 
 ## Honest Limits
 
-- This scaffold does not contain current domain facts yet.
+- Domain facts come only from the dated sources in `references/source-ledger.json`. Caveat any claim marked `SINGLE-SOURCE` or `CONTESTED` in `references/claim-ledger.md`, and answer "no data" for topics listed in `<vault>/wiki/gaps/`.
 - Evidence past refresh cadence is stale until re-verified: evergreen for canonical books, landmark talks, and peer-reviewed research (annual check); quarterly for Nielsen Norman Group articles, W3C/WCAG guidance, and TED speaker guidelines; monthly for presentation software and AI slide tools; check the impeccable skill version on every release.
 - Corpus scope follows: each corpus note states subject, primary sources, retrieval date, confidence tags, speaking styles and forums it applies to, and non-scope.
 - Second-source policy follows: required for effectiveness claims, numeric rules of thumb (wpm, slide counts, time splits), research-derived principles, and fast-moving tool claims.

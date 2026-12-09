@@ -19,21 +19,39 @@ related:
   - "[[Health Scorecard]]"
   - "[[Action Roadmap]]"
   - "[[Source Manifest Guide]]"
+  - "[[Presentation Myths and Folklore]]"
 source_urls: []
 ---
-
 # Weekly Report
 
 ## Summary
 
 Confidence tag: practitioner.
 
-This report is a scaffold until source intake and research refresh are complete.
+Week of 2026-12-08. Presentation Brain finished research intake: 185 dated sources are recorded in `references/source-ledger.json`, 116 canon works are folded into the vault, and all seven research questions have cited answers.
+
+## What Changed
+
+- Recorded 185 sources (173 canon, 12 market) with retrieval dates, confidence tags, and claim coverage.
+- Answered seven research questions, including when to drop slides, how to cut a talk in half, and which popular rules are folklore.
+- Rebuilt `references/claim-ledger.md` with 42 atomic claims: 14 corroborated, 3 authoritative, 6 contested, 10 single-source, and 9 demoted myths.
+- Registered 10 presentation myths with sourced replacements in `references/myth-registry.json`.
 
 ## Evidence
 
-- [[Source Manifest Guide]]
 - [[Health Scorecard]]
+- [[research-pack-2026-12-08]]
+- [[Presentation Myths and Folklore]]
+- [[Source Manifest Guide]]
+
+## Risks
+
+- Ten claims rest on one source, including the assertion-evidence results (one research group) and the speaking-rate numbers (one corpus).
+- Two AI slide-tool sources carry a quarterly refresh date despite a monthly cadence.
+- No experiment has been run yet.
+
+## Next
+
 - [[Action Roadmap]]
 
 Related: [[Reporting Workflow]] | [[Approval Queue]]
