@@ -27,7 +27,7 @@ source_urls:
 
 ## Source
 
-Source: [Google Workspace Updates Introducing Nano Banana Pro in Slides, Vids, Gemini app](https://workspaceupdates.googleblog.com/2025/11/workspace-nano-banana-pro.html); type market; retrieved 2026-12-08; refresh_due 2027-03-08.
+Source: [Google Workspace Updates Introducing Nano Banana Pro in Slides, Vids, Gemini app](https://workspaceupdates.googleblog.com/2025/11/workspace-nano-banana-pro.html); type market; retrieved 2026-12-08; refresh_due 2027-01-08.
 
 > [!gap]
 > Ledger confidence is medium/practitioner. Treat this as useful operating evidence, not settled authority, until stronger support is captured.

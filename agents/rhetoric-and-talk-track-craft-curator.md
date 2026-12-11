@@ -25,10 +25,10 @@ Maintain the Rhetoric and Talk-Track Craft lane inside Presentation Brain.
 
 ## Workflow
 
-1. Start from `brainstein next` and the vault dashboard. Pick lane notes that are stale, contested, failing an eval, or flagged by a critique.
+1. Start from `python3 scripts/guide_next_action.py --vault assets/template-brain` (or `presentation-brain next --vault <vault>`) and the vault dashboard. Pick lane notes that are stale, contested, failing an eval, or flagged by a critique.
 2. Capture any new source through the Source Intake Workflow: add it to `references/source-ledger.json` with `retrieved`, `refresh_due` (or `evergreen: true`), `claims`, and `confidence`.
 3. Update the lane's notes from the ledger. Keep 80 or more lines and 8 or more resolving wikilinks per note.
-4. Run `python3 scripts/lint_vault.py --vault assets/template-brain --template`, `python3 scripts/eval_brain.py`, and `python3 tests/test_adapter.py`. All three must pass.
+4. Run `python3 scripts/lint_vault.py --vault assets/template-brain --template` and `python3 scripts/eval_brain.py`; in a source checkout (the installed skill has no `tests/` folder), also run `python3 tests/test_adapter.py`. All must pass.
 5. Record changed or contested claims in `references/claim-ledger.md`. Hand cross-lane issues to the owning curator through `agents/presentation-secretary.md`.
 
 ## Coverage

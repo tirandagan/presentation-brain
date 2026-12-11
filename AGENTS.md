@@ -13,6 +13,7 @@ runtimes that load project-level `AGENTS.md` instructions.
 6. `references/source-ledger.json`
 7. `references/adapter-manifest.json`
 8. `agents/presentation-secretary.md`
+9. `agents/presentation-coach.md`
 
 ## Operating Rules
 
@@ -27,6 +28,8 @@ runtimes that load project-level `AGENTS.md` instructions.
   wikilinks, graph hygiene, and source citations healthy.
 - V1 is advisory and read-only unless a future release defines approval and
   rollback for mutations.
+- For helping a speaker prepare, rehearse, cut, or critique a talk, use `agents/presentation-coach.md`.
+  It interviews one question at a time before advising and follows the flows named in `SKILL.md`.
 - For grounded answers or vault maintenance, use `agents/presentation-secretary.md`.
   It must cite a vault note and an official URL for any domain claim.
 

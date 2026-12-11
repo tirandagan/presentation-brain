@@ -35,14 +35,24 @@ def word_budget(minutes: float) -> dict[str, int]:
     }
 
 
-def section_split(sections: list[dict[str, Any]]) -> dict[str, Any]:
+def section_split(sections: list[dict[str, Any]], kind: str = "talk-track") -> dict[str, Any]:
+    """Intro, body, and close shares. Sections tagged [intro] or [close] count toward those parts;
+    otherwise the first section is the intro and the last is the close."""
+    if kind == "speaker-notes":
+        return {"status": "not-assessed",
+                "reason": "speaker notes are per-slide cues, not the spoken script; time the split on a talk track"}
     total = sum(s["words"] for s in sections)
     if len(sections) < 3 or total == 0:
         return {"status": "not-assessed", "reason": "needs at least 3 talk-track sections (intro, body, close)"}
+    intro = [s for s in sections if s.get("role") == "intro"] or [sections[0]]
+    close = [s for s in sections if s.get("role") == "close"] or [sections[-1]]
+    framed = {s["n"] for s in intro} | {s["n"] for s in close}
+    if len(framed) >= len(sections):
+        return {"status": "not-assessed", "reason": "every section is tagged intro or close, so there is no body to measure"}
     shares = {
-        "intro": sections[0]["words"] / total,
-        "body": sum(s["words"] for s in sections[1:-1]) / total,
-        "close": sections[-1]["words"] / total,
+        "intro": sum(s["words"] for s in intro) / total,
+        "body": sum(s["words"] for s in sections if s["n"] not in framed) / total,
+        "close": sum(s["words"] for s in close) / total,
     }
     parts = {}
     for name, share in shares.items():
@@ -89,20 +99,28 @@ def cut_plan(sections: list[dict[str, Any]], slot_minutes: float) -> list[dict[s
     return plans
 
 
-def format_check(fmt: str | None, slide_count: int | None, estimated_plan_minutes: float | None) -> dict[str, Any] | None:
+def format_check(fmt: str | None, slide_count: int | None, estimated_plan_minutes: float | None,
+                 requested_slot: float | None = None) -> dict[str, Any] | None:
     if not fmt:
         return None
     rule = pa.FORMATS.get(fmt)
     if rule is None:
         raise pa.AdapterError(f"unknown format '{fmt}': use one of {', '.join(pa.FORMATS)}")
     issues = []
+    slot_notes = []
+    if requested_slot is not None and requested_slot > rule["max_minutes"]:
+        slot_notes.append(
+            f"{rule['label']} allows {rule['max_minutes']:g} minutes, but the time you gave leaves {requested_slot:g} minutes "
+            f"for the talk; this plan uses {rule['max_minutes']:g}. Confirm the exact slot with the organizer"
+        )
     if rule["slides_exact"] is not None and slide_count is not None and slide_count != rule["slides_exact"]:
         issues.append(f"{rule['label']} requires exactly {rule['slides_exact']} slide(s); deck has {slide_count}")
     if estimated_plan_minutes is not None and estimated_plan_minutes > rule["max_minutes"]:
         issues.append(
             f"{rule['label']} allows {rule['max_minutes']:.2f} minutes; talk track runs about {estimated_plan_minutes:.2f} minutes at {pa.PLAN_WPM} wpm"
         )
-    return {"format": fmt, "label": rule["label"], "rule": rule["rule"], "issues": issues, "sources": rule["sources"]}
+    return {"format": fmt, "label": rule["label"], "rule": rule["rule"], "issues": issues, "slot_notes": slot_notes,
+            "sources": rule["sources"]}
 
 
 def plan(minutes: float, presentation: dict[str, Any] | None = None, fmt: str | None = None,
@@ -111,7 +129,8 @@ def plan(minutes: float, presentation: dict[str, Any] | None = None, fmt: str | 
         raise pa.AdapterError("time allotted must be greater than 0 minutes")
     if qa_buffer < 0 or qa_buffer >= minutes:
         raise pa.AdapterError("Q&A buffer must be at least 0 and smaller than the time allotted")
-    slot = round(minutes - qa_buffer, 2)
+    requested_slot = round(minutes - qa_buffer, 2)
+    slot = requested_slot
     if fmt and fmt in pa.FORMATS:
         slot = min(slot, pa.FORMATS[fmt]["max_minutes"])
     result: dict[str, Any] = {
@@ -124,23 +143,27 @@ def plan(minutes: float, presentation: dict[str, Any] | None = None, fmt: str | 
         "section_targets": {name: list(bounds) for name, bounds in pa.SECTION_SPLIT.items()},
         "sources": ["src-036e", "src-030", "src-037", "src-033a"],
     }
-    sections = (presentation or {}).get("talk_track", {}).get("sections", [])
+    talk = (presentation or {}).get("talk_track", {})
+    sections = talk.get("sections", [])
+    kind = talk.get("source", {}).get("kind", "talk-track")
     slide_count = (presentation or {}).get("deck", {}).get("slide_count")
     if sections:
         words = sum(s["words"] for s in sections)
         minutes_est = pa.wpm_minutes(words)
         result["talk_track"] = {
             "words": words,
+            "basis": kind,
             "estimated_minutes": minutes_est,
             "overrun_pct": round((minutes_est["plan"] - slot) / slot * 100, 1),
-            "section_split": section_split(sections),
+            "coverage": round(minutes_est["plan"] / slot, 2),
+            "section_split": section_split(sections, kind),
         }
         result["cut_plan"] = cut_plan(sections, slot)
     else:
         result["talk_track"] = None
         result["cut_plan"] = []
     estimated = result["talk_track"]["estimated_minutes"]["plan"] if result["talk_track"] else None
-    result["format_check"] = format_check(fmt, slide_count, estimated)
+    result["format_check"] = format_check(fmt, slide_count, estimated, requested_slot)
     return result
 
 

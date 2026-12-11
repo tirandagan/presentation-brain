@@ -298,11 +298,15 @@ class RendererTests(unittest.TestCase):
 
     def test_report_order_and_content(self):
         headings = [line for line in self.report.splitlines() if line.startswith("## ")]
-        self.assertEqual(headings, ["## Scores", "## Fit check", "## Priority findings (P0-P1)", "## Minor notes (P2-P3)",
-                                    "## Judgment review", "## Cut plan", "## Manual checks", "## Sources"])
+        self.assertEqual(headings, ["## Scores", "## Fit check", "## Strengths", "## Priority findings (P0-P1)",
+                                    "## Persona red flags", "## Minor notes (P2-P3)", "## Story and readiness review",
+                                    "## Slide heuristics", "## Cut plan", "## Manual checks", "## Sources"])
         self.assertIn("**Verdict:** Blocked", self.report)
         self.assertIn("| F1 | P0 |", self.report)
+        self.assertIn("Fix first: F1", self.report)
         self.assertIn("never speak faster", self.report)
+        self.assertNotIn("[[", self.report)
+        self.assertNotIn("___", self.report)
 
     def test_every_cited_source_resolves_to_a_url(self):
         for sid in self.critique["sources_cited"]:
@@ -327,10 +331,104 @@ class RendererTests(unittest.TestCase):
                             "settled near seventy percent across all three regions without extra hardware.\n\n---\n\n"
                             "## Approve the rollout to all regions\n\nNote: Decide today and we ship Monday.\n", encoding="utf-8")
             pres = import_deck.build_presentation(str(deck))
-        critique = score_critique.score(pres, brief(forum="keynote", time_minutes=2, qa_buffer_minutes=0), self.ledger)
+        # One minute: the notes cover most of the slot, so notes-only timing is credible.
+        critique = score_critique.score(pres, brief(forum="keynote", time_minutes=1, qa_buffer_minutes=0), self.ledger)
         self.assertEqual(critique["findings"], [])
         self.assertEqual(critique["verdict"], "ready-for-judgment-review")
         self.assertIn("## Priority findings (P0-P1)\n\nNone.", render_critique_report.render(critique, self.ledger))
+
+
+class CoverageTests(unittest.TestCase):
+    """Notes-only timing, role tags, format slots, new forums and delivery modes, readiness, and judgment."""
+
+    def setUp(self):
+        self.ledger = pa.load_ledger()
+
+    def test_notes_only_timing_is_advisory_and_skips_the_split(self):
+        pres = import_deck.build_presentation(str(PPTX))
+        critique = score_critique.score(pres, brief(), self.ledger)
+        notes = [f for f in critique["findings"] if f["check"] == "time-fit"]
+        self.assertEqual([(f["severity"], f["location"]) for f in notes], [("P2", "speaker notes")])
+        self.assertNotIn("section-split", {f["check"] for f in critique["findings"]})
+        self.assertEqual(critique["time"]["talk_track"]["section_split"]["status"], "not-assessed")
+        self.assertEqual(critique["time"]["talk_track"]["basis"], "speaker-notes")
+
+    def test_tags_in_speaker_notes_are_honored(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            deck = Path(tmp) / "deck.md"
+            deck.write_text("# Hook\n\nNote: [intro] Why this matters today.\n\n---\n\n## Detour\n\nNote: [optional] A side story.\n\n"
+                            "---\n\n## Point\n\nNote: [core] The main argument.\n\n---\n\n## Ask\n\nNote: [close] Approve it.\n", encoding="utf-8")
+            sections = import_deck.build_presentation(str(deck))["talk_track"]["sections"]
+        self.assertEqual([s["tag"] for s in sections], ["core", "optional", "core", "core"])
+        self.assertEqual([s["tag_source"] for s in sections], ["default", "explicit", "explicit", "default"])
+        self.assertEqual([s.get("role") for s in sections], ["intro", None, None, "close"])
+        self.assertNotIn("[optional]", sections[1]["text"])
+
+    def test_role_tags_set_the_split(self):
+        sections = [{"n": 1, "title": "Cold open", "words": 30, "role": "intro"}, {"n": 2, "title": "Why now", "words": 30, "role": "intro"},
+                    {"n": 3, "title": "Body", "words": 300}, {"n": 4, "title": "Ask", "words": 30, "role": "close"}]
+        split = plan_time_budget.section_split(sections)
+        self.assertAlmostEqual(split["parts"]["intro"]["share"], 60 / 390, places=3)
+        self.assertAlmostEqual(split["parts"]["body"]["share"], 300 / 390, places=3)
+
+    def test_oversized_format_slot_is_flagged_not_silently_clamped(self):
+        result = plan_time_budget.plan(25, fmt="ted", qa_buffer=5)
+        self.assertEqual(result["talk_slot_minutes"], 18.0)
+        self.assertTrue(result["format_check"]["slot_notes"])
+        critique = score_critique.score(fixture_presentation(), brief(format="ted", time_minutes=25, qa_buffer_minutes=5), self.ledger)
+        self.assertIn(("P1", "format"), {(f["severity"], f["check"]) for f in critique["findings"]})
+
+    def test_markdown_tables_and_charts_are_counted(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            deck = Path(tmp) / "deck.md"
+            deck.write_text("# Results\n\n| Region | p95 |\n|---|---|\n| EU | 410 |\n\n![Bar chart of p95 by region](p95.png)\n", encoding="utf-8")
+            slide = import_deck.build_presentation(str(deck))["deck"]["slides"][0]
+        self.assertEqual((slide["tables"], slide["charts"]), (1, 1))
+
+    def test_new_forums_and_story_dimensions(self):
+        for forum in ("sales", "workshop", "panel"):
+            critique = score_critique.score(fixture_presentation(), brief(forum=forum), self.ledger)
+            self.assertEqual(critique["density"]["forum"], forum)
+            self.assertEqual(pa.check_schema(critique, pa.load_schema("critique.schema.json")), [])
+        names = [d["name"] for d in score_critique.score(fixture_presentation(), brief(), self.ledger)["story"]["dimensions"]]
+        self.assertIn("Attention arc", names)
+        self.assertIn("Memorability", names)
+
+    def test_readiness_adapts_to_panel_and_remote(self):
+        base = score_critique.score(fixture_presentation(), brief(), self.ledger)
+        self.assertEqual([d["name"] for d in base["readiness"]["dimensions"]], ["Delivery plan", "Nerves plan", "Rehearsal", "Q&A readiness"])
+        self.assertTrue(all(d["score"] is None for d in base["readiness"]["dimensions"]))
+        remote = score_critique.score(fixture_presentation(), brief(forum="panel", delivery_mode="hybrid"), self.ledger)
+        names = [d["name"] for d in remote["readiness"]["dimensions"]]
+        self.assertIn("Remote setup", names)
+        self.assertIn("Panel plan", names)
+        self.assertIn("Panel audience", [p["name"] for p in remote["personas"]])
+        self.assertTrue(remote["personas"][3]["auto_flags"][0].startswith("delivery mode is hybrid"))
+        self.assertIn("setup", [m["location"] for m in remote["manual_checks"]])
+
+    def test_workshop_segment_check(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            talk = Path(tmp) / "talk.md"
+            talk.write_text("# Welcome [core]\n\nHello.\n\n# Lecture [core]\n\n" + "word " * 3000 + "\n\n# Wrap [core]\n\nThanks for working.\n", encoding="utf-8")
+            pres = import_deck.build_presentation(str(PPTX), str(talk))
+        critique = score_critique.score(pres, brief(forum="workshop", time_minutes=40), self.ledger)
+        self.assertIn(("P2", "segment"), {(f["severity"], f["check"]) for f in critique["findings"]})
+
+    def test_judgment_fills_scores_and_strengths(self):
+        critique = score_critique.score(fixture_presentation(), brief(), self.ledger)
+        judgment = {"story": {"Big idea": {"score": 3, "note": "Clear one-line idea."}, "Memorability": 2},
+                    "readiness": {"Rehearsal": 1}, "heuristics": {"1": 4, "7": "n/a"},
+                    "strengths": ["Strong customer story.", "Honest data."], "summary": "Fix the overrun first."}
+        report = render_critique_report.render(critique, self.ledger, judgment)
+        self.assertIn("| Big idea | ", report)
+        self.assertIn("3 / 4", report)
+        self.assertIn("- Strong customer story.", report)
+        self.assertIn("Fix the overrun first.", report)
+        self.assertIn("5 / 28 (2 of 7 scored)", report)
+        with self.assertRaises(pa.AdapterError):
+            render_critique_report.render(critique, self.ledger, {"heuristics": {"3": "n/a"}})
+        with self.assertRaises(pa.AdapterError):
+            render_critique_report.render(critique, self.ledger, {"story": {"Vibes": 4}})
 
 
 if __name__ == "__main__":

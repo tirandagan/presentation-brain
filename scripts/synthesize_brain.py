@@ -81,8 +81,9 @@ source_urls: []
 
 ## Current Read
 
-This is a source-cited scaffold. Domain-specific conclusions remain blocked
-until current trustworthy research is captured in `references/`.
+This vault's own sources are listed above. The brain's domain research lives in
+`references/source-ledger.json` and the concept notes; client conclusions should
+cite both a vault source and a ledger entry.
 
 Related: [[Action Roadmap]] | [[Weekly Report]] | [[Source Manifest Guide]]
 """)
@@ -111,9 +112,9 @@ source_urls: []
 
 ## Immediate Actions
 
-1. Complete source intake.
-2. Refresh official/current requirements.
-3. Replace scaffold claims with sourced domain notes.
+1. Ingest the client's decks, talk tracks, and briefs into `.raw/` with the Source Intake Workflow.
+2. Run the Presentation Critique Flow or the Presentation Coaching Interview Flow on the client's next talk.
+3. Record each recommendation with its source, confidence, owner, and approval status.
 
 ## Approval Gate
 
@@ -200,7 +201,26 @@ def fold_source_ledger(vault: Path, *, sync_repo_canon: bool = False) -> int:
         index_rows.append(f"| {index:03d} | [{title}]({canon_name}) | {level} | [[{concept_title}]] | captured | {url} |")
 
     write(canon_dir / "_index.md", canon_source_index(index_rows))
+    if not sync_repo_canon:
+        link_canon_index_from_sources_hub(vault)
     return len(real_sources)
+
+
+def link_canon_index_from_sources_hub(vault: Path) -> None:
+    """Give the folded canon index an incoming link from the Sources Hub (it only exists in client vaults)."""
+    hub = vault / "wiki" / "sources" / "_index.md"
+    link = "- [[wiki/sources/canon/_index|Canon Source Notes]]"
+    if not hub.exists():
+        return
+    text = hub.read_text(encoding="utf-8")
+    if link in text:
+        return
+    marker = "\n## Notes\n\n"
+    if marker in text:
+        text = text.replace(marker, marker + link + "\n", 1)
+    else:
+        text = text.rstrip() + "\n\n" + link + "\n"
+    hub.write_text(text, encoding="utf-8")
 
 
 def fold_adapter_manifest(vault: Path) -> int:

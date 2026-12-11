@@ -48,6 +48,17 @@ Run this flow whenever a presentation includes live Q&A, panel questioning, boar
 - Confirmed total time and agreed Q&A buffer from the host or chair.
 - Any secondary proof, sensitivity tables, methodology notes, or cut modules deferred to the appendix.
 
+## Ask the speaker first
+
+The speaker knows the room better than the deck does. Before drafting answers, ask these one at a time, skipping any already answered (interview rules in [[Presentation Coaching Interview Flow]]):
+
+1. "Who in the room is most likely to push back, and what do they care about?" (src-033b)
+2. "What pushback have you already had on this, in meetings or by email?" (src-033b)
+3. "What is the weakest part of your case, the question you hope nobody asks?" (src-033b)
+4. "Will people interrupt during the talk or hold questions to the end, and who chairs or moderates?" (src-033a; for panels, pnl-02)
+5. "Is anything off limits, such as confidential numbers, legal limits, or politics you must not touch?"
+6. "After the last question, what line do you want to return to?" (src-035)
+
 ## Steps
 
 1. **Reserve an explicit Q&A buffer in the time budget.** Confirm with the host how many minutes belong to Q&A and whether questions happen throughout or at the end. Run `scripts/plan_time_budget.py --minutes <total> --qa-buffer <qa> --presentation presentation.json` so the core talk finishes inside the talk slot rather than eating Q&A time (practitioner; see [[Time Budgets, Speaking Rate, and Constrained Formats]]).

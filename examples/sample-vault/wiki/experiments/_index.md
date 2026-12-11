@@ -81,7 +81,13 @@ This hub keeps the `wiki/experiments/` layer navigable. It is not a dumping grou
 
 ## Notes
 
-Add generated notes here and keep this hub linked both ways.
+- [[Blind spot-check can the brain identify the narrative structure and slide strate]]
+- [[Critique one real deck and talk track with the brain's rubric, apply the top thr]]
+- [[Myth-detection probe seed a talk track with five common presentation myths and m]]
+- [[Rebuild the same 5-minute section in three styles (minimalist, assertion-evidenc]]
+- [[Source To Claim Spot Check Probe]]
+
+Keep this list current when a note is added, renamed, or retired, and link new notes back to this hub.
 
 ## See Also
 

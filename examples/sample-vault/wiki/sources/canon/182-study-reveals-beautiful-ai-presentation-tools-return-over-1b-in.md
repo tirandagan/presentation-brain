@@ -28,7 +28,7 @@ Ledger: 182 | source: Study Reveals Beautiful.ai Presentation Tools Return Over 
 
 ## Source
 
-Source: [Study Reveals Beautiful.ai Presentation Tools Return Over $1B in Annual Producti](https://www.beautiful.ai/blog/study-reveals-beautiful-ai-presentation-tools-return-over-1b-in-annual-productivity-value); type market; retrieved 2026-12-08; refresh_due 2027-03-08.
+Source: [Study Reveals Beautiful.ai Presentation Tools Return Over $1B in Annual Producti](https://www.beautiful.ai/blog/study-reveals-beautiful-ai-presentation-tools-return-over-1b-in-annual-productivity-value); type market; retrieved 2026-12-08; refresh_due 2027-01-08.
 
 ## Brain Hooks
 

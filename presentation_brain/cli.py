@@ -50,6 +50,21 @@ def main(argv: list[str] | None = None) -> int:
     p_eval = sub.add_parser("eval")
     p_eval.add_argument("--json", action="store_true")
     sub.add_parser("demo")
+    p_critique = sub.add_parser("critique", help="import a deck, score it, and render the critique report")
+    p_critique.add_argument("--deck", required=True)
+    p_critique.add_argument("--brief", required=True)
+    p_critique.add_argument("--talk-track", default="")
+    p_critique.add_argument("--judgment", default="")
+    p_critique.add_argument("--out-dir", default=".", help="where presentation.json, critique.json, and critique.md go")
+    p_time = sub.add_parser("time", help="time budget and cut plan")
+    p_time.add_argument("--minutes", required=True)
+    p_time.add_argument("--presentation", default="")
+    p_time.add_argument("--qa-buffer", default="")
+    p_time.add_argument("--format", default="")
+    p_myths = sub.add_parser("myths", help="scan a presentation or talk track for presentation myths")
+    group = p_myths.add_mutually_exclusive_group(required=True)
+    group.add_argument("--presentation")
+    group.add_argument("--text-file")
     args = parser.parse_args(argv)
     banner()
     if args.command == "new":
@@ -80,6 +95,35 @@ def main(argv: list[str] | None = None) -> int:
         return run_script("eval_brain.py", call)
     if args.command == "demo":
         return run_script("build_demo_vault.py", [])
+    if args.command == "critique":
+        out_dir = Path(args.out_dir).expanduser().resolve()
+        out_dir.mkdir(parents=True, exist_ok=True)
+        pres, crit, report = (str(out_dir / name) for name in ("presentation.json", "critique.json", "critique.md"))
+        deck, brief = (str(Path(v).expanduser().resolve()) for v in (args.deck, args.brief))
+        call = ["--deck", deck, "--out", pres]
+        if args.talk_track:
+            call += ["--talk-track", str(Path(args.talk_track).expanduser().resolve())]
+        code = run_script("import_deck.py", call) or run_script(
+            "score_critique.py", ["--presentation", pres, "--brief", brief, "--out", crit])
+        if code:
+            return code
+        render = ["--critique", crit, "--out", report]
+        if args.judgment:
+            render += ["--judgment", str(Path(args.judgment).expanduser().resolve())]
+        return run_script("render_critique_report.py", render)
+    if args.command == "time":
+        call = ["--minutes", args.minutes]
+        if args.presentation:
+            call += ["--presentation", str(Path(args.presentation).expanduser().resolve())]
+        if args.qa_buffer:
+            call += ["--qa-buffer", args.qa_buffer]
+        if args.format:
+            call += ["--format", args.format]
+        return run_script("plan_time_budget.py", call)
+    if args.command == "myths":
+        if args.presentation:
+            return run_script("scan_myths.py", ["--presentation", str(Path(args.presentation).expanduser().resolve())])
+        return run_script("scan_myths.py", ["--text-file", str(Path(args.text_file).expanduser().resolve())])
     return 2
 
 

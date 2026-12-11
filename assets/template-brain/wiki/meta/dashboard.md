@@ -83,14 +83,15 @@ Watch for `> [!gap]`, `> [!question]`, `> [!contradiction]`, `> [!stale]`, and `
 ## Operating Links
 
 - [[Source Intake Workflow]]
-- [[Research Refresh Workflow]]
+- [[Research Refresh Workflow]] (quick checklist)
+- [[Presentation Coaching Interview Flow]]
 - [[New Presentation Flow (brief to story spine to talk track to storyboard to rehea]]
 - [[Presentation Critique Flow (intake to story scoring to slide heuristics to prior]]
 - [[Visual and Data-Graphic Review Flow]]
 - [[Time-Cut Adaptation Flow]]
 - [[Q&A Prep Flow]]
 - [[Claim Verification Flow]]
-- [[Research Refresh Flow]]
+- [[Research Refresh Flow]] (full refresh procedure)
 - [[Synthesis Workflow]]
 - [[Reporting Workflow]]
 - [[Approval Queue]]

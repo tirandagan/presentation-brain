@@ -20,6 +20,7 @@ related:
   - "[[Action Roadmap]]"
   - "[[Source Manifest Guide]]"
   - "[[Presentation Myths and Folklore]]"
+  - "[[Presentation Coaching Interview Flow]]"
 source_urls: []
 ---
 # Weekly Report
@@ -28,14 +29,16 @@ source_urls: []
 
 Confidence tag: practitioner.
 
-Week of 2026-12-08. Presentation Brain finished research intake: 185 dated sources are recorded in `references/source-ledger.json`, 116 canon works are folded into the vault, and all seven research questions have cited answers.
+Week of 2026-12-11. Presentation Brain now coaches the whole talk, not only the slides. An independent review found that the skill never interviewed the speaker and that critiques skipped attention, memorability, delivery, rehearsal, and Q&A; both are fixed, and panel and remote or hybrid delivery are now covered with 17 new dated sources.
 
 ## What Changed
 
-- Recorded 185 sources (173 canon, 12 market) with retrieval dates, confidence tags, and claim coverage.
-- Answered seven research questions, including when to drop slides, how to cut a talk in half, and which popular rules are folklore.
-- Rebuilt `references/claim-ledger.md` with 42 atomic claims: 14 corroborated, 3 authoritative, 6 contested, 10 single-source, and 9 demoted myths.
-- Registered 10 presentation myths with sourced replacements in `references/myth-registry.json`.
+- Added the [[Presentation Coaching Interview Flow]] and a presentation-coach agent: one question at a time, from the ask and the room to the speaker's stories, the big idea, the opening and close, and a rehearsal and Q&A plan sized to the stakes.
+- Critiques now score seven story dimensions, adding attention arc and memorability, plus readiness items the speaker answers: delivery, nerves, rehearsal, Q&A, remote setup, and panels.
+- Added sales, workshop, and panel forums and in-room, remote, hybrid, and recorded delivery, with new notes [[Panel Discussions Panelist and Moderator Craft]] and [[Remote and Hybrid Presenting]].
+- Fixed notes-only timing, the silent TED slot clamp, and the critique report (strengths, filled scores, no blank fields).
+- Grew the claim ledger to 54 claims and the eval suite to 40 cases, all passing.
+- Moved four software and AI-tool sources (mkt-06 to mkt-09) to the monthly refresh cadence.
 
 ## Evidence
 
@@ -46,9 +49,9 @@ Week of 2026-12-08. Presentation Brain finished research intake: 185 dated sourc
 
 ## Risks
 
-- Ten claims rest on one source, including the assertion-evidence results (one research group) and the speaking-rate numbers (one corpus).
-- Two AI slide-tool sources carry a quarterly refresh date despite a monthly cadence.
-- No experiment has been run yet.
+- Seventeen claims rest on one source, including the assertion-evidence results, the speaking-rate numbers, and each remote-delivery finding.
+- Panel and hybrid guidance is mostly practitioner evidence; no controlled study compares panel formats.
+- No experiment has been run yet, and the coaching interview has not been tried with real speakers.
 
 ## Next
 

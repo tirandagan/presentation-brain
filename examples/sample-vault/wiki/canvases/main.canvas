@@ -10,7 +10,7 @@
 		{"id":"approval","type":"file","file":"wiki/decisions/Approval Queue.md","x":610,"y":110,"width":300,"height":180},
 		{"id":"deliverables","type":"file","file":"wiki/deliverables/Action Roadmap.md","x":980,"y":-130,"width":300,"height":190},
 		{"id":"reports","type":"file","file":"wiki/reports/Weekly Report.md","x":980,"y":130,"width":300,"height":180},
-		{"id":"agents","type":"text","text":"Agents\nresearch-scout\nsource-curator\nsecretary\nbrain-auditor","x":240,"y":360,"width":300,"height":170},
+		{"id":"agents","type":"text","text":"Agents\npresentation-coach\npresentation-secretary\n9 lane curators (agents/*-curator.md)","x":240,"y":360,"width":300,"height":170},
 		{"id":"log","type":"file","file":"wiki/log.md","x":610,"y":390,"width":300,"height":160}
 	],
 	"edges":[

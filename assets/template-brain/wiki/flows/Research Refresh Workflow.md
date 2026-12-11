@@ -18,16 +18,19 @@ related:
   - "[[Source Manifest Guide]]"
   - "[[Best Practices Kernel]]"
   - "[[Claim Verification Flow]]"
+  - "[[Research Refresh Flow]]"
 source_urls: []
 ---
-
 # Research Refresh Workflow
 
-Refresh cadence: evergreen for canonical books, landmark talks, and peer-reviewed research (annual check); quarterly for Nielsen Norman Group articles, W3C/WCAG guidance, and TED speaker guidelines; monthly for presentation software and AI slide tools; check the impeccable skill version on every release.
+Quick checklist. The full procedure, with triggers, claim re-verification, and myth-registry upkeep, is [[Research Refresh Flow]]; use this note when you only need the cadence and the order of operations.
 
-1. Start with official, primary, vendor, regulator, standards-body, or API docs.
-2. Record URL, retrieval date, version, deprecation/sunset notes, and confidence.
-3. Update `references/current-requirements.md`.
-4. Only then update domain-specific recommendations.
+Refresh cadence: evergreen for canonical books, landmark talks, and peer-reviewed research (annual check); quarterly for Nielsen Norman Group articles, W3C/WCAG guidance, and TED speaker guidelines; monthly for presentation software and AI slide tools (today mkt-06 to mkt-09); check the impeccable skill version on every release.
 
-Related: [[Source Intake Workflow]] | [[Source Manifest Guide]] | [[Best Practices Kernel]]
+1. Run `python3 scripts/audit_brain.py --json` and list any source past its `refresh_due` date.
+2. Start with official, primary, vendor, regulator, standards-body, or API docs.
+3. Record URL, retrieval date, version, deprecation or sunset notes, and confidence in `references/source-ledger.json`, and set the next `refresh_due` from the cadence above.
+4. Update `references/current-requirements.md`.
+5. Only then update domain-specific recommendations and the affected rows in `references/claim-ledger.md` (see [[Claim Verification Flow]]).
+
+Related: [[Research Refresh Flow]] | [[Source Intake Workflow]] | [[Source Manifest Guide]] | [[Best Practices Kernel]]

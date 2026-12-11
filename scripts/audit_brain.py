@@ -88,6 +88,7 @@ SCAFFOLD_TEXT_PATTERNS = [
     re.compile(r"add sourced takeaways after source intake", re.I),
     re.compile(r"should replace this seed", re.I),
     re.compile(r"name like the next reader is hostile", re.I),
+    re.compile(r"add generated notes here", re.I),
 ]
 SCAFFOLD_TEXT_ROOTS = (
     "assets/template-brain/wiki",

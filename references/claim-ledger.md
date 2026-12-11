@@ -1,6 +1,6 @@
 # Claim Ledger
 
-Rebuilt 2026-12-08 from the answered research-question notes in `assets/template-brain/wiki/questions/`, the per-source `claims` in `references/source-ledger.json`, and `references/myth-registry.json`. Every source ID (`src-`, `mkt-`) resolves in `references/source-ledger.json`. Second sources are consistency checks unless they come from an independent official, primary, regulator, standards-body, vendor, or API source.
+Rebuilt 2026-12-08 and extended 2026-12-11 (rows C043 to C054: remote and hybrid, panel, workshop, and memorability claims) from the answered research-question notes in `assets/template-brain/wiki/questions/`, the per-source `claims` in `references/source-ledger.json`, and `references/myth-registry.json`. Every source ID (`src-`, `mkt-`) resolves in `references/source-ledger.json`. Second sources are consistency checks unless they come from an independent official, primary, regulator, standards-body, vendor, or API source.
 
 Policy: single-source marked; second source preferred for any generalization about what works on stage. Second-source rule: required for effectiveness claims, numeric rules of thumb (wpm, slide counts, time splits), research-derived principles, and fast-moving tool claims. Confidence policy: evidence-based, practitioner, contested, folklore.
 
@@ -60,6 +60,18 @@ RQ numbers follow `seed_questions` in `specs/presentation-brain.yaml` (RQ01 to R
 | C040 | RQ07 | Myth: 30 million PowerPoint presentations are given every day. | folklore | mkt-12 | DEMOTED | SINGLE-SOURCE (the figure is a 2001 Microsoft estimate quoted in The New Yorker; the ledger holds no underlying data) |
 | C041 | RQ07 | Vendor ROI claims for AI slide tools (for example, a $1B productivity extrapolation from an in-product survey) are not independent evidence. | contested | mkt-09 | SINGLE-SOURCE | none: vendor-sponsored survey of 550 users, no independent replication |
 | C042 | RQ07 | Current Copilot in PowerPoint and Gemini in Google Slides capabilities come from the vendors' own documentation. | practitioner | mkt-07, mkt-08 | AUTHORITATIVE | vendor documentation is the authority on current product behavior; refresh monthly per the ledger cadence |
+| C043 | RQ01 | Poor audio makes listeners rate a speaker as less intelligent and the work as less important, so audio quality is a credibility issue in remote talks. | evidence-based | rmt-03 | SINGLE-SOURCE | none independent: two experiments in one paper |
+| C044 | RQ01 | Short segments with a retrieval quiz after each (about 5.5 minutes) cut mind wandering in an online lecture from about 40% to about 19% of probes. | evidence-based | rmt-07 | SINGLE-SOURCE | none recorded: one study of one recorded lecture |
+| C045 | RQ01 | Shorter course videos, under about 6 minutes, hold engagement better, and material planned for video beats lectures chopped up afterward. | evidence-based | rmt-08 | SINGLE-SOURCE | none recorded: log study measuring engagement, not learning |
+| C046 | RQ01 | Video-call fatigue comes from close-up gaze, the effort of sending and reading cues, constant self-view, and reduced mobility. | contested | rmt-01, rmt-02 | CONTESTED | rmt-02 gives correlational support but shares an author with rmt-01, which was framed as untested theory |
+| C047 | RQ01 | Hybrid meetings disadvantage remote attendees; invite remote people to speak first, allow one speaker at a time, and repeat in-room comments into a microphone. | practitioner | rmt-05, rmt-06 | CORROBORATED | rmt-04 (W3C) is independent of rmt-05 and rmt-06, which share an author |
+| C048 | RQ01 | Remote meetings need a captioning plan (human captions when requested) and slides sent in an accessible original format, because screen sharing sends images screen readers cannot read. | practitioner | rmt-04 | AUTHORITATIVE | W3C Group Note on remote-meeting accessibility |
+| C049 | RQ01 | Panelists should prepare three or four key messages with short examples, keep answers short, and pass the ball. | practitioner | pnl-01 | SINGLE-SOURCE | none independent: pnl-03 and pnl-04 share pnl-01's author |
+| C050 | RQ01 | Panel moderators should tailor questions to each panelist rather than ask everyone the same question. | practitioner | pnl-02, pnl-03 | CORROBORATED | pnl-02 (Schwartzberg) is independent of pnl-03 (Arnold) |
+| C051 | RQ01 | Reserve at least a quarter of a panel session for audience questions. | practitioner | pnl-05 | SINGLE-SOURCE | none recorded: one institutional quick-tips sheet |
+| C052 | RQ01 | Groups with evenly shared turns outperform groups dominated by a few speakers, which supports balancing panel airtime. | evidence-based | pnl-09 | SINGLE-SOURCE | none recorded; the evidence is from group problem-solving tasks, applied to panels only by analogy |
+| C053 | RQ01 | Workshops hold engagement best when instruction comes in 10 to 20 minute segments between learner activities. | practitioner | src-080 | SINGLE-SOURCE | none recorded for the segment length |
+| C054 | RQ05 | Plan one deliberate memorable moment and a concrete, simple core message the audience can repeat. | practitioner | src-001, src-008 | CORROBORATED | src-008 (Heath and Heath) is independent of src-001 (Duarte) |
 
 ## Open Second-Source Targets
 
@@ -70,3 +82,5 @@ These `SINGLE-SOURCE` rows carry effectiveness claims or numeric rules of thumb,
 - C035 and C036: a second speaking-rate corpus, ideally of live public speech rather than telephone conversation.
 - C037: a second source for the opening, body, and close time split.
 - C017: live-room eyetracking of projected slides.
+- C043, C044, C045: independent replications of the audio-credibility, interpolated-quiz, and video-length findings, ideally with business audiences.
+- C051 and C053: a second source for the panel Q&A share and the workshop segment length.

@@ -81,7 +81,9 @@ This hub keeps the `wiki/reports/` layer navigable. It is not a dumping ground; 
 
 ## Notes
 
-Add generated notes here and keep this hub linked both ways.
+- [[Weekly Report]]
+
+Keep this list current when a note is added, renamed, or retired, and link new notes back to this hub.
 
 ## See Also
 

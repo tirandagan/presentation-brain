@@ -5,8 +5,10 @@ Supported decks: PowerPoint .pptx (read with zipfile + XML, no third-party
 packages) and Markdown slide decks (.md, Marp / reveal.js style, with slides split
 on '---' lines or on '#'/'##' headings and speaker notes in HTML comments or
 'Note:' blocks). The optional talk track is Markdown or plain text whose headings
-are modules; tag a heading [core], [support], or [optional] for cut planning.
-Without a talk track, speaker notes become the talk track.
+are modules; tag a heading [core], [support], or [optional] for cut planning,
+and [intro] or [close] to mark the opening and closing sections for the time
+split. Without a talk track, speaker notes become the talk track, and the same
+tags work inside a slide's notes.
 
 Output: presentation-brain.presentation.v1 JSON (see
 references/schemas/presentation.schema.json). Offline only: remote URLs are
@@ -39,11 +41,14 @@ R_ID = "{%s}id" % NS["r"]
 CHART_URI = "http://schemas.openxmlformats.org/drawingml/2006/chart"
 TABLE_URI = "http://schemas.openxmlformats.org/drawingml/2006/table"
 NOTES_REL = "http://schemas.openxmlformats.org/officeDocument/2006/relationships/notesSlide"
+DIAGRAM_DATA_REL = "http://schemas.openxmlformats.org/officeDocument/2006/relationships/diagramData"
 TITLE_TYPES = {"title", "ctrTitle"}
 SKIP_NOTE_TYPES = {"sldNum", "sldImg", "hdr", "ftr", "dt"}
 MAX_ZIP_ENTRIES = 5000
 MAX_UNCOMPRESSED = 300 * 1024 * 1024
 TAG_RE = re.compile(r"\[(core|support|optional)\]", re.I)
+ROLE_RE = re.compile(r"\[(intro|opening|close|closing)\]", re.I)
+ROLE_NAMES = {"intro": "intro", "opening": "intro", "close": "close", "closing": "close"}
 
 
 # ---------------------------------------------------------------- PPTX
@@ -150,12 +155,17 @@ def import_pptx(path: Path) -> dict[str, Any]:
                 elif uri == TABLE_URI:
                     tables += 1
                     body.extend(t.text.strip() for t in frame.findall(".//a:t", NS) if t.text and t.text.strip())
+            slide_rels = _rels(zf, part)
+            for rel in slide_rels.values():
+                if rel["type"] == DIAGRAM_DATA_REL and rel["target"] in names:
+                    droot = _xml(zf, rel["target"])
+                    body.extend(t.text.strip() for t in droot.iter("{%s}t" % NS["a"]) if t.text and t.text.strip())
             images = []
             for pic in root.iter("{%s}pic" % NS["p"]):
                 c_nv = pic.find("p:nvPicPr/p:cNvPr", NS)
                 images.append({"alt": (c_nv.get("descr", "") if c_nv is not None else "").strip()})
             notes = ""
-            for rel in _rels(zf, part).values():
+            for rel in slide_rels.values():
                 if rel["type"] == NOTES_REL and rel["target"] in names:
                     nroot = _xml(zf, rel["target"])
                     chunks = []
@@ -174,6 +184,9 @@ HEADING_RE = re.compile(r"^(#{1,6})\s+(.*?)\s*#*\s*$")
 BULLET_RE = re.compile(r"^(\s*)([-*+]|\d+[.)])\s+(.*)$")
 IMAGE_RE = re.compile(r"!\[([^\]]*)\]\(([^)]*)\)")
 COMMENT_RE = re.compile(r"<!--(.*?)-->", re.S)
+TABLE_RULE_RE = re.compile(r"^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$")
+CHART_HINT_RE = re.compile(r"\b(chart|graph|plot|histogram|scatter|sparkline)\b", re.I)
+CHART_FENCE_RE = re.compile(r"^\s*(```|~~~)\s*(mermaid|vega|vega-lite|chart|plotly)\b", re.I | re.M)
 NOTE_START_RE = re.compile(r"^(?:Note|Notes|Speaker notes)\s*:\s*(.*)$", re.I)
 
 
@@ -228,7 +241,10 @@ def _markdown_slide(number: int, raw: str) -> dict[str, Any]:
         else:
             body.append(re.sub(r"[*_`>#]", "", stripped).strip())
     notes = "\n".join(p for p in notes_parts if p)
-    return _slide(number, title, body, levels, notes, images, charts=0, tables=0)
+    tables = sum(1 for line in raw.splitlines() if TABLE_RULE_RE.match(line))
+    image_charts = sum(1 for alt, target in IMAGE_RE.findall(raw) if CHART_HINT_RE.search(f"{alt} {target}"))
+    charts = image_charts + len(CHART_FENCE_RE.findall(raw))
+    return _slide(number, title, body, levels, notes, images, charts=charts, tables=tables)
 
 
 def import_markdown_deck(path: Path) -> dict[str, Any]:
@@ -275,13 +291,16 @@ def parse_talk_track(text: str) -> list[dict[str, Any]]:
             close()
             raw_title = heading.group(2)
             tag_match = TAG_RE.search(raw_title)
-            current = {"title": TAG_RE.sub("", raw_title).strip(), "tag": tag_match.group(1).lower() if tag_match else None}
+            role_match = ROLE_RE.search(raw_title)
+            current = {"title": ROLE_RE.sub("", TAG_RE.sub("", raw_title)).strip(),
+                       "tag": tag_match.group(1).lower() if tag_match else None,
+                       "role": ROLE_NAMES[role_match.group(1).lower()] if role_match else None}
             lines = []
             continue
         if current is None:
             if not line.strip():
                 continue
-            current = {"title": "Talk track", "tag": None}
+            current = {"title": "Talk track", "tag": None, "role": None}
             lines = []
         lines.append(line)
     close()
@@ -293,22 +312,31 @@ def parse_talk_track(text: str) -> list[dict[str, Any]]:
             section["tag_source"] = "default"
         else:
             section["tag_source"] = "explicit"
+        if section["role"] is None:
+            section.pop("role")
     return sections
 
 
 def talk_track_from_notes(slides: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """One section per slide with notes. [core]/[support]/[optional] and [intro]/[close] tags in the notes are honored."""
     noted = [s for s in slides if s["notes_words"]]
     sections = []
     for index, slide in enumerate(noted, start=1):
-        sections.append({
+        tag_match = TAG_RE.search(slide["notes"])
+        role_match = ROLE_RE.search(slide["notes"])
+        text = ROLE_RE.sub("", TAG_RE.sub("", slide["notes"])).strip()
+        section = {
             "n": index,
             "title": slide["title"] or f"Slide {slide['n']}",
-            "tag": "core" if index in (1, len(noted)) else "support",
-            "tag_source": "default",
-            "text": slide["notes"],
-            "words": slide["notes_words"],
+            "tag": tag_match.group(1).lower() if tag_match else ("core" if index in (1, len(noted)) else "support"),
+            "tag_source": "explicit" if tag_match else "default",
+            "text": text,
+            "words": pa.word_count(text),
             "slide": slide["n"],
-        })
+        }
+        if role_match:
+            section["role"] = ROLE_NAMES[role_match.group(1).lower()]
+        sections.append(section)
     return sections
 
 

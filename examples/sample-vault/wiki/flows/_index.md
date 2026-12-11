@@ -81,7 +81,20 @@ This hub keeps the `wiki/flows/` layer navigable. It is not a dumping ground; ev
 
 ## Notes
 
-Add generated notes here and keep this hub linked both ways.
+- [[Claim Verification Flow]]
+- [[New Presentation Flow (brief to story spine to talk track to storyboard to rehea]]
+- [[Presentation Coaching Interview Flow]]
+- [[Presentation Critique Flow (intake to story scoring to slide heuristics to prior]]
+- [[Q&A Prep Flow]]
+- [[Reporting Workflow]]
+- [[Research Refresh Flow]]
+- [[Research Refresh Workflow]]
+- [[Source Intake Workflow]]
+- [[Synthesis Workflow]]
+- [[Time-Cut Adaptation Flow]]
+- [[Visual and Data-Graphic Review Flow]]
+
+Keep this list current when a note is added, renamed, or retired, and link new notes back to this hub.
 
 ## See Also
 

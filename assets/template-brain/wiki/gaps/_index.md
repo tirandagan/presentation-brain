@@ -81,7 +81,15 @@ This hub keeps the `wiki/gaps/` layer navigable. It is not a dumping ground; eve
 
 ## Notes
 
-Add generated notes here and keep this hub linked both ways.
+- [[Controlled evidence on minimalist vs text-rich slides for live business audience]]
+- [[Effectiveness of AI-generated decks and AI rehearsal coaches compared with human]]
+- [[Evidence Coverage Not Yet Verified]]
+- [[How speaker style (charisma, accent, seniority) interacts with slide density in]]
+- [[impeccable targets web and app UI; slide-specific transfer of its rules needs bo]]
+- [[NN g eyetracking and scanning evidence comes from screens and web pages; transfe]]
+- [[Whether TED-style 18-minute craft transfers to 5-minute lightning talks, 45-minu]]
+
+Keep this list current when a note is added, renamed, or retired, and link new notes back to this hub.
 
 ## See Also
 

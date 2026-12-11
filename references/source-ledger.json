@@ -2699,7 +2699,7 @@
       "url": "https://support.microsoft.com/en-us/powerpoint/rehearse-your-slide-show-with-speaker-coach",
       "source_type": "market",
       "retrieved": "2026-12-08",
-      "refresh_due": "2027-03-08",
+      "refresh_due": "2027-01-08",
       "confidence": "practitioner",
       "claims": [
         "Microsoft ships built-in rehearsal coaching (Speaker Coach, formerly Presenter Coach) across PowerPoint for Microsoft 365 on Windows, Mac, Web, iPad, and Android tablets.",
@@ -2713,7 +2713,7 @@
       "url": "https://support.microsoft.com/en-us/powerpoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint",
       "source_type": "market",
       "retrieved": "2026-12-08",
-      "refresh_due": "2027-03-08",
+      "refresh_due": "2027-01-08",
       "confidence": "practitioner",
       "claims": [
         "Copilot in PowerPoint generates presentations from natural-language prompts or structured Word documents while applying organization Brand Kits (logos, templates, fonts, colors, brand voice, and skills).",
@@ -2727,7 +2727,7 @@
       "url": "https://workspaceupdates.googleblog.com/2025/11/workspace-nano-banana-pro.html",
       "source_type": "market",
       "retrieved": "2026-12-08",
-      "refresh_due": "2027-03-08",
+      "refresh_due": "2027-01-08",
       "confidence": "practitioner",
       "claims": [
         "Google upgraded 'Help me visualize' in Google Slides with Nano Banana Pro (Gemini 3 Pro Image) to generate infographics, images, and slides directly from prompts.",
@@ -2741,7 +2741,7 @@
       "url": "https://www.beautiful.ai/blog/study-reveals-beautiful-ai-presentation-tools-return-over-1b-in-annual-productivity-value",
       "source_type": "market",
       "retrieved": "2026-12-08",
-      "refresh_due": "2027-03-08",
+      "refresh_due": "2027-01-08",
       "confidence": "contested",
       "claims": [
         "In a November 2025 in-product survey of 550 active Beautiful.ai users (out of more than 100,000 paying customers), respondents reported saving a median of 3 hours per week and an average of 5.6 hours per week on presentation work, with 58% saving 3 or more hours weekly.",
@@ -2789,6 +2789,270 @@
         "Ian Parker reported in 2001 that 'According to Microsoft estimates, at least thirty million PowerPoint presentations are made every day' across 250 million computers worldwide, with roughly 95% market share."
       ],
       "notes": "Ian Parker, The New Yorker, May 28, 2001. Marked folklore because no Microsoft telemetry methodology, definition, or primary report accompanied the 2001 estimate, and neither Microsoft nor independent researchers have published verifiable updated daily global presentation counts—yet the 30 million (and later 35 million) daily figure has been recycled unverified for 25 years, as documented by Geetesh Bajaj on Indezine (2013)."
+    },
+    {
+      "id": "pnl-01",
+      "title": "How To Be a Powerful Panelist, Kristin Arnold (Toastmaster magazine, Toastmasters International, October 2023)",
+      "url": "https://www.toastmasters.org/magazine/magazine-issues/2023/oct/powerful-panelist",
+      "source_type": "official",
+      "retrieved": "2026-12-11",
+      "refresh_due": "2027-03-11",
+      "confidence": "practitioner",
+      "claims": [
+        "Panelists should research their co-panelists' work and views beforehand so they can see where they agree and disagree, and can visibly connect with them on stage.",
+        "Panelists should prepare 3 to 4 crisp key messages, each with a short concrete example, tied together by one memorable headline theme, plus spare 'back pocket' messages.",
+        "Audiences prefer snappy, well-thought-out answers; after answering, a panelist should pass the ball to another panelist, the moderator, or the audience, and need not answer every question.",
+        "Panelists should track how often they have spoken relative to others, build on rather than repeat others' points, and disagree respectfully when it serves the audience, since some disagreement keeps a panel from being boring."
+      ],
+      "notes": "Panelist-seat guidance from a panel-moderation practitioner, published October 2023 in the official magazine of Toastmasters International; it is the main source here for the panelist's preparation and conduct."
+    },
+    {
+      "id": "pnl-02",
+      "title": "A Panel Moderator's Guide to Success, Joel Schwartzberg (Toastmaster magazine, Toastmasters International, June 2023)",
+      "url": "https://www.toastmasters.org/magazine/magazine-issues/2023/june/panel-moderators",
+      "source_type": "official",
+      "retrieved": "2026-12-11",
+      "refresh_due": "2027-03-11",
+      "confidence": "practitioner",
+      "claims": [
+        "Moderators should contact panelists beforehand to confirm titles, expertise, and name pronunciation, and prepare up to 10 short questions with at least one per panelist, knowing the first and last question and who gets them.",
+        "Asking every panelist the same question tends to produce repetitive answers and should be avoided.",
+        "Panelist introductions should be kept short and roughly equal in length, and a moderator should step in when one panelist starts giving a speech, using a thank-you, a transition, a summarizing restatement, or a quick yes/no follow-up.",
+        "Moderators should protect time for audience Q&A and a wrap-up, never beg for questions, count silently to five before switching to a backup question, and close by thanking panelists and then the audience."
+      ],
+      "notes": "Ten-tip moderator guide published June 2023 in Toastmasters International's official magazine; it supplies concrete, checkable moderator behaviors for structure, airtime parity, and Q&A."
+    },
+    {
+      "id": "pnl-03",
+      "title": "How to Moderate a Panel Discussion--Virtually, Kristin Arnold (Toastmaster magazine, Toastmasters International, June 2020)",
+      "url": "https://www.toastmasters.org/magazine/magazine-issues/2020/june/how-to-moderate-a-panel-discussion-virtually",
+      "source_type": "official",
+      "retrieved": "2026-12-11",
+      "refresh_due": "2027-03-11",
+      "confidence": "practitioner",
+      "claims": [
+        "A panel of people who all agree makes for a boring discussion; panelists should be chosen for diversity, expertise, eloquence, and preparation, and arrive with a few key points and illustrative stories.",
+        "Moderators should open with a short hook rather than a long preamble and get into the discussion within the first three minutes.",
+        "Tailored questions per panelist work better than asking everyone the same 'hot potato' question, but tailored questions should be of comparable difficulty so the moderator does not appear unfair; a moderator should hold at least two main questions per panelist plus a backup set.",
+        "Q&A should be woven throughout rather than saved for the end, and moderators should encourage panelists to respond to one another and should surface opposing views and contradictions."
+      ],
+      "notes": "Moderator guidance (written for virtual panels but largely format-general) published June 2020 in Toastmasters International's official magazine; it covers panel composition, opening pace, question design, and distributed Q&A."
+    },
+    {
+      "id": "pnl-04",
+      "title": "10 Ways to Add More Pizzazz to Your Panel Discussion, Kristin Arnold (Toastmaster magazine, Toastmasters International, November 2016)",
+      "url": "https://www.toastmasters.org/Magazine/Magazine-Issues/2016/Nov2016/Pizzazz",
+      "source_type": "official",
+      "retrieved": "2026-12-11",
+      "refresh_due": "2027-03-11",
+      "confidence": "practitioner",
+      "claims": [
+        "An opening round in which each panelist puts forward an idea, position, or challenge should frame the discussion rather than deliver answers.",
+        "Point/counterpoint, asking one panelist for a main point and another for an alternative view, makes a panel more interesting through varied viewpoints.",
+        "Asking panelists to compress their key point into a headline of no more than five words sharpens their message.",
+        "Crowdsourcing questions (cards, texts, polling tools, pre-collected questions) and engaging the room before and during the session keeps the audience from becoming passive listeners."
+      ],
+      "notes": "Moderator techniques for avoiding dull panels, published November 2016 in Toastmasters International's official magazine; useful for the memorable-versus-dull dimension and for audience involvement."
+    },
+    {
+      "id": "pnl-05",
+      "title": "How to Be a Great Moderator (Quick Tips), Continuing Professional Development, Faculty of Medicine, University of Toronto (2016)",
+      "url": "https://www.cpd.utoronto.ca/wp-content/uploads/2016/07/R01-How-to-be-a-Great-Moderator.pdf",
+      "source_type": "official",
+      "retrieved": "2026-12-11",
+      "refresh_due": "2027-03-11",
+      "confidence": "practitioner",
+      "claims": [
+        "A panel moderator has four roles: planner, stage-setter, facilitator, and time-keeper, and should meet the panelists together beforehand to agree on agenda and flow.",
+        "Rather than reading long lists of credentials, the moderator can have each panelist introduce themselves in 30 seconds, and should distribute questions equally so every panelist gets equal opportunity to speak.",
+        "At least 25% of the allotted session time should go to audience questions, collected for example on index cards, with prepared or controversial questions held in reserve for lulls.",
+        "When a panelist takes more than their share of time, the moderator should interrupt respectfully and invite other panelists to comment, and should not let speakers run beyond their allotted time."
+      ],
+      "notes": "Three-page institutional quick-tips sheet from the University of Toronto's medical continuing-education office (copyright 2016); it gives the clearest numeric norms found (30-second intros, 25% Q&A) and an explicit equal-time rule."
+    },
+    {
+      "id": "pnl-06",
+      "title": "Facilitating Panel Sessions (Before the Session / During the Session), LiY! program, UW ADVANCE, University of Washington (last edited September 21, 2015)",
+      "url": "https://advance.washington.edu/liy/sites/default/files/Facilitating%20Panel%20Sessions_1.pdf",
+      "source_type": "official",
+      "retrieved": "2026-12-11",
+      "refresh_due": "2027-03-11",
+      "confidence": "practitioner",
+      "claims": [
+        "Before the session, the facilitator should identify the session's overarching goals, communicate them to panelists, and share the question prompts panelists will be asked.",
+        "During the session, the facilitator should actively solicit a variety of voices from different individuals and different parts of the room, and break up the conversation if some individuals are dominating.",
+        "Small-group discussion before large-group sharing gives everyone a chance to contribute.",
+        "At the close, the facilitator should ask the audience for final takeaways and briefly summarize which issues drew the most attention."
+      ],
+      "notes": "Two-page CC-BY facilitation handout from the University of Washington's ADVANCE leadership program (2015); it adds an inclusion lens to turn-taking, including balancing who gets to ask questions from the floor."
+    },
+    {
+      "id": "pnl-07",
+      "title": "The News Interview: Journalists and Public Figures on the Air, Steven Clayman and John Heritage (Cambridge University Press, Studies in Interactional Sociolinguistics 16, 2002)",
+      "url": "https://www.cambridge.org/core/books/news-interview/3EAC414152BEAB1078419B8E9DAB66B9",
+      "source_type": "primary",
+      "retrieved": "2026-12-11",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Broadcast interviewers balance competing professional norms that push toward both objective (neutral) and adversarial treatment of public figures.",
+        "Public figures facing aggressive questioning work to stay on message and pursue their own agendas, which makes answers and evasions an analyzable part of the exchange.",
+        "Interview talk runs on distinctive ground rules for taking turns, and the book devotes a chapter to the panel interview, where interviewees discuss and debate among themselves."
+      ],
+      "notes": "Peer-reviewed academic monograph (2002) by two UCLA conversation analysts; it is the closest empirical work on how a moderator questions, stays neutral, and manages multiple interviewees in a broadcast panel."
+    },
+    {
+      "id": "pnl-08",
+      "title": "A Simplest Systematics for the Organization of Turn-Taking for Conversation, Harvey Sacks, Emanuel A. Schegloff, and Gail Jefferson (Language 50(4):696-735, Linguistic Society of America, December 1974)",
+      "url": "https://doi.org/10.2307/412243",
+      "source_type": "primary",
+      "retrieved": "2026-12-11",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Turn-taking organization is basic to conversation and to other speech-exchange systems.",
+        "Ordinary conversational turn-taking is locally managed and party-administered: participants themselves negotiate who speaks next, turn by turn.",
+        "Conversational turn-taking can be contrasted with other speech-exchange systems, which allocate turns differently; a moderated panel is such a system, where turn allocation is partly handed to a moderator."
+      ],
+      "notes": "Foundational 1974 peer-reviewed paper in conversation analysis; it grounds the idea that a panel is a hybrid speech-exchange system whose turn allocation must be deliberately designed rather than left to free conversation (the third claim's panel application is an inference). Describes ordinary conversation, not panels; the brain applies it to panels as the contrast between free turn-taking and moderator-allocated turns."
+    },
+    {
+      "id": "pnl-09",
+      "title": "Evidence for a Collective Intelligence Factor in the Performance of Human Groups, Anita Williams Woolley, Christopher F. Chabris, Alex Pentland, Nada Hashmi, and Thomas W. Malone (Science 330(6004):686-688, October 29, 2010)",
+      "url": "https://doi.org/10.1126/science.1193147",
+      "source_type": "primary",
+      "retrieved": "2026-12-11",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Across 699 people in 192 groups, a general collective-intelligence factor explained group performance across varied tasks and was not strongly correlated with members' average or maximum individual intelligence.",
+        "The factor correlated with the equality in distribution of conversational turn-taking: groups where a few people dominated the conversation performed worse than groups with more evenly shared turns.",
+        "The factor also correlated with members' average social sensitivity, while group cohesion, satisfaction, and motivation did not predict it."
+      ],
+      "notes": "Peer-reviewed 2010 Science paper (DOI 10.1126/science.1193147), verified via the authors' MIT Center for Collective Intelligence page and the Harvard Kennedy School Gender Action Portal summary because science.org blocked fetching; it is lab evidence on small problem-solving groups, so applying it to on-stage panels is an inference, not a direct finding. Publisher page blocks automated fetches; claims verified 2026-12-11 via the authors' MIT Center for Collective Intelligence page and the Harvard Kennedy School Gender Action Portal summary. Evidence is from group problem-solving tasks, not panels; apply to panels only as an analogy for airtime balance."
+    },
+    {
+      "id": "rmt-01",
+      "title": "Nonverbal Overload: A Theoretical Argument for the Causes of Zoom Fatigue, Jeremy N. Bailenson (Technology, Mind, and Behavior, APA, 2021)",
+      "url": "https://doi.org/10.1037/tmb0000030",
+      "source_type": "primary",
+      "retrieved": "2026-12-11",
+      "evergreen": true,
+      "confidence": "contested",
+      "claims": [
+        "Bailenson proposes four causes of videoconference fatigue: excessive close-up eye gaze, increased cognitive load from sending and reading nonverbal cues, constant self-evaluation from seeing one's own live video, and reduced physical mobility inside the camera's field of view.",
+        "Deliberately looking into the camera to simulate eye contact, nodding in an exaggerated way, and staying centered in frame are named as extra cue-sending effort that adds load; he also cites prior work finding people speak about 15% louder on video than face to face.",
+        "Remedies suggested include hiding the self-view, limiting the on-screen size of faces, using an external webcam and keyboard to sit farther back and move more, and making audio-only calls the default for some meetings.",
+        "The author explicitly frames these as theoretical arguments that had not yet been directly tested in the context of Zoom."
+      ],
+      "notes": "Peer-reviewed open-access theoretical article (accepted January 2021; full text read via the Stanford VHIL PDF); the canonical framing for video-call fatigue, but its claims are hypotheses, so confidence is marked contested pending the empirical follow-ups. Full text read 2026-12-11 via the Stanford VHIL PDF because the APA page requires JavaScript."
+    },
+    {
+      "id": "rmt-02",
+      "title": "Video-conferencing usage dynamics and nonverbal mechanisms exacerbate Zoom Fatigue, particularly for women, Géraldine Fauville, Mufan Luo, Anna C. M. Queiroz, Angela Lee, Jeremy N. Bailenson, Jeff Hancock (Computers in Human Behavior Reports, 2023)",
+      "url": "https://doi.org/10.1016/j.chbr.2023.100271",
+      "source_type": "primary",
+      "retrieved": "2026-12-11",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "In a convenience sample of 9,787 participants, people who used video calls more often, for longer, and with fewer breaks reported more Zoom fatigue.",
+        "Five nonverbal mechanisms predicted fatigue even after controlling for usage: mirror anxiety from seeing one's self-image, hyper-gaze from feeling watched by many faces, feeling physically trapped, effort producing nonverbal cues, and effort monitoring others' cues.",
+        "Women reported greater Zoom fatigue than men, explained by experiencing those nonverbal mechanisms to a greater extent."
+      ],
+      "notes": "Peer-reviewed 2023 survey study (DOI 10.1016/j.chbr.2023.100271, as printed on the lab's publication page) that provides empirical support for Bailenson's 2021 nonverbal-overload theory; correlational, convenience sample. Claims verified 2026-12-11 via the Stanford Virtual Human Interaction Lab publication page."
+    },
+    {
+      "id": "rmt-03",
+      "title": "Good Sound, Good Research: How Audio Quality Influences Perceptions of the Research and Researcher, Eryn J. Newman and Norbert Schwarz (Science Communication, SAGE, 2018)",
+      "url": "https://doi.org/10.1177/1075547018759345",
+      "source_type": "primary",
+      "retrieved": "2026-12-11",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Across two experiments using identical conference talks and NPR Science Friday interviews, people rated the research and the researcher less favorably when audio quality was degraded.",
+        "With poor audio, participants judged the speaker less intelligent and less likeable and the research less important, even though the content was the same.",
+        "The authors attribute the effect to processing fluency: information that is harder to process is judged less credible, so audio quality is a credibility variable, not just a comfort one."
+      ],
+      "notes": "Peer-reviewed 2018 experimental paper (DOI 10.1177/1075547018759345; publisher page returned 403, so claims were confirmed from the ANU repository abstract and USC's research news write-up); the key evidence that remote speakers should prioritize microphone quality. Publisher page blocks automated fetches; claims verified 2026-12-11 via the ANU open repository copy and USC's research news write-up."
+    },
+    {
+      "id": "rmt-04",
+      "title": "Accessibility of Remote Meetings, Scott Hollier, Judy Brewer, Jason White, Janina Sajka, Joshue O'Connor, Stephen Noble, eds. (W3C Accessible Platform Architectures Working Group, Group Note, 22 July 2022)",
+      "url": "https://www.w3.org/TR/remote-meetings/",
+      "source_type": "standards",
+      "retrieved": "2026-12-11",
+      "refresh_due": "2027-03-11",
+      "confidence": "practitioner",
+      "claims": [
+        "Live meeting speech falls under WCAG captioning for live media; automatic speech recognition alone typically is not high enough quality without manual intervention, so hosts should ask in advance whether human captioning is needed and enable automated captions as a fallback.",
+        "Screen sharing transmits rasterized images, so shared content is generally unavailable to screen-reader users; presenters should send materials in their original accessible format, preferably before the meeting, so screen sharing is not the only channel.",
+        "Content shown in a meeting should meet WCAG color, contrast and flashing criteria, use clear language, limit text per slide, and open with a summary or overview.",
+        "Hybrid meetings add complexity: in-room and online participants should be able to see and hear each other, unmiked in-room comments should be repeated into a microphone, and captions can be shown on a display in the room."
+      ],
+      "notes": "W3C Group Note from July 2022, separate from the WAI 'Making Events Accessible' checklist already in the ledger (src-029a); it is the W3C document specific to remote and hybrid meeting accessibility, though W3C labels Group Notes non-normative work in progress."
+    },
+    {
+      "id": "rmt-05",
+      "title": "Hybrid meetings guide, Sean Rintel, Abigail Sellen, Sonia Jaffe, Brent Hecht, John Tang, Kori Inkpen, Bill Buxton (Microsoft Research, The New Future of Work, September 9, 2021)",
+      "url": "https://www.microsoft.com/en-us/research/articles/hybrid-meetings-guide",
+      "source_type": "official",
+      "retrieved": "2026-12-11",
+      "refresh_due": "2027-03-11",
+      "confidence": "practitioner",
+      "claims": [
+        "Hybrid meetings create imbalances in perception, conversational cues, access and power, and remote participation is especially disadvantageous for new or junior attendees and minorities of culture, geography, identity, or ability.",
+        "To treat remote people as first-class: tell them at the start how they are seen and heard in the room, invite remote people to speak first on an issue, allow only one speaker at a time, and wait longer for responses than in an all in-person meeting.",
+        "Align cameras and speakers with the remote participants so each has a consistent position in the room, and separate a content screen from a people screen with the camera aligned to the people space.",
+        "In-room attendees should sit close to room microphones and keep a device open to the meeting chat; give remote people a clear view of whiteboards or objects, and have presenters explicitly describe what they are sharing when low-vision attendees are present."
+      ],
+      "notes": "Researcher-authored but non-peer-reviewed guidance page from Microsoft Research (2021) that synthesizes the group's hybrid-meeting studies into concrete room, camera, audio and turn-taking practices. Verified 2026-12-11 (HTTP 200 via fetch). The advice to describe shared content is framed for meetings with low-vision attendees."
+    },
+    {
+      "id": "rmt-06",
+      "title": "(Re)Configuring Hybrid Meetings: Moving from User-Centered Design to Meeting-Centered Design, Banu Saatçi, Kaya Akyüz, Sean Rintel, Clemens Nylandsted Klokmose (Computer Supported Cooperative Work, Springer, vol. 29, pp. 769-794, published November 19, 2020)",
+      "url": "https://link.springer.com/article/10.1007/s10606-020-09385-x",
+      "source_type": "primary",
+      "retrieved": "2026-12-11",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Conversation analysis of a real 90-minute hybrid meeting (11 people in the room, 2 remote, a 360-degree table camera) shows remote participants being alternately included and accountably excluded, especially around technical breakdowns.",
+        "Primary-room dominance remains unsolved by better cameras or lighting, and video asymmetries amplify existing physical, social and cultural asymmetries between participants.",
+        "The authors argue hybrid design should shift from perception-focused user-centered design to configuring the meeting itself, including explicit meeting formats and expected behaviors."
+      ],
+      "notes": "Peer-reviewed open-access qualitative CSCW study (2020); a single-meeting case analysis, so it explains mechanisms of remote exclusion rather than measuring their prevalence."
+    },
+    {
+      "id": "rmt-07",
+      "title": "Interpolated memory tests reduce mind wandering and improve learning of online lectures, Karl K. Szpunar, Novall Y. Khan, Daniel L. Schacter (Proceedings of the National Academy of Sciences, 110(16):6313-6317, April 2013)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631699",
+      "source_type": "primary",
+      "retrieved": "2026-12-11",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "A 21-minute video lecture was split into four segments of about 5.5 minutes; students given a short quiz after each segment mind-wandered on about 19% of probes versus roughly 40% for restudy and no-quiz groups.",
+        "Interpolated quizzing tripled the share of slides with additional notes and raised final cumulative test scores relative to restudy and no-quiz conditions.",
+        "Tested students reported lower anxiety toward the final test and found the lecture less mentally taxing."
+      ],
+      "notes": "Peer-reviewed 2013 experiment (n = 80 across two studies, DOI 10.1073/pnas.1221764110) that grounds a 'retrieval or interaction every few minutes' cadence for online talks; tested on one recorded lecture, so generalization to live webinars is an extrapolation."
+    },
+    {
+      "id": "rmt-08",
+      "title": "How Video Production Affects Student Engagement: An Empirical Study of MOOC Videos, Philip J. Guo, Juho Kim, Rob Rubin (Proceedings of the First ACM Conference on Learning @ Scale, pp. 41-50, March 2014)",
+      "url": "https://doi.org/10.1145/2556325.2566239",
+      "source_type": "primary",
+      "retrieved": "2026-12-11",
+      "evergreen": true,
+      "confidence": "evidence-based",
+      "claims": [
+        "Analysis of 6.9 million edX video-watching sessions found shorter videos much more engaging, leading to a recommendation to segment recordings into chunks under 6 minutes.",
+        "Videos that interspersed the instructor's talking head with slides were more engaging than slides alone, and informal, personal-feeling recordings could beat high-fidelity studio productions.",
+        "Instructors who spoke fairly fast and with high enthusiasm held engagement better, and recorded classroom lectures chopped up afterward were less engaging than material planned for video."
+      ],
+      "notes": "Peer-reviewed 2014 large-scale log study (DOI 10.1145/2556325.2566239; author PDF read directly) that informs recording-friendly delivery; engagement is measured by watch time and problem attempts, not learning. Publisher page blocks automated fetches; full text read 2026-12-11 from the author PDF at up.csail.mit.edu."
     }
   ]
 }

@@ -90,7 +90,7 @@ Count the failures: 0-1 means low load, 2-3 moderate, and 4 or more critical (a 
 
 ## Boundary conditions
 
-- The heuristics were built for interactive interfaces. A live speaker can repair confusion in real time, so heuristics 3, 7, and 10 often score n/a for a keynote. They matter far more for read-ahead and conference-room decks ([[Ballroom, Conference Room, and Handout Slide Density by Forum]]).
+- The heuristics were built for interactive interfaces. A live speaker can repair confusion in real time, so heuristics 7 and 10 may be scored n/a for a keynote, the only two the impeccable rubric allows as n/a on Persuade and Experience surfaces (src-072a). Heuristic 3 still applies live: whole modules can be skipped when time runs short. All three matter far more for read-ahead and conference-room decks ([[Ballroom, Conference Room, and Handout Slide Density by Forum]]).
 - Heuristic 8 pushes toward minimalism. Memorability research (src-018a) finds that embellishment can aid recall without hurting comprehension, so read 8 alongside [[The Chartjunk Debate Embellishment and Memorability]].
 - Expertise reversal (src-016) means a scaffold that helps newcomers can distract experts. Score heuristic 7 against the actual audience.
 

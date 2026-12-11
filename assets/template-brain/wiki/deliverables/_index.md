@@ -81,7 +81,10 @@ This hub keeps the `wiki/deliverables/` layer navigable. It is not a dumping gro
 
 ## Notes
 
-Add generated notes here and keep this hub linked both ways.
+- [[Action Roadmap]]
+- [[Health Scorecard]]
+
+Keep this list current when a note is added, renamed, or retired, and link new notes back to this hub.
 
 ## See Also
 

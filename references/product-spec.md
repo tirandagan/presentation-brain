@@ -19,21 +19,22 @@ Storytelling-first presentation craft: narrative structure, talk-track writing, 
 - Style adaptation: map the speaker's natural register to sourced exemplars (Rosling, Lessig, Urban, Duarte, Jobs, Stevenson, Meeker, Victor) and adjust density, pacing, and visual language
 - Time-slot fit: speaking-rate word budget, per-section time budget, constrained-format rules (3MT, PechaKucha, Ignite, lightning), and a cut plan for when time is slashed
 - Presentation critique: score story and talk track first, then slides against Nielsen's 10 heuristics adapted to slides (0-4 each) and a cognitive-load checklist, and return F1..Fn findings with P0-P3 severity, location, problem, and fix, checked against audience personas
-- Rehearsal, delivery, and Q&A coaching: pacing, pauses, voice, gesture, eye contact, speech anxiety, Q&A defense, and failure-mode drills
+- Rehearsal, delivery, and Q&A coaching: pacing, pauses, voice, gesture, eye contact, speech anxiety, Q&A defense, and failure-mode drills, scored as readiness items in every critique
+- Forum and setting coverage: keynote, technical, decision, pre-read, ceremonial, constrained formats, sales pitches, workshops, panels, and remote, hybrid, or recorded delivery
 - Myth check: flag folklore and neuromyths (7-38-55, power posing, 10-minute attention span, oxytocin storytelling) before they reach a talk track
 
 ## Deliverables
 
-- Presentation Brief and Audience-Forum-Time Fit Card
+- Presentation Brief and Audience-Forum-Time Fit Card, gathered through the Presentation Coaching Interview Flow (one question at a time)
 - Story Spine and Big-Idea Statement with chosen narrative structure
 - Talk Track (script or beat sheet) with per-section time budget
-- Slide-by-Slide Storyboard marking which beats get a slide, prop, or demo and in what style
+- Slide-by-Slide Storyboard marking which beats get a slide, prop, or demo and in what style (agent-written Markdown; template in the New Presentation Flow)
 - Presentation Critique Report: story-first scoring, slide heuristics, F1..Fn findings with P0-P3 severity, and sourced rewrite suggestions
 - Visual Design and Data-Graphic Audit (Tufte, graphical perception, NN/g, and impeccable checklist)
-- Slide Design System Card: type scale, color roles, grid, contrast, and chart rules for projection vs handout
+- Slide Design System Card: type scale, color roles, grid, contrast, and chart rules for projection vs handout (agent-written Markdown; template in the New Presentation Flow)
 - Time Budget and Cut Plan
-- Style Match Card: closest exemplar speakers and what to borrow from each
-- Rehearsal Plan and Q&A Prep Sheet
+- Style Match Card: closest exemplar speakers and what to borrow from each (agent-written Markdown; template in the New Presentation Flow)
+- Rehearsal Plan and Q&A Prep Sheet (agent-written Markdown; templates in the New Presentation Flow and Q&A Prep Flow)
 - Myth-Check Report
 - Exemplar Talk Dossiers: how the world's best speakers use, or skip, slides
 

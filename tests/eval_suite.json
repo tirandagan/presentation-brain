@@ -412,6 +412,195 @@
         "7-38-55",
         "power-posing"
       ]
+    },
+    {
+      "id": "coach-one-question-at-a-time",
+      "area": "coaching-interview",
+      "question": "Does the coach interview the speaker one question at a time instead of sending a questionnaire?",
+      "expected_note": "Presentation Coaching Interview Flow",
+      "must_mention": [
+        "One question per turn",
+        "Never send a numbered questionnaire",
+        "Reflect back in one line",
+        "Never guess the time slot"
+      ],
+      "must_cite": [
+        "src-001",
+        "src-033a"
+      ]
+    },
+    {
+      "id": "coach-ask-stakes-resistance",
+      "area": "coaching-interview",
+      "question": "Does the interview ask what the audience should do afterward, what is at stake, and who will push back?",
+      "expected_note": "Presentation Coaching Interview Flow",
+      "must_mention": [
+        "what should they think or do differently",
+        "What happens if they do not",
+        "Who is most likely to push back"
+      ],
+      "must_cite": [
+        "src-009",
+        "src-033b"
+      ]
+    },
+    {
+      "id": "coach-elicits-speaker-material",
+      "area": "coaching-interview",
+      "question": "Does the coach draw out the speaker's own stories and proof rather than inventing them?",
+      "expected_note": "Presentation Coaching Interview Flow",
+      "must_mention": [
+        "five-second moment",
+        "strongest proof",
+        "never invent the speaker's stories"
+      ],
+      "must_cite": [
+        "src-005",
+        "src-008"
+      ]
+    },
+    {
+      "id": "coach-rehearsal-scaled-to-stakes",
+      "area": "coaching-interview",
+      "question": "Does the preparation plan scale rehearsal to the stakes and the days left instead of one fixed number of runs?",
+      "expected_note": "Presentation Coaching Interview Flow",
+      "must_mention": [
+        "Scale rehearsal to the stakes",
+        "a decision briefing drills",
+        "a routine update needs one timed run"
+      ],
+      "must_cite": [
+        "src-034",
+        "src-037"
+      ]
+    },
+    {
+      "id": "crit-attention-and-memorability",
+      "area": "critique-rubric",
+      "question": "Does a critique score holding attention across the talk and leaving a lasting impression, not only slide design?",
+      "expected_note": "Presentation Critique Flow",
+      "must_mention": [
+        "Attention arc",
+        "flat stretch",
+        "Memorability",
+        "STAR moment",
+        "28 points"
+      ],
+      "must_cite": [
+        "src-002",
+        "src-008"
+      ]
+    },
+    {
+      "id": "crit-readiness-asks-the-speaker",
+      "area": "critique-rubric",
+      "question": "Does a critique ask the speaker about delivery, nerves, rehearsal, and Q&A readiness, which a deck cannot show?",
+      "expected_note": "Presentation Critique Flow",
+      "must_mention": [
+        "Readiness (ask the speaker)",
+        "Delivery plan",
+        "Nerves plan",
+        "Q&A readiness"
+      ],
+      "must_cite": [
+        "src-032b",
+        "src-033b"
+      ]
+    },
+    {
+      "id": "crit-anchoring-and-notes-only",
+      "area": "critique-rubric",
+      "question": "Does the reviewer judge before reading script output, and treat notes-only timing as advisory?",
+      "expected_note": "Presentation Critique Flow",
+      "must_mention": [
+        "avoid anchoring",
+        "before you read the mechanical output",
+        "notes-only timing is advisory"
+      ],
+      "must_cite": [
+        "src-072a"
+      ]
+    },
+    {
+      "id": "forum-panel-craft",
+      "area": "forum-fit",
+      "question": "Does the brain coach both panelists and moderators?",
+      "expected_note": "Panel Discussions Panelist and Moderator Craft",
+      "must_mention": [
+        "three or four crisp key messages",
+        "pass the ball",
+        "Tailored questions",
+        "a quarter of the session"
+      ],
+      "must_cite": [
+        "pnl-01",
+        "pnl-02",
+        "pnl-05"
+      ]
+    },
+    {
+      "id": "forum-remote-hybrid",
+      "area": "forum-fit",
+      "question": "Does the brain cover audio, interaction cadence, hybrid parity, and accessibility for remote and hybrid talks?",
+      "expected_note": "Remote and Hybrid Presenting",
+      "must_mention": [
+        "Audio is a credibility variable",
+        "invite them to speak first",
+        "human captioning",
+        "about every five or six minutes"
+      ],
+      "must_cite": [
+        "rmt-03",
+        "rmt-04",
+        "rmt-05",
+        "rmt-07"
+      ]
+    },
+    {
+      "id": "uncertainty-video-fatigue-contested",
+      "area": "uncertainty",
+      "question": "Does the brain mark the causes of video-call fatigue as contested theory with correlational support, not settled fact?",
+      "expected_note": "Remote and Hybrid Presenting",
+      "must_mention": [
+        "contested",
+        "untested theory",
+        "correlational"
+      ],
+      "must_cite": [
+        "rmt-01",
+        "rmt-02"
+      ]
+    },
+    {
+      "id": "new-talk-forum-structures",
+      "area": "forum-fit",
+      "question": "Does the new-talk flow pick a structure for sales pitches, workshops, panels, and remote delivery, not only keynotes?",
+      "expected_note": "New Presentation Flow",
+      "must_mention": [
+        "Sales pitch or category narrative",
+        "Workshop or training",
+        "Panel:",
+        "Remote, hybrid, or recorded"
+      ],
+      "must_cite": [
+        "src-007",
+        "src-080",
+        "pnl-01"
+      ]
+    },
+    {
+      "id": "qa-prep-asks-the-speaker",
+      "area": "qa-prep",
+      "question": "Does Q&A prep start by asking the speaker about skeptics, past pushback, and the weakest part of the case?",
+      "expected_note": "Q&A Prep Flow",
+      "must_mention": [
+        "Ask the speaker first",
+        "What pushback have you already had",
+        "weakest part of your case"
+      ],
+      "must_cite": [
+        "src-033b"
+      ]
     }
   ],
   "schema": "brainstein.eval-suite.v1",

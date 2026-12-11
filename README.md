@@ -19,29 +19,37 @@ its advice to your audience, forum, and time slot.
 https://github.com/user-attachments/assets/e6c0bb70-daeb-4b2d-85bd-39f74fb25003
 
 > **Status:** maturity `market-ready`. The Brainstein audit scores it 100
-> (SSS+), and its 185 dated sources were verified fresh on 2026-12-08. It is
+> (SSS+), and its 202 dated sources were verified fresh (most recently on 2026-12-11). It is
 > advisory and read-only: it critiques and drafts, but it never changes your
 > decks or publishes anything.
 
 ## What it does
 
-- **Critiques a talk.** It scores the story first, then the slides against
-  Nielsen Norman Group's 10 usability heuristics adapted for slides. It lists
-  findings F1…Fn with P0-P3 severity, each with a fix and a source.
+- **Interviews you before it advises.** It asks one question at a time: what
+  the audience should do afterward, who is in the room, what is at stake, who
+  will push back, and which of your own stories and proof make the point.
+- **Critiques the whole talk, not just the slides.** It scores the story first,
+  including whether the talk holds attention and leaves one moment people will
+  remember. It asks about your delivery, nerves, rehearsal, and Q&A readiness.
+  Then it checks the slides against Nielsen Norman Group's 10 usability
+  heuristics adapted for slides. It lists findings F1…Fn with P0-P3 severity,
+  each with a fix and a source.
 - **Fits the talk to the clock.** It computes a word budget at 130 words per
   minute, an intro, body, and close split, and a cut plan that drops whole
   modules. It never tells you to speak faster.
-- **Matches slide density to the forum.** Ballroom keynote, technical talk,
-  executive decision meeting, pre-read, or constrained formats: PechaKucha,
-  Ignite, 3MT, lightning talks, and TED.
+- **Matches the talk to the forum and the setting.** Ballroom keynote,
+  technical talk, executive decision meeting, pre-read, sales pitch, workshop,
+  panel (as panelist or moderator), or constrained formats: PechaKucha, Ignite,
+  3MT, lightning talks, and TED. In the room, remote, hybrid, or recorded.
 - **Catches presentation myths.** "93% of communication is nonverbal", the
   10-minute attention span, power posing, and more. It shows the research that
   replaces each one.
 - **Answers craft questions with citations.** It draws on 116 works in its
   canon, including Duarte, Tufte, Nielsen Norman Group, Mayer, Reynolds,
-  Minto, Alley, Rosling, and Lessig, plus 117 concept notes.
+  Minto, Alley, Rosling, and Lessig, plus 119 concept notes.
 - **Helps you build a new talk.** Big idea, story spine, a talk track written
-  for the ear, a slide storyboard, rehearsal plan, and Q&A prep.
+  for the ear, a slide storyboard, a rehearsal plan sized to the stakes and the
+  days you have left, and Q&A prep.
 
 ## Quick start
 
@@ -58,8 +66,9 @@ Run these inside Claude Code:
 ```
 
 Then run `/reload-plugins` or restart Claude Code. The plugin adds the
-`presentation-brain` skill and its subagents: `presentation-secretary`, a
-grounded question-answerer, and nine topic curators.
+`presentation-brain` skill and its subagents: `presentation-coach`, which
+interviews and coaches speakers; `presentation-secretary`, a grounded
+question-answerer; and nine topic curators.
 
 ### Codex, Gemini CLI, and other agents
 
@@ -86,8 +95,13 @@ You get the best results when you include three things:
 2. **The room:** who is listening, and what kind of forum it is.
 3. **The clock:** the time slot, and how much of it is Q&A.
 
+If something is missing, it asks you, one question at a time, rather than
+guessing. It never guesses your time slot or invents your stories.
+
 If you tag the headings in your talk track `[core]`, `[support]`, or
-`[optional]`, the cut plan knows which modules to protect.
+`[optional]`, the cut plan knows which modules to protect. Tag `[intro]` and
+`[close]` when your opening or close spans several headings. The same tags
+work inside speaker notes.
 
 ### Example prompts
 
@@ -193,31 +207,31 @@ notes.
 
 | Component | Count | What it holds |
 |---|---:|---|
-| [Concept notes](assets/template-brain/wiki/concepts/_index.md) | 117 | The craft guidance: story, talk track, slides, data graphics, delivery, time, and exemplar speakers |
+| [Concept notes](assets/template-brain/wiki/concepts/_index.md) | 119 | The craft guidance: story, talk track, slides, data graphics, delivery, time, and exemplar speakers |
 | [Canon](references/canon/_index.md) | 116 | One distilled evidence file per canon work, from Aristotle and Duarte to Tufte, Mayer, and Rosling |
-| [Source notes](examples/sample-vault/wiki/sources/canon/) | 185 | One readable note per verified source: what it says, its link, and its confidence tag |
-| [Source ledger](references/source-ledger.json) | 185 | The master record of every source and every verified claim |
-| [Claim ledger](references/claim-ledger.md) | 42 | Key claims with a verdict: corroborated, single-source, contested, authoritative, or demoted |
+| [Source notes](examples/sample-vault/wiki/sources/canon/) | 202 | One readable note per verified source: what it says, its link, and its confidence tag |
+| [Source ledger](references/source-ledger.json) | 202 | The master record of every source and every verified claim |
+| [Claim ledger](references/claim-ledger.md) | 54 | Key claims with a verdict: corroborated, single-source, contested, authoritative, or demoted |
 | [Myths and folklore](assets/template-brain/wiki/concepts/Presentation%20Myths%20and%20Folklore.md) | 10 | The myths the critique flags, each with the research that replaces it ([registry](references/myth-registry.json)) |
-| [Flows](assets/template-brain/wiki/flows/_index.md) | 11 | Step-by-step guides: new presentation, critique, time cut, visual and data-graphic review, Q&A prep, claim verification |
+| [Flows](assets/template-brain/wiki/flows/_index.md) | 12 | Step-by-step guides: the coaching interview, new presentation, critique, time cut, visual and data-graphic review, Q&A prep, claim verification |
 | [Open questions](assets/template-brain/wiki/questions/_index.md) | 7 | The research questions the brain was built to answer, each with a decision rule |
 | [Evidence gaps](assets/template-brain/wiki/gaps/_index.md) | 7 | Where the research runs out, stated plainly |
 | [Experiments](assets/template-brain/wiki/experiments/_index.md) | 5 | Tests you can run, such as rebuilding one section in three slide styles and comparing recall |
-| [Agents](agents/) | 10 | The grounded secretary plus nine topic curators |
-| [Evals](tests/eval_suite.json) | 28 | Test cases the brain must pass, 25 written for this domain |
+| [Agents](agents/) | 11 | The speaker coach, the grounded secretary, and nine topic curators |
+| [Evals](tests/eval_suite.json) | 40 | Test cases the brain must pass, 37 written for this domain |
 | [Research pack](assets/template-brain/wiki/sources/research-pack-2026-12-08.md) | 1 | How every source was found and checked |
 | [Confidence tags](references/CONFIDENCE_TAGS.md) | 4 | What `evidence-based`, `practitioner`, `contested`, and `folklore` mean |
 | [Safety gates](references/safety-gates.md) | 1 | What the brain refuses to do, and why |
 
 To browse it all in Obsidian, open the `examples/sample-vault/` folder as a
 vault and start at [`wiki/index.md`](examples/sample-vault/wiki/index.md). Its
-565 notes are joined by about 6,600 links, so the graph view shows how ideas,
+602 notes are joined by about 7,100 links, so the graph view shows how ideas,
 speakers, and sources connect.
 
 ### Where the facts live
 
 Every fact traces back to one file, the
-[source ledger](references/source-ledger.json). Each of its 185 entries is one
+[source ledger](references/source-ledger.json). Each of its 202 entries is one
 source, with:
 
 - a title naming the authors or speaker, year, and publisher, journal, or venue;
@@ -234,7 +248,7 @@ a note you can read.
 
 ## How it stays honest
 
-- **Dated sources:** 185 sources sit in the
+- **Dated sources:** 202 sources sit in the
   [source ledger](references/source-ledger.json). Each has a URL, a retrieved
   date, a confidence level, and a refresh date for living documents.
 - **Independent fact-check:** fresh-context auditors checked every factual
@@ -243,7 +257,7 @@ a note you can read.
 - **Contested and folklore labels:** contested ideas and folklore are marked as
   such, never stated as fact. The chartjunk debate, for example, is shown from
   both sides.
-- **Tests:** 28 offline evals and the adapter test suite run in CI.
+- **Tests:** 40 offline evals and the adapter test suite run in CI.
 
 ## Reference
 

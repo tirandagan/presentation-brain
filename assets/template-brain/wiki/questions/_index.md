@@ -81,7 +81,15 @@ This hub keeps the `wiki/questions/` layer navigable. It is not a dumping ground
 
 ## Notes
 
-Add generated notes here and keep this hub linked both ways.
+- [[For a given audience, forum, and time slot, when should a speaker go no-slides,]]
+- [[How should a critique reprioritize fixes when the time allotted is cut in half]]
+- [[What Current Official Source Resolves The Highest Risk Claim]]
+- [[What do Rosling, Lessig, Urban, Meeker, Victor, and Duarte do with slides that a]]
+- [[When does Tufte's handout-first, high-density approach beat the Reynolds Duarte]]
+- [[Which NN g web and screen findings transfer to projected slides in a live room,]]
+- [[Which widely repeated presentation rules are evidence-based, which are practitio]]
+
+Keep this list current when a note is added, renamed, or retired, and link new notes back to this hub.
 
 ## See Also
 

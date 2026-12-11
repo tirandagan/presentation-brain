@@ -27,7 +27,7 @@ source_urls:
 
 ## Source
 
-Source: [Microsoft Support Create a new presentation with Copilot in PowerPoint](https://support.microsoft.com/en-us/powerpoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint); type market; retrieved 2026-12-08; refresh_due 2027-03-08.
+Source: [Microsoft Support Create a new presentation with Copilot in PowerPoint](https://support.microsoft.com/en-us/powerpoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint); type market; retrieved 2026-12-08; refresh_due 2027-01-08.
 
 > [!gap]
 > Ledger confidence is medium/practitioner. Treat this as useful operating evidence, not settled authority, until stronger support is captured.

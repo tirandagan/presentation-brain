@@ -81,7 +81,10 @@ This hub keeps the `wiki/canvases/` layer navigable. It is not a dumping ground;
 
 ## Notes
 
-Add generated notes here and keep this hub linked both ways.
+- [[main.canvas|main]]
+- [[Onboarding Canvas.canvas|Onboarding Canvas]]
+
+Keep this list current when a note is added, renamed, or retired, and link new notes back to this hub.
 
 ## See Also
 

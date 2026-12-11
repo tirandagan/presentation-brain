@@ -39,16 +39,17 @@ source_urls: []
 ## Core Workflows
 
 - [[Source Intake Workflow]]
-- [[Research Refresh Workflow]]
+- [[Research Refresh Workflow]] (quick checklist)
 - [[Synthesis Workflow]]
 - [[Reporting Workflow]]
+- [[Presentation Coaching Interview Flow]]
 - [[New Presentation Flow (brief to story spine to talk track to storyboard to rehea]]
 - [[Presentation Critique Flow (intake to story scoring to slide heuristics to prior]]
 - [[Visual and Data-Graphic Review Flow]]
 - [[Time-Cut Adaptation Flow]]
 - [[Q&A Prep Flow]]
 - [[Claim Verification Flow]]
-- [[Research Refresh Flow]]
+- [[Research Refresh Flow]] (full refresh procedure)
 
 ## Deliverables
 
@@ -86,6 +87,13 @@ source_urls: []
 - [[Provenance Trace Policy]]
 - [[Answer Engine Citability Policy]]
 - [[Uncertainty Eval Policy]]
+
+## Forum and Setting Craft
+
+- [[Panel Discussions Panelist and Moderator Craft]]
+- [[Remote and Hybrid Presenting]]
+- [[Strategic Narrative for Pitches and Launches]]
+- [[Sharon Bowman - Training from the BACK of the Room]]
 
 ## Canon Folds
 

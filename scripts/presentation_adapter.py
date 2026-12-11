@@ -25,8 +25,11 @@ WPM_RANGE = (120, 150)
 # Section split (src-030): intro 10-20%, body 70-85%, close 5-10%.
 SECTION_SPLIT = {"intro": (0.10, 0.20), "body": (0.70, 0.85), "close": (0.05, 0.10)}
 
-FORUMS = ("keynote", "technical", "decision", "pre-read", "ceremonial", "constrained-format")
+FORUMS = ("keynote", "technical", "decision", "pre-read", "ceremonial", "constrained-format", "sales", "workshop", "panel")
 GOALS = ("inform", "persuade", "inspire", "decide")
+DELIVERY_MODES = ("in-room", "remote", "hybrid", "recorded")
+# Notes-only timing below this share of the slot is too thin to call the talk on time (cues, not a script).
+NOTES_COVERAGE_FLOOR = 0.5
 SEVERITIES = ("P0", "P1", "P2", "P3")
 MODULE_TAGS = ("core", "support", "optional")
 
